@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-27T18:33:56.876157+00:00",
-  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-11-20, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
+  "generated_at": "2026-11-28T17:15:10.808865+00:00",
+  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-11-21, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
   "sources": [
     {
       "name": "GitHub Search API",
-      "url": "https://api.github.com/search/repositories?q=created:%3E2026-11-20&sort=stars&order=desc&per_page=30",
+      "url": "https://api.github.com/search/repositories?q=created:%3E2026-11-21&sort=stars&order=desc&per_page=30",
       "status": "ok",
       "note": "Unauthenticated, no key. Search API returns max 1,000 results per query; this snapshot uses the first 30."
     },
@@ -24,149 +24,149 @@
   "unavailable_sources": [],
   "rising": [
     {
-      "name": "Rust",
-      "kind": "language",
-      "count_in_snapshot": 13,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
       "name": "windows",
       "kind": "topic",
-      "count_in_snapshot": 11,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "rust",
-      "kind": "topic",
-      "count_in_snapshot": 9,
+      "count_in_snapshot": 19,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
       "name": "open-source",
       "kind": "topic",
-      "count_in_snapshot": 7,
+      "count_in_snapshot": 12,
       "hn_mentions": 4,
       "devto_mentions": 0
     },
     {
       "name": "desktop",
       "kind": "topic",
-      "count_in_snapshot": 6,
+      "count_in_snapshot": 11,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "claude-code",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "codex",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "mcp",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "steam",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "JavaScript",
+      "name": "Rust",
       "kind": "language",
-      "count_in_snapshot": 3,
+      "count_in_snapshot": 8,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "TypeScript",
-      "kind": "language",
-      "count_in_snapshot": 3,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "ai-agents",
+      "name": "desktop-application",
       "kind": "topic",
-      "count_in_snapshot": 3,
+      "count_in_snapshot": 7,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "compatibility-layer",
+      "name": "productivity",
       "kind": "topic",
-      "count_in_snapshot": 3,
+      "count_in_snapshot": 7,
       "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "gaming",
-      "kind": "topic",
-      "count_in_snapshot": 3,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "linux",
-      "kind": "topic",
-      "count_in_snapshot": 3,
-      "hn_mentions": 0,
-      "devto_mentions": 0
+      "devto_mentions": 1
     },
     {
       "name": "C#",
       "kind": "language",
-      "count_in_snapshot": 2,
+      "count_in_snapshot": 6,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
       "name": "C++",
       "kind": "language",
-      "count_in_snapshot": 2,
+      "count_in_snapshot": 6,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "Python",
-      "kind": "language",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "Swift",
-      "kind": "language",
-      "count_in_snapshot": 2,
+      "name": "cross-platform",
+      "kind": "topic",
+      "count_in_snapshot": 6,
       "hn_mentions": 1,
       "devto_mentions": 0
     },
     {
-      "name": "achievement-management",
+      "name": "desktop-app",
       "kind": "topic",
-      "count_in_snapshot": 2,
+      "count_in_snapshot": 6,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "agent-skills",
+      "name": "dotnet",
       "kind": "topic",
-      "count_in_snapshot": 2,
+      "count_in_snapshot": 6,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "linux",
+      "kind": "topic",
+      "count_in_snapshot": 6,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "acrylic",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "gui",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "mica",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "rust",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "transparency",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "windows-11",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "blur",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "c-plus-plus",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "clipboard",
+      "kind": "topic",
+      "count_in_snapshot": 3,
       "hn_mentions": 0,
       "devto_mentions": 0
     }
@@ -179,64 +179,35 @@
       "description": "An attempt at running GTA VI on PC",
       "language": "Rust",
       "topics": [],
-      "stars": 13717,
-      "forks": 2344,
+      "stars": 14075,
+      "forks": 2479,
       "created_at": "2026-11-23T21:47:25Z",
       "pushed_at": "2026-11-25T23:27:48Z",
-      "updated_at": "2026-11-27T18:33:31Z",
-      "stars_per_day": 4572.3,
-      "age_days": 3
+      "updated_at": "2026-11-28T17:13:23Z",
+      "stars_per_day": 3518.8,
+      "age_days": 4
     },
     {
-      "full_name": "4lwayz/portwatch-vi",
-      "name": "portwatch-vi",
-      "html_url": "https://github.com/4lwayz/portwatch-vi",
-      "description": "Does GTA VI run on PC yet? A live tracker of community recompilation and emulation efforts, updated daily.",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 6525,
-      "forks": 184,
-      "created_at": "2026-11-21T23:16:41Z",
-      "pushed_at": "2026-11-27T18:33:43Z",
-      "updated_at": "2026-11-27T18:32:21Z",
-      "stars_per_day": 1305.0,
-      "age_days": 5
-    },
-    {
-      "full_name": "EL4CTEO/fast-anything",
-      "name": "fast-anything",
-      "html_url": "https://github.com/EL4CTEO/fast-anything",
-      "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
+      "full_name": "trustno1-coder/VIctory-NVIDIA",
+      "name": "VIctory-NVIDIA",
+      "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
       "language": "Rust",
       "topics": [
-        "agent-skills",
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "codex",
-        "developer-tools",
-        "ffi",
-        "mcp",
-        "mcp-server",
-        "napi-rs",
-        "nodejs",
-        "optimization",
-        "performance",
-        "profiler",
-        "pyo3",
-        "python",
-        "rewrite-it-in-rust",
-        "ruby",
-        "rust",
-        "typescript"
+        "compatibility-layer",
+        "directx-12",
+        "dlss",
+        "frame-generation",
+        "nvidia",
+        "rust"
       ],
-      "stars": 4426,
-      "forks": 316,
-      "created_at": "2026-11-21T14:40:27Z",
-      "pushed_at": "2026-11-27T16:19:57Z",
-      "updated_at": "2026-11-27T18:32:15Z",
-      "stars_per_day": 737.7,
-      "age_days": 6
+      "stars": 6059,
+      "forks": 2050,
+      "created_at": "2026-11-25T23:35:29Z",
+      "pushed_at": "2026-11-28T14:55:12Z",
+      "updated_at": "2026-11-28T17:14:38Z",
+      "stars_per_day": 3029.5,
+      "age_days": 2
     },
     {
       "full_name": "fxceless/victory-fork",
@@ -245,28 +216,28 @@
       "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
       "language": "Rust",
       "topics": [],
-      "stars": 3339,
-      "forks": 1015,
+      "stars": 3380,
+      "forks": 1014,
       "created_at": "2026-11-24T18:02:37Z",
-      "pushed_at": "2026-11-27T17:52:16Z",
-      "updated_at": "2026-11-27T18:18:01Z",
-      "stars_per_day": 1113.0,
+      "pushed_at": "2026-11-28T13:25:51Z",
+      "updated_at": "2026-11-28T16:59:06Z",
+      "stars_per_day": 1126.7,
       "age_days": 3
     },
     {
-      "full_name": "ubiquitarianism/leonida",
-      "name": "leonida",
-      "html_url": "https://github.com/ubiquitarianism/leonida",
+      "full_name": "ProjectLeonida/mandy",
+      "name": "mandy",
+      "html_url": "https://github.com/ProjectLeonida/mandy",
       "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
       "language": "Python",
       "topics": [],
-      "stars": 2612,
-      "forks": 589,
+      "stars": 3185,
+      "forks": 685,
       "created_at": "2026-11-23T23:54:39Z",
-      "pushed_at": "2026-11-27T17:56:46Z",
-      "updated_at": "2026-11-27T18:00:39Z",
-      "stars_per_day": 870.7,
-      "age_days": 3
+      "pushed_at": "2026-11-28T15:18:06Z",
+      "updated_at": "2026-11-28T17:12:03Z",
+      "stars_per_day": 796.2,
+      "age_days": 4
     },
     {
       "full_name": "nexu-io/opengame",
@@ -296,13 +267,13 @@
         "vibe-coding",
         "wechat-minigame"
       ],
-      "stars": 2072,
-      "forks": 341,
+      "stars": 2836,
+      "forks": 434,
       "created_at": "2026-11-25T10:35:45Z",
-      "pushed_at": "2026-11-27T16:47:33Z",
-      "updated_at": "2026-11-27T18:32:58Z",
-      "stars_per_day": 1036.0,
-      "age_days": 2
+      "pushed_at": "2026-11-28T16:32:15Z",
+      "updated_at": "2026-11-28T17:14:52Z",
+      "stars_per_day": 945.3,
+      "age_days": 3
     },
     {
       "full_name": "alesha-pro/llm.asm",
@@ -322,12 +293,27 @@
         "transformer",
         "x86-64"
       ],
-      "stars": 2005,
-      "forks": 312,
+      "stars": 2683,
+      "forks": 412,
       "created_at": "2026-11-25T07:28:51Z",
-      "pushed_at": "2026-11-25T15:42:44Z",
-      "updated_at": "2026-11-27T18:31:45Z",
-      "stars_per_day": 1002.5,
+      "pushed_at": "2026-11-27T20:40:20Z",
+      "updated_at": "2026-11-28T17:13:19Z",
+      "stars_per_day": 894.3,
+      "age_days": 3
+    },
+    {
+      "full_name": "Reukix/Reloc",
+      "name": "Reloc",
+      "html_url": "https://github.com/Reukix/Reloc",
+      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "language": "Swift",
+      "topics": [],
+      "stars": 2457,
+      "forks": 533,
+      "created_at": "2026-11-25T17:29:48Z",
+      "pushed_at": "2026-11-28T04:35:42Z",
+      "updated_at": "2026-11-28T17:14:38Z",
+      "stars_per_day": 1228.5,
       "age_days": 2
     },
     {
@@ -342,27 +328,12 @@
         "swift",
         "trackpad"
       ],
-      "stars": 1985,
-      "forks": 107,
+      "stars": 2013,
+      "forks": 111,
       "created_at": "2026-11-22T12:05:54Z",
       "pushed_at": "2026-11-24T02:43:05Z",
-      "updated_at": "2026-11-27T17:13:24Z",
-      "stars_per_day": 397.0,
-      "age_days": 5
-    },
-    {
-      "full_name": "omonkeyz/xbox-emulator",
-      "name": "xbox-emulator",
-      "html_url": "https://github.com/omonkeyz/xbox-emulator",
-      "description": "Progress notes for running Xbox Series X|S builds on PC (TomBox + rage9)",
-      "language": "Rust",
-      "topics": [],
-      "stars": 1851,
-      "forks": 124,
-      "created_at": "2026-11-21T08:08:39Z",
-      "pushed_at": "2026-11-25T13:47:56Z",
-      "updated_at": "2026-11-27T18:31:51Z",
-      "stars_per_day": 308.5,
+      "updated_at": "2026-11-28T17:03:46Z",
+      "stars_per_day": 335.5,
       "age_days": 6
     },
     {
@@ -372,48 +343,12 @@
       "description": null,
       "language": "JavaScript",
       "topics": [],
-      "stars": 1772,
-      "forks": 401,
+      "stars": 1850,
+      "forks": 425,
       "created_at": "2026-11-22T10:53:17Z",
       "pushed_at": "2026-11-26T23:51:35Z",
-      "updated_at": "2026-11-27T18:27:09Z",
-      "stars_per_day": 354.4,
-      "age_days": 5
-    },
-    {
-      "full_name": "qianyiai/KuroCat",
-      "name": "KuroCat",
-      "html_url": "https://github.com/qianyiai/KuroCat",
-      "description": "KuroCat \u2014 Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative \u00b7 Tauri v2 + Rust + MCP \u00b7 Claude/Codex/DeepSeek/OBS \u00b7 Win/Mac/Linux/Android)\uff5c\u5f00\u6e903D\u684c\u9762\u6253\u5b57\u5c0f\u9ed1\u732b\u4e0eAI\u4f34\u4fa3",
-      "language": "TypeScript",
-      "topics": [
-        "3d",
-        "ai-companion",
-        "android",
-        "bongo-cat",
-        "bongocat",
-        "claude-code",
-        "codex",
-        "cross-platform",
-        "desktop-pet",
-        "keyboard-visualizer",
-        "kurocat",
-        "linux",
-        "macos",
-        "mcp",
-        "obs-studio",
-        "open-source",
-        "rust",
-        "tauri",
-        "typing-cat",
-        "windows"
-      ],
-      "stars": 1751,
-      "forks": 247,
-      "created_at": "2026-11-21T15:49:31Z",
-      "pushed_at": "2026-11-27T06:32:21Z",
-      "updated_at": "2026-11-27T18:21:49Z",
-      "stars_per_day": 291.8,
+      "updated_at": "2026-11-28T15:54:25Z",
+      "stars_per_day": 308.3,
       "age_days": 6
     },
     {
@@ -433,50 +368,301 @@
         "youtube",
         "youtube-client"
       ],
-      "stars": 1630,
-      "forks": 143,
+      "stars": 1771,
+      "forks": 165,
       "created_at": "2026-11-22T18:50:17Z",
-      "pushed_at": "2026-11-27T17:30:44Z",
-      "updated_at": "2026-11-27T18:18:58Z",
-      "stars_per_day": 407.5,
-      "age_days": 4
+      "pushed_at": "2026-11-28T10:25:45Z",
+      "updated_at": "2026-11-28T17:01:49Z",
+      "stars_per_day": 354.2,
+      "age_days": 5
     },
     {
-      "full_name": "trustno1-coder/VIctory-NVIDIA",
-      "name": "VIctory-NVIDIA",
-      "html_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-      "language": "Rust",
+      "full_name": "DeadInternetStudios/100x-engineer-skill",
+      "name": "100x-engineer-skill",
+      "html_url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+      "language": "JavaScript",
       "topics": [
-        "compatibility-layer",
-        "directx-12",
-        "dlss",
-        "frame-generation",
-        "nvidia",
-        "rust"
+        "agent-skills",
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "cursor",
+        "formal-verification"
       ],
-      "stars": 1607,
-      "forks": 543,
-      "created_at": "2026-11-25T23:35:29Z",
-      "pushed_at": "2026-11-27T18:13:01Z",
-      "updated_at": "2026-11-27T18:33:50Z",
-      "stars_per_day": 1607.0,
+      "stars": 1580,
+      "forks": 230,
+      "created_at": "2026-11-23T11:06:07Z",
+      "pushed_at": "2026-11-28T08:59:04Z",
+      "updated_at": "2026-11-28T17:08:55Z",
+      "stars_per_day": 316.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "riveran0226/windows-explorer-blur-mica",
+      "name": "windows-explorer-blur-mica",
+      "html_url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+      "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+      "language": "C++",
+      "topics": [
+        "acrylic",
+        "blur",
+        "cpp",
+        "customization",
+        "dark-mode",
+        "desktop",
+        "desktop-customization",
+        "explorer",
+        "mica",
+        "personalization",
+        "shell",
+        "themes",
+        "transparency",
+        "user-interface",
+        "windows",
+        "windows-explorer",
+        "windows10",
+        "windows11"
+      ],
+      "stars": 1553,
+      "forks": 0,
+      "created_at": "2026-11-27T15:22:34Z",
+      "pushed_at": "2026-11-27T15:23:08Z",
+      "updated_at": "2026-11-28T17:14:25Z",
+      "stars_per_day": 1553.0,
       "age_days": 1
     },
     {
-      "full_name": "Reukix/Reloc",
-      "name": "Reloc",
-      "html_url": "https://github.com/Reukix/Reloc",
-      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
-      "language": "Swift",
-      "topics": [],
-      "stars": 1465,
-      "forks": 302,
-      "created_at": "2026-11-25T17:29:48Z",
-      "pushed_at": "2026-11-27T11:21:20Z",
-      "updated_at": "2026-11-27T18:31:48Z",
-      "stars_per_day": 732.5,
-      "age_days": 2
+      "full_name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "name": "windows-mouse-keyboard-sharing-kvm",
+      "html_url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "clipboard",
+        "cross-platform",
+        "desktop",
+        "desktop-app",
+        "input-sharing",
+        "keyboard",
+        "keyboard-sharing",
+        "kvm",
+        "linux",
+        "macos",
+        "mouse",
+        "mouse-sharing",
+        "multi-monitor",
+        "networking",
+        "open-source",
+        "productivity",
+        "qt",
+        "remote-control",
+        "windows"
+      ],
+      "stars": 1552,
+      "forks": 0,
+      "created_at": "2026-11-27T15:27:54Z",
+      "pushed_at": "2026-11-27T15:28:38Z",
+      "updated_at": "2026-11-28T17:13:42Z",
+      "stars_per_day": 1552.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "hollow-445/windows-keyboard-manager",
+      "name": "windows-keyboard-manager",
+      "html_url": "https://github.com/hollow-445/windows-keyboard-manager",
+      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "language": "Haskell",
+      "topics": [
+        "automation",
+        "configuration",
+        "cross-platform",
+        "customization",
+        "desktop",
+        "haskell",
+        "key-mapping",
+        "keybindings",
+        "keyboard",
+        "keyboard-layout",
+        "keyboard-remapping",
+        "linux",
+        "macos",
+        "open-source",
+        "productivity",
+        "windows"
+      ],
+      "stars": 1546,
+      "forks": 0,
+      "created_at": "2026-11-27T15:16:16Z",
+      "pushed_at": "2026-11-27T15:16:42Z",
+      "updated_at": "2026-11-28T17:14:29Z",
+      "stars_per_day": 1546.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "Quill400/windows-image-viewer",
+      "name": "windows-image-viewer",
+      "html_url": "https://github.com/Quill400/windows-image-viewer",
+      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "language": "C++",
+      "topics": [
+        "c-plus-plus",
+        "cross-platform",
+        "desktop-application",
+        "image-browser",
+        "image-editor",
+        "image-processing",
+        "image-viewer",
+        "libmpv",
+        "linux",
+        "photo-viewer",
+        "qt",
+        "qt5",
+        "qt6",
+        "slideshow",
+        "video",
+        "webm",
+        "webm-support",
+        "windows"
+      ],
+      "stars": 1539,
+      "forks": 0,
+      "created_at": "2026-11-27T15:36:56Z",
+      "pushed_at": "2026-11-27T15:37:50Z",
+      "updated_at": "2026-11-28T17:14:27Z",
+      "stars_per_day": 1539.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "quartzdev666/windows-pdf-editor",
+      "name": "windows-pdf-editor",
+      "html_url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "language": "Python",
+      "topics": [
+        "desktop-application",
+        "document-editor",
+        "document-management",
+        "gtk",
+        "gtk3",
+        "linux",
+        "open-source",
+        "pdf",
+        "pdf-editor",
+        "pdf-manipulation",
+        "pdf-merger",
+        "pdf-organizer",
+        "pdf-splitter",
+        "pdf-tools",
+        "python3",
+        "windows"
+      ],
+      "stars": 1535,
+      "forks": 0,
+      "created_at": "2026-11-27T15:09:07Z",
+      "pushed_at": "2026-11-27T15:09:33Z",
+      "updated_at": "2026-11-28T17:14:35Z",
+      "stars_per_day": 1535.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "Leaf82770/windows-mica-backdrop-customizer",
+      "name": "windows-mica-backdrop-customizer",
+      "html_url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "language": "C#",
+      "topics": [
+        "acrylic",
+        "backdrop",
+        "customization",
+        "desktop",
+        "desktop-app",
+        "dotnet",
+        "fluent-design",
+        "mica",
+        "transparency",
+        "win32",
+        "windows",
+        "windows-11",
+        "windows-customization",
+        "winui",
+        "xaml-islands"
+      ],
+      "stars": 1533,
+      "forks": 0,
+      "created_at": "2026-11-27T15:24:42Z",
+      "pushed_at": "2026-11-27T15:26:21Z",
+      "updated_at": "2026-11-28T17:14:32Z",
+      "stars_per_day": 1533.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "Codelab781/windows-clipboard-sync-manager",
+      "name": "windows-clipboard-sync-manager",
+      "html_url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+      "language": "C#",
+      "topics": [
+        "avalonia",
+        "clipboard",
+        "clipboard-history",
+        "clipboard-manager",
+        "clipboard-sharing",
+        "clipboard-sync",
+        "cross-platform",
+        "csharp",
+        "desktop",
+        "desktop-app",
+        "dotnet",
+        "file-sharing",
+        "image-processing",
+        "open-source",
+        "productivity",
+        "synchronization",
+        "windows",
+        "windows-app"
+      ],
+      "stars": 1526,
+      "forks": 0,
+      "created_at": "2026-11-27T15:29:52Z",
+      "pushed_at": "2026-11-27T15:31:55Z",
+      "updated_at": "2026-11-28T17:14:33Z",
+      "stars_per_day": 1526.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "ZigZagBoi1/ScarlettPort",
+      "name": "ScarlettPort",
+      "html_url": "https://github.com/ZigZagBoi1/ScarlettPort",
+      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+      "language": "Rust",
+      "topics": [
+        "amd",
+        "compatibility-layer",
+        "d3d12",
+        "directx12",
+        "dxil",
+        "game-port",
+        "native-port",
+        "nvidia",
+        "pc-port",
+        "rust",
+        "shader-recompiler",
+        "shader-translation",
+        "victory",
+        "windows",
+        "xbox",
+        "xbox-series-s",
+        "xbox-series-x"
+      ],
+      "stars": 1516,
+      "forks": 215,
+      "created_at": "2026-11-24T09:36:26Z",
+      "pushed_at": "2026-11-28T05:45:46Z",
+      "updated_at": "2026-11-28T17:14:03Z",
+      "stars_per_day": 379.0,
+      "age_days": 4
     },
     {
       "full_name": "Pixel679-cmyk/windows-titlebar-blur-customizer",
@@ -505,13 +691,95 @@
         "windows-11",
         "windows-customization"
       ],
-      "stars": 1334,
-      "forks": 0,
+      "stars": 1509,
+      "forks": 1,
       "created_at": "2026-11-26T21:26:56Z",
       "pushed_at": "2026-11-26T21:27:28Z",
-      "updated_at": "2026-11-27T18:33:49Z",
-      "stars_per_day": 1334.0,
+      "updated_at": "2026-11-28T13:31:04Z",
+      "stars_per_day": 1509.0,
       "age_days": 1
+    },
+    {
+      "full_name": "deterministic-machines/deslop-please",
+      "name": "deslop-please",
+      "html_url": "https://github.com/deterministic-machines/deslop-please",
+      "description": "Bring (back) sanity to your code",
+      "language": "Rust",
+      "topics": [],
+      "stars": 1428,
+      "forks": 84,
+      "created_at": "2026-11-22T05:36:03Z",
+      "pushed_at": "2026-11-27T18:02:34Z",
+      "updated_at": "2026-11-28T17:09:13Z",
+      "stars_per_day": 238.0,
+      "age_days": 6
+    },
+    {
+      "full_name": "flint63-code/gitdesk-windows",
+      "name": "gitdesk-windows",
+      "html_url": "https://github.com/flint63-code/gitdesk-windows",
+      "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+      "language": "C#",
+      "topics": [
+        "bitbucket",
+        "cross-platform",
+        "desktop",
+        "developer-tools",
+        "dotnet",
+        "git",
+        "git-client",
+        "git-gui",
+        "git-lfs",
+        "git-workflow",
+        "gitea",
+        "github",
+        "gitlab",
+        "gui",
+        "open-source",
+        "productivity",
+        "ssh",
+        "version-control",
+        "windows"
+      ],
+      "stars": 1422,
+      "forks": 0,
+      "created_at": "2026-11-27T15:14:35Z",
+      "pushed_at": "2026-11-27T15:15:14Z",
+      "updated_at": "2026-11-28T15:13:40Z",
+      "stars_per_day": 1422.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "peak85-sketch/stardew-valley-mod-manager",
+      "name": "stardew-valley-mod-manager",
+      "html_url": "https://github.com/peak85-sketch/stardew-valley-mod-manager",
+      "description": "Free open-source Stardew Valley mod manager for Windows with SMAPI support, mod updates and custom profiles.",
+      "language": "C#",
+      "topics": [
+        "avaloniaui",
+        "cross-platform",
+        "csharp",
+        "desktop",
+        "desktop-application",
+        "dotnet",
+        "game-development",
+        "game-mods",
+        "gaming",
+        "modding",
+        "modmanager",
+        "open-source",
+        "productivity",
+        "stardew-valley",
+        "stardew-valley-mods",
+        "windows"
+      ],
+      "stars": 1413,
+      "forks": 0,
+      "created_at": "2026-11-23T21:28:46Z",
+      "pushed_at": "2026-11-23T21:29:15Z",
+      "updated_at": "2026-11-28T13:13:29Z",
+      "stars_per_day": 353.2,
+      "age_days": 4
     },
     {
       "full_name": "Indigo-0167/universal-game-mod-manager",
@@ -541,13 +809,114 @@
         "unreal",
         "windows"
       ],
-      "stars": 1333,
+      "stars": 1373,
       "forks": 1,
       "created_at": "2026-11-23T21:30:10Z",
       "pushed_at": "2026-11-23T21:30:46Z",
-      "updated_at": "2026-11-27T18:33:32Z",
-      "stars_per_day": 444.3,
-      "age_days": 3
+      "updated_at": "2026-11-28T14:26:11Z",
+      "stars_per_day": 343.2,
+      "age_days": 4
+    },
+    {
+      "full_name": "umbradev315/ffmpeg-video-audio-converter",
+      "name": "ffmpeg-video-audio-converter",
+      "html_url": "https://github.com/umbradev315/ffmpeg-video-audio-converter",
+      "description": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality.",
+      "language": "Kotlin",
+      "topics": [
+        "audio-converter",
+        "audio-encoding",
+        "audio-processing",
+        "batch-processing",
+        "desktop-app",
+        "ffmpeg",
+        "ffmpeg-gui",
+        "gui",
+        "media-analysis",
+        "media-converter",
+        "media-tools",
+        "multimedia",
+        "open-source",
+        "psnr",
+        "ssim",
+        "video-converter",
+        "video-encoding",
+        "video-processing",
+        "vmaf",
+        "windows"
+      ],
+      "stars": 1328,
+      "forks": 1,
+      "created_at": "2026-11-23T21:37:25Z",
+      "pushed_at": "2026-11-23T21:37:49Z",
+      "updated_at": "2026-11-28T10:40:45Z",
+      "stars_per_day": 332.0,
+      "age_days": 4
+    },
+    {
+      "full_name": "nocta1554/windows-video-downloader-gui",
+      "name": "windows-video-downloader-gui",
+      "html_url": "https://github.com/nocta1554/windows-video-downloader-gui",
+      "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
+      "language": "C++",
+      "topics": [
+        "audio",
+        "c-plus-plus",
+        "desktop-application",
+        "downloader",
+        "graphical-interface",
+        "gui",
+        "media-downloader",
+        "nana",
+        "open-source",
+        "video",
+        "video-downloader",
+        "windows",
+        "windows-application",
+        "youtube",
+        "youtube-dl",
+        "youtube-downloader",
+        "yt-dlp"
+      ],
+      "stars": 1322,
+      "forks": 0,
+      "created_at": "2026-11-27T15:39:05Z",
+      "pushed_at": "2026-11-27T15:41:56Z",
+      "updated_at": "2026-11-28T13:59:57Z",
+      "stars_per_day": 1322.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "Loris-593/notebook-fan-control-windows",
+      "name": "notebook-fan-control-windows",
+      "html_url": "https://github.com/Loris-593/notebook-fan-control-windows",
+      "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
+      "language": "C#",
+      "topics": [
+        "c-sharp",
+        "computer",
+        "desktop-application",
+        "dotnet",
+        "fan-control",
+        "fan-speed-control",
+        "hardware",
+        "laptop",
+        "linux",
+        "mono",
+        "notebook",
+        "open-source",
+        "performance",
+        "system-monitoring",
+        "temperature",
+        "windows"
+      ],
+      "stars": 1287,
+      "forks": 0,
+      "created_at": "2026-11-27T15:11:59Z",
+      "pushed_at": "2026-11-27T15:12:28Z",
+      "updated_at": "2026-11-28T13:47:04Z",
+      "stars_per_day": 1287.0,
+      "age_days": 1
     },
     {
       "full_name": "Umbra9179/clipboard-history-manager-windows",
@@ -573,61 +942,48 @@
         "windows-application",
         "winui"
       ],
-      "stars": 1270,
+      "stars": 1275,
       "forks": 1,
       "created_at": "2026-11-23T21:40:15Z",
       "pushed_at": "2026-11-23T21:40:42Z",
-      "updated_at": "2026-11-27T18:33:11Z",
-      "stars_per_day": 423.3,
-      "age_days": 3
+      "updated_at": "2026-11-28T12:22:44Z",
+      "stars_per_day": 318.8,
+      "age_days": 4
     },
     {
-      "full_name": "deterministic-machines/deslop-please",
-      "name": "deslop-please",
-      "html_url": "https://github.com/deterministic-machines/deslop-please",
-      "description": "Bring (back) sanity to your code",
-      "language": "Rust",
-      "topics": [],
-      "stars": 1246,
-      "forks": 63,
-      "created_at": "2026-11-22T05:36:03Z",
-      "pushed_at": "2026-11-27T18:02:34Z",
-      "updated_at": "2026-11-27T18:33:21Z",
-      "stars_per_day": 249.2,
-      "age_days": 5
-    },
-    {
-      "full_name": "ZigZagBoi1/ScarlettPort",
-      "name": "ScarlettPort",
-      "html_url": "https://github.com/ZigZagBoi1/ScarlettPort",
-      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
-      "language": "Rust",
+      "full_name": "Riven-639/windows-dwm-blur-glass-customizer",
+      "name": "windows-dwm-blur-glass-customizer",
+      "html_url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
+      "description": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
+      "language": "C++",
       "topics": [
-        "amd",
-        "compatibility-layer",
-        "d3d12",
-        "directx12",
-        "dxil",
-        "game-port",
-        "native-port",
-        "nvidia",
-        "pc-port",
-        "rust",
-        "shader-recompiler",
-        "shader-translation",
-        "victory",
+        "acrylic",
+        "aero",
+        "aeroglass",
+        "blur",
+        "c",
+        "desktop",
+        "desktop-customization",
+        "dwm",
+        "glass",
+        "mica",
+        "personalization",
+        "transparency",
+        "visual-effects",
+        "win10",
+        "win11",
         "windows",
-        "xbox",
-        "xbox-series-s",
-        "xbox-series-x"
+        "windows-10",
+        "windows-11",
+        "windows-customization"
       ],
-      "stars": 1161,
-      "forks": 158,
-      "created_at": "2026-11-24T09:36:26Z",
-      "pushed_at": "2026-11-27T18:33:49Z",
-      "updated_at": "2026-11-27T18:30:48Z",
-      "stars_per_day": 387.0,
-      "age_days": 3
+      "stars": 1241,
+      "forks": 0,
+      "created_at": "2026-11-27T15:20:45Z",
+      "pushed_at": "2026-11-27T15:21:21Z",
+      "updated_at": "2026-11-28T13:05:41Z",
+      "stars_per_day": 1241.0,
+      "age_days": 1
     },
     {
       "full_name": "solv4626/steam-achievement-manager-windows",
@@ -654,277 +1010,13 @@
         "steam-achievement-manager",
         "windows"
       ],
-      "stars": 1098,
+      "stars": 1237,
       "forks": 1,
       "created_at": "2026-11-23T21:31:33Z",
       "pushed_at": "2026-11-23T21:32:09Z",
-      "updated_at": "2026-11-27T18:33:24Z",
-      "stars_per_day": 366.0,
-      "age_days": 3
-    },
-    {
-      "full_name": "kai415-debug/ffmpeg-video-audio-converter",
-      "name": "ffmpeg-video-audio-converter",
-      "html_url": "https://github.com/kai415-debug/ffmpeg-video-audio-converter",
-      "description": "Free Windows FFmpeg GUI for video and audio conversion, batch transcoding, and multimedia format encoding.",
-      "language": "C++",
-      "topics": [
-        "audio",
-        "audio-converter",
-        "conversion",
-        "converter-encoding",
-        "cpp",
-        "desktop",
-        "ffmpeg",
-        "ffmpeg-wrapper",
-        "gui",
-        "media-converter",
-        "media-processing",
-        "multimedia",
-        "open-source",
-        "qml",
-        "qt5",
-        "transcoding",
-        "video",
-        "video-converter",
-        "video-encoding",
-        "windows"
-      ],
-      "stars": 1067,
-      "forks": 0,
-      "created_at": "2026-11-23T21:32:56Z",
-      "pushed_at": "2026-11-23T21:33:23Z",
-      "updated_at": "2026-11-27T18:29:56Z",
-      "stars_per_day": 355.7,
-      "age_days": 3
-    },
-    {
-      "full_name": "lsernau/grh-lean",
-      "name": "grh-lean",
-      "html_url": "https://github.com/lsernau/grh-lean",
-      "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-      "language": "Lean",
-      "topics": [],
-      "stars": 1019,
-      "forks": 112,
-      "created_at": "2026-11-25T20:42:55Z",
-      "pushed_at": "2026-11-25T20:45:04Z",
-      "updated_at": "2026-11-27T18:22:54Z",
-      "stars_per_day": 1019.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "sybil-solutions/skill-distill",
-      "name": "skill-distill",
-      "html_url": "https://github.com/sybil-solutions/skill-distill",
-      "description": "Distill a good Claude Code / Codex session into a skill an open-weight model can follow to reproduce the task",
-      "language": "Python",
-      "topics": [],
-      "stars": 989,
-      "forks": 84,
-      "created_at": "2026-11-21T01:43:00Z",
-      "pushed_at": "2026-11-21T03:48:01Z",
-      "updated_at": "2026-11-27T18:32:08Z",
-      "stars_per_day": 164.8,
-      "age_days": 6
-    },
-    {
-      "full_name": "xikhar/papercraft",
-      "name": "papercraft",
-      "html_url": "https://github.com/xikhar/papercraft",
-      "description": "Agent skill to build games, interactive scenes, web pages and animations in a handcrafted pop-up papercraft style",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 925,
-      "forks": 100,
-      "created_at": "2026-11-21T00:29:56Z",
-      "pushed_at": "2026-11-21T17:37:19Z",
-      "updated_at": "2026-11-27T18:22:25Z",
-      "stars_per_day": 154.2,
-      "age_days": 6
-    },
-    {
-      "full_name": "zortos293/XSEmu",
-      "name": "XSEmu",
-      "html_url": "https://github.com/zortos293/XSEmu",
-      "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
-      "language": "Rust",
-      "topics": [
-        "compatibility-layer",
-        "d3d12",
-        "dxil",
-        "emulator",
-        "gdk",
-        "hlsl",
-        "rdna2",
-        "rust",
-        "shader-recompiler",
-        "windows",
-        "xbox",
-        "xbox-series"
-      ],
-      "stars": 880,
-      "forks": 61,
-      "created_at": "2026-11-23T12:57:17Z",
-      "pushed_at": "2026-11-27T15:36:06Z",
-      "updated_at": "2026-11-27T18:28:35Z",
-      "stars_per_day": 220.0,
+      "updated_at": "2026-11-28T07:14:35Z",
+      "stars_per_day": 309.2,
       "age_days": 4
-    },
-    {
-      "full_name": "DoubleGhosty/cool_fox",
-      "name": "cool_fox",
-      "html_url": "https://github.com/DoubleGhosty/cool_fox",
-      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
-      "language": "Rust",
-      "topics": [],
-      "stars": 839,
-      "forks": 462,
-      "created_at": "2026-11-26T08:48:31Z",
-      "pushed_at": "2026-11-27T11:03:32Z",
-      "updated_at": "2026-11-27T18:14:37Z",
-      "stars_per_day": 839.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "name": "awesome-gta6-reverse-engineering",
-      "html_url": "https://github.com/Ahmet-Dedeler/awesome-gta6-reverse-engineering",
-      "description": "Curated list of open-source GTA VI (GTA 6) reverse engineering tools, RAGE 9 / RPF9 archive explorers, TTPF texture & ADAT/AWC audio decoders, format docs, and Xbox Series / PS5 translation layers.",
-      "language": "HTML",
-      "topics": [
-        "awesome",
-        "awesome-list",
-        "game-preservation",
-        "grand-theft-auto-vi",
-        "gta-6",
-        "gta-vi",
-        "gta6",
-        "gtavi",
-        "modding",
-        "rage9",
-        "rdna2",
-        "recompilation",
-        "reverse-engineering",
-        "rpf9",
-        "rust",
-        "scarlett",
-        "ttpf",
-        "xbox-series"
-      ],
-      "stars": 827,
-      "forks": 50,
-      "created_at": "2026-11-21T17:08:48Z",
-      "pushed_at": "2026-11-26T22:26:05Z",
-      "updated_at": "2026-11-27T18:31:14Z",
-      "stars_per_day": 137.8,
-      "age_days": 6
-    },
-    {
-      "full_name": "erkamyaman/safe-anything",
-      "name": "safe-anything",
-      "html_url": "https://github.com/erkamyaman/safe-anything",
-      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "cli",
-        "codex",
-        "cursor",
-        "devsecops",
-        "mcp",
-        "osv",
-        "owasp",
-        "rust",
-        "sast",
-        "secret-scanning",
-        "secrets",
-        "security",
-        "security-scanner",
-        "sql-injection",
-        "vulnerability",
-        "vulnerability-scanner",
-        "xss"
-      ],
-      "stars": 820,
-      "forks": 90,
-      "created_at": "2026-11-22T16:44:10Z",
-      "pushed_at": "2026-11-27T18:29:53Z",
-      "updated_at": "2026-11-27T17:59:49Z",
-      "stars_per_day": 164.0,
-      "age_days": 5
-    },
-    {
-      "full_name": "olive527/steam-library-manager-windows",
-      "name": "steam-library-manager-windows",
-      "html_url": "https://github.com/olive527/steam-library-manager-windows",
-      "description": "Free Windows game library manager and backup tool for Steam, Origin and Ubisoft Connect with multi-library support.",
-      "language": "C#",
-      "topics": [
-        "backup",
-        "backup-tool",
-        "csharp",
-        "desktop",
-        "dotnet",
-        "game-backup",
-        "game-library",
-        "game-manager",
-        "gaming",
-        "open-source",
-        "origin",
-        "origin-games",
-        "steam",
-        "steam-games",
-        "uplay",
-        "uplay-games",
-        "windows",
-        "wpf"
-      ],
-      "stars": 792,
-      "forks": 0,
-      "created_at": "2026-11-23T21:18:03Z",
-      "pushed_at": "2026-11-23T21:18:52Z",
-      "updated_at": "2026-11-27T18:33:17Z",
-      "stars_per_day": 264.0,
-      "age_days": 3
-    },
-    {
-      "full_name": "Basil0879/steam-game-idler",
-      "name": "steam-game-idler",
-      "html_url": "https://github.com/Basil0879/steam-game-idler",
-      "description": "Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows.",
-      "language": "TypeScript",
-      "topics": [
-        "achievement-management",
-        "archisteamfarm",
-        "asf",
-        "automation",
-        "desktop",
-        "idle-master",
-        "idlemaster",
-        "linux",
-        "open-source",
-        "steam",
-        "steam-api",
-        "steam-bot",
-        "steam-farm",
-        "steam-game-idler",
-        "steam-games",
-        "steam-idler",
-        "steam-inventory",
-        "steamkit2",
-        "steamworks",
-        "windows"
-      ],
-      "stars": 759,
-      "forks": 0,
-      "created_at": "2026-11-23T21:19:48Z",
-      "pushed_at": "2026-11-23T21:20:45Z",
-      "updated_at": "2026-11-27T18:33:29Z",
-      "stars_per_day": 253.0,
-      "age_days": 3
     }
   ],
   "hn_items": [
@@ -1003,93 +1095,89 @@
     {
       "title": "The mental toll of working in tech",
       "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
-      "reactions": 100,
-      "comments": 32,
+      "reactions": 108,
+      "comments": 47,
       "published_at": "2026-11-25T14:05:36Z"
     },
     {
       "title": "The Price You Pay for Passion",
       "url": "https://dev.to/thethirdcup/the-price-you-pay-for-passion-3h5l",
-      "reactions": 150,
-      "comments": 98,
+      "reactions": 166,
+      "comments": 100,
       "published_at": "2026-11-25T08:29:06Z"
     },
     {
       "title": "What are you Grateful for this Thanksgiving?",
       "url": "https://dev.to/francistrdev/what-are-you-grateful-for-this-thanksgiving-4570",
-      "reactions": 186,
-      "comments": 92,
+      "reactions": 189,
+      "comments": 96,
       "published_at": "2026-11-23T14:42:00Z"
     },
     {
       "title": "The Third Cup: Change Never Sleeps",
       "url": "https://dev.to/thethirdcup/the-third-cup-change-never-sleeps-2ldf",
-      "reactions": 123,
+      "reactions": 125,
       "comments": 58,
       "published_at": "2026-11-23T07:09:21Z"
+    },
+    {
+      "title": "What was your win this week!?",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
+      "reactions": 90,
+      "comments": 46,
+      "published_at": "2026-11-27T14:00:00Z"
     },
     {
       "title": "Dead Keys: I Brought Back the Typing Games. Kiro Did the Heavy Lifting.",
       "url": "https://dev.to/earlgreyhot1701d/dead-keys-i-brought-back-the-typing-games-kiro-did-the-heavy-lifting-5gc2",
       "reactions": 105,
-      "comments": 67,
+      "comments": 71,
       "published_at": "2026-11-21T18:23:38Z"
     },
     {
       "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
       "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
-      "reactions": 107,
-      "comments": 52,
-      "published_at": "2026-11-25T15:26:38Z"
-    },
-    {
-      "title": "What was your win this week!?",
-      "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
-      "reactions": 52,
-      "comments": 26,
-      "published_at": "2026-11-27T14:00:00Z"
-    },
-    {
-      "title": "The Chairs Are Back. The Coffee Is On. \u2615",
-      "url": "https://dev.to/thethirdcup/the-chairs-are-back-the-coffee-is-on-243p",
-      "reactions": 123,
+      "reactions": 111,
       "comments": 64,
-      "published_at": "2026-11-21T11:24:29Z"
+      "published_at": "2026-11-25T15:26:38Z"
     },
     {
       "title": "Necoz Is Building a New House!! \ud83d\udef8 All Cats, Follow Me!! \ud83d\udc08\ud83d\ude80",
       "url": "https://dev.to/necoz/necoz-is-building-a-new-house-all-cats-follow-me-530n",
-      "reactions": 117,
+      "reactions": 118,
       "comments": 54,
       "published_at": "2026-11-22T13:27:10Z"
+    },
+    {
+      "title": "Nostalgia and the AI Productivity Paradox",
+      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
+      "reactions": 97,
+      "comments": 68,
+      "published_at": "2026-11-26T08:03:09Z"
     },
     {
       "title": "I Know It's You, But I Can't Prove It",
       "url": "https://dev.to/codingwithjiro/i-know-its-you-but-i-cant-prove-it-39i2",
       "reactions": 31,
-      "comments": 17,
+      "comments": 20,
       "published_at": "2026-11-25T12:24:08Z"
     }
   ],
   "languages": [
     [
       "Rust",
-      13
-    ],
-    [
-      "JavaScript",
-      3
-    ],
-    [
-      "TypeScript",
-      3
+      8
     ],
     [
       "C#",
-      2
+      6
     ],
     [
       "C++",
+      6
+    ],
+    [
+      "JavaScript",
       2
     ],
     [
@@ -1105,53 +1193,101 @@
       1
     ],
     [
-      "HTML",
+      "Haskell",
       1
     ],
     [
-      "Lean",
+      "Kotlin",
+      1
+    ],
+    [
+      "TypeScript",
       1
     ]
   ],
   "topics": [
     [
       "windows",
-      11
-    ],
-    [
-      "rust",
-      9
+      19
     ],
     [
       "open-source",
-      7
+      12
     ],
     [
       "desktop",
+      11
+    ],
+    [
+      "desktop-application",
+      7
+    ],
+    [
+      "productivity",
+      7
+    ],
+    [
+      "cross-platform",
       6
     ],
     [
-      "claude-code",
+      "desktop-app",
+      6
+    ],
+    [
+      "dotnet",
+      6
+    ],
+    [
+      "linux",
+      6
+    ],
+    [
+      "acrylic",
       4
     ],
     [
-      "codex",
+      "gui",
       4
     ],
     [
-      "mcp",
+      "mica",
       4
     ],
     [
-      "steam",
+      "rust",
       4
     ],
     [
-      "ai-agents",
+      "transparency",
+      4
+    ],
+    [
+      "windows-11",
+      4
+    ],
+    [
+      "blur",
       3
     ],
     [
-      "compatibility-layer",
+      "c-plus-plus",
+      3
+    ],
+    [
+      "clipboard",
+      3
+    ],
+    [
+      "customization",
+      3
+    ],
+    [
+      "desktop-customization",
+      3
+    ],
+    [
+      "game-development",
       3
     ],
     [
@@ -1159,11 +1295,27 @@
       3
     ],
     [
-      "linux",
+      "macos",
       3
     ],
     [
-      "achievement-management",
+      "personalization",
+      3
+    ],
+    [
+      "windows-10",
+      3
+    ],
+    [
+      "windows-customization",
+      3
+    ],
+    [
+      "aero",
+      2
+    ],
+    [
+      "aeroglass",
       2
     ],
     [
@@ -1171,11 +1323,31 @@
       2
     ],
     [
+      "ai-agents",
+      2
+    ],
+    [
       "automation",
       2
     ],
     [
-      "claude-code-plugin",
+      "claude-code",
+      2
+    ],
+    [
+      "clipboard-history",
+      2
+    ],
+    [
+      "clipboard-manager",
+      2
+    ],
+    [
+      "codex",
+      2
+    ],
+    [
+      "compatibility-layer",
       2
     ],
     [
@@ -1183,27 +1355,11 @@
       2
     ],
     [
-      "d3d12",
+      "csharp",
       2
     ],
     [
-      "desktop-app",
-      2
-    ],
-    [
-      "desktop-application",
-      2
-    ],
-    [
-      "dotnet",
-      2
-    ],
-    [
-      "dxil",
-      2
-    ],
-    [
-      "game-development",
+      "dwm",
       2
     ],
     [
@@ -1211,11 +1367,19 @@
       2
     ],
     [
-      "gui",
+      "game-mods",
       2
     ],
     [
-      "macos",
+      "gtk",
+      2
+    ],
+    [
+      "image-processing",
+      2
+    ],
+    [
+      "keyboard",
       2
     ],
     [
@@ -1227,23 +1391,11 @@
       2
     ],
     [
-      "productivity",
+      "qt",
       2
     ],
     [
-      "rdna2",
-      2
-    ],
-    [
-      "shader-recompiler",
-      2
-    ],
-    [
-      "steam-games",
-      2
-    ],
-    [
-      "tauri",
+      "steam",
       2
     ],
     [
@@ -1251,43 +1403,35 @@
       2
     ],
     [
-      "windows-10",
+      "video",
       2
     ],
     [
-      "windows-11",
+      "win10",
       2
     ],
     [
-      "xbox",
+      "win11",
       2
     ],
     [
-      "xbox-series",
+      "windows-application",
       2
     ],
     [
-      "3d",
+      "winui",
+      2
+    ],
+    [
+      "youtube",
+      2
+    ],
+    [
+      "achievement-management",
       1
     ],
     [
       "achievements",
-      1
-    ],
-    [
-      "acrylic",
-      1
-    ],
-    [
-      "aero",
-      1
-    ],
-    [
-      "aeroglass",
-      1
-    ],
-    [
-      "ai-companion",
       1
     ],
     [
@@ -1296,18 +1440,6 @@
     ],
     [
       "amd",
-      1
-    ],
-    [
-      "android",
-      1
-    ],
-    [
-      "archisteamfarm",
-      1
-    ],
-    [
-      "asf",
       1
     ],
     [
@@ -1323,23 +1455,27 @@
       1
     ],
     [
+      "audio-encoding",
+      1
+    ],
+    [
+      "audio-processing",
+      1
+    ],
+    [
+      "avalonia",
+      1
+    ],
+    [
+      "avaloniaui",
+      1
+    ],
+    [
       "avx2",
       1
     ],
     [
-      "awesome",
-      1
-    ],
-    [
-      "awesome-list",
-      1
-    ],
-    [
-      "backup",
-      1
-    ],
-    [
-      "backup-tool",
+      "backdrop",
       1
     ],
     [
@@ -1347,39 +1483,35 @@
       1
     ],
     [
-      "blur",
+      "batch-processing",
       1
     ],
     [
-      "bongo-cat",
+      "bitbucket",
       1
     ],
     [
-      "bongocat",
+      "c",
       1
     ],
     [
-      "cli",
+      "c-sharp",
       1
     ],
     [
-      "clipboard",
+      "clipboard-sharing",
       1
     ],
     [
-      "clipboard-history",
+      "clipboard-sync",
       1
     ],
     [
-      "clipboard-manager",
+      "computer",
       1
     ],
     [
-      "conversion",
-      1
-    ],
-    [
-      "converter-encoding",
+      "configuration",
       1
     ],
     [
@@ -1387,15 +1519,15 @@
       1
     ],
     [
-      "cross-platform",
-      1
-    ],
-    [
-      "csharp",
-      1
-    ],
-    [
       "cursor",
+      1
+    ],
+    [
+      "d3d12",
+      1
+    ],
+    [
+      "dark-mode",
       1
     ],
     [
@@ -1411,19 +1543,7 @@
       1
     ],
     [
-      "desktop-customization",
-      1
-    ],
-    [
-      "desktop-pet",
-      1
-    ],
-    [
       "developer-tools",
-      1
-    ],
-    [
-      "devsecops",
       1
     ],
     [
@@ -1439,6 +1559,18 @@
       1
     ],
     [
+      "document-editor",
+      1
+    ],
+    [
+      "document-management",
+      1
+    ],
+    [
+      "downloader",
+      1
+    ],
+    [
       "dsh",
       1
     ],
@@ -1447,11 +1579,7 @@
       1
     ],
     [
-      "dwm",
-      1
-    ],
-    [
-      "emulator",
+      "dxil",
       1
     ],
     [
@@ -1459,7 +1587,15 @@
       1
     ],
     [
-      "ffi",
+      "explorer",
+      1
+    ],
+    [
+      "fan-control",
+      1
+    ],
+    [
+      "fan-speed-control",
       1
     ],
     [
@@ -1467,7 +1603,11 @@
       1
     ],
     [
-      "ffmpeg-wrapper",
+      "ffmpeg-gui",
+      1
+    ],
+    [
+      "file-sharing",
       1
     ],
     [
@@ -1475,31 +1615,19 @@
       1
     ],
     [
+      "fluent-design",
+      1
+    ],
+    [
+      "formal-verification",
+      1
+    ],
+    [
       "frame-generation",
       1
     ],
     [
-      "game-backup",
-      1
-    ],
-    [
-      "game-library",
-      1
-    ],
-    [
-      "game-manager",
-      1
-    ],
-    [
-      "game-mods",
-      1
-    ],
-    [
       "game-port",
-      1
-    ],
-    [
-      "game-preservation",
       1
     ],
     [
@@ -1523,7 +1651,39 @@
       1
     ],
     [
-      "gdk",
+      "git",
+      1
+    ],
+    [
+      "git-client",
+      1
+    ],
+    [
+      "git-gui",
+      1
+    ],
+    [
+      "git-lfs",
+      1
+    ],
+    [
+      "git-workflow",
+      1
+    ],
+    [
+      "gitea",
+      1
+    ],
+    [
+      "github",
+      1
+    ],
+    [
+      "gitlab",
+      1
+    ],
+    [
+      "glass",
       1
     ],
     [
@@ -1539,27 +1699,11 @@
       1
     ],
     [
-      "grand-theft-auto-vi",
+      "graphical-interface",
       1
     ],
     [
-      "gta-6",
-      1
-    ],
-    [
-      "gta-vi",
-      1
-    ],
-    [
-      "gta6",
-      1
-    ],
-    [
-      "gtavi",
-      1
-    ],
-    [
-      "gtk",
+      "gtk3",
       1
     ],
     [
@@ -1567,15 +1711,23 @@
       1
     ],
     [
-      "hlsl",
+      "hardware",
       1
     ],
     [
-      "idle-master",
+      "haskell",
       1
     ],
     [
-      "idlemaster",
+      "image-browser",
+      1
+    ],
+    [
+      "image-editor",
+      1
+    ],
+    [
+      "image-viewer",
       1
     ],
     [
@@ -1583,15 +1735,43 @@
       1
     ],
     [
+      "input-sharing",
+      1
+    ],
+    [
       "itch",
       1
     ],
     [
-      "keyboard-visualizer",
+      "key-mapping",
       1
     ],
     [
-      "kurocat",
+      "keybindings",
+      1
+    ],
+    [
+      "keyboard-layout",
+      1
+    ],
+    [
+      "keyboard-remapping",
+      1
+    ],
+    [
+      "keyboard-sharing",
+      1
+    ],
+    [
+      "kvm",
+      1
+    ],
+    [
+      "laptop",
+      1
+    ],
+    [
+      "libmpv",
       1
     ],
     [
@@ -1607,7 +1787,11 @@
       1
     ],
     [
-      "mcp-server",
+      "mcp",
+      1
+    ],
+    [
+      "media-analysis",
       1
     ],
     [
@@ -1615,11 +1799,11 @@
       1
     ],
     [
-      "media-processing",
+      "media-downloader",
       1
     ],
     [
-      "mica",
+      "media-tools",
       1
     ],
     [
@@ -1631,7 +1815,27 @@
       1
     ],
     [
+      "modmanager",
+      1
+    ],
+    [
+      "mono",
+      1
+    ],
+    [
+      "mouse",
+      1
+    ],
+    [
+      "mouse-sharing",
+      1
+    ],
+    [
       "mpv",
+      1
+    ],
+    [
+      "multi-monitor",
       1
     ],
     [
@@ -1639,7 +1843,7 @@
       1
     ],
     [
-      "napi-rs",
+      "nana",
       1
     ],
     [
@@ -1651,35 +1855,15 @@
       1
     ],
     [
-      "nodejs",
+      "networking",
       1
     ],
     [
-      "obs-studio",
-      1
-    ],
-    [
-      "optimization",
-      1
-    ],
-    [
-      "origin",
-      1
-    ],
-    [
-      "origin-games",
+      "notebook",
       1
     ],
     [
       "osdev",
-      1
-    ],
-    [
-      "osv",
-      1
-    ],
-    [
-      "owasp",
       1
     ],
     [
@@ -1691,27 +1875,47 @@
       1
     ],
     [
+      "pdf",
+      1
+    ],
+    [
+      "pdf-editor",
+      1
+    ],
+    [
+      "pdf-manipulation",
+      1
+    ],
+    [
+      "pdf-merger",
+      1
+    ],
+    [
+      "pdf-organizer",
+      1
+    ],
+    [
+      "pdf-splitter",
+      1
+    ],
+    [
+      "pdf-tools",
+      1
+    ],
+    [
       "performance",
       1
     ],
     [
-      "personalization",
+      "photo-viewer",
       1
     ],
     [
-      "profiler",
+      "psnr",
       1
     ],
     [
-      "pyo3",
-      1
-    ],
-    [
-      "python",
-      1
-    ],
-    [
-      "qml",
+      "python3",
       1
     ],
     [
@@ -1719,55 +1923,19 @@
       1
     ],
     [
+      "qt6",
+      1
+    ],
+    [
       "qwen",
       1
     ],
     [
-      "rage9",
+      "remote-control",
       1
     ],
     [
-      "recompilation",
-      1
-    ],
-    [
-      "reverse-engineering",
-      1
-    ],
-    [
-      "rewrite-it-in-rust",
-      1
-    ],
-    [
-      "rpf9",
-      1
-    ],
-    [
-      "ruby",
-      1
-    ],
-    [
-      "sast",
-      1
-    ],
-    [
-      "scarlett",
-      1
-    ],
-    [
-      "secret-scanning",
-      1
-    ],
-    [
-      "secrets",
-      1
-    ],
-    [
-      "security",
-      1
-    ],
-    [
-      "security-scanner",
+      "shader-recompiler",
       1
     ],
     [
@@ -1775,11 +1943,31 @@
       1
     ],
     [
+      "shell",
+      1
+    ],
+    [
+      "slideshow",
+      1
+    ],
+    [
       "sponsorblock",
       1
     ],
     [
-      "sql-injection",
+      "ssh",
+      1
+    ],
+    [
+      "ssim",
+      1
+    ],
+    [
+      "stardew-valley",
+      1
+    ],
+    [
+      "stardew-valley-mods",
       1
     ],
     [
@@ -1787,39 +1975,27 @@
       1
     ],
     [
-      "steam-api",
-      1
-    ],
-    [
-      "steam-bot",
-      1
-    ],
-    [
-      "steam-farm",
-      1
-    ],
-    [
-      "steam-game-idler",
-      1
-    ],
-    [
-      "steam-idler",
-      1
-    ],
-    [
-      "steam-inventory",
-      1
-    ],
-    [
-      "steamkit2",
-      1
-    ],
-    [
-      "steamworks",
-      1
-    ],
-    [
       "swift",
+      1
+    ],
+    [
+      "synchronization",
+      1
+    ],
+    [
+      "system-monitoring",
+      1
+    ],
+    [
+      "tauri",
+      1
+    ],
+    [
+      "temperature",
+      1
+    ],
+    [
+      "themes",
       1
     ],
     [
@@ -1831,27 +2007,7 @@
       1
     ],
     [
-      "transcoding",
-      1
-    ],
-    [
       "transformer",
-      1
-    ],
-    [
-      "transparency",
-      1
-    ],
-    [
-      "ttpf",
-      1
-    ],
-    [
-      "typescript",
-      1
-    ],
-    [
-      "typing-cat",
       1
     ],
     [
@@ -1863,15 +2019,15 @@
       1
     ],
     [
-      "uplay",
-      1
-    ],
-    [
-      "uplay-games",
+      "user-interface",
       1
     ],
     [
       "utility",
+      1
+    ],
+    [
+      "version-control",
       1
     ],
     [
@@ -1883,11 +2039,11 @@
       1
     ],
     [
-      "video",
+      "video-converter",
       1
     ],
     [
-      "video-converter",
+      "video-downloader",
       1
     ],
     [
@@ -1895,11 +2051,23 @@
       1
     ],
     [
-      "vulnerability",
+      "video-processing",
       1
     ],
     [
-      "vulnerability-scanner",
+      "visual-effects",
+      1
+    ],
+    [
+      "vmaf",
+      1
+    ],
+    [
+      "webm",
+      1
+    ],
+    [
+      "webm-support",
       1
     ],
     [
@@ -1907,11 +2075,11 @@
       1
     ],
     [
-      "win10",
+      "win32",
       1
     ],
     [
-      "win11",
+      "windows-app",
       1
     ],
     [
@@ -1919,23 +2087,27 @@
       1
     ],
     [
-      "windows-application",
+      "windows-explorer",
       1
     ],
     [
-      "windows-customization",
+      "windows10",
       1
     ],
     [
-      "winui",
-      1
-    ],
-    [
-      "wpf",
+      "windows11",
       1
     ],
     [
       "x86-64",
+      1
+    ],
+    [
+      "xaml-islands",
+      1
+    ],
+    [
+      "xbox",
       1
     ],
     [
@@ -1947,15 +2119,19 @@
       1
     ],
     [
-      "xss",
-      1
-    ],
-    [
-      "youtube",
-      1
-    ],
-    [
       "youtube-client",
+      1
+    ],
+    [
+      "youtube-dl",
+      1
+    ],
+    [
+      "youtube-downloader",
+      1
+    ],
+    [
+      "yt-dlp",
       1
     ]
   ]

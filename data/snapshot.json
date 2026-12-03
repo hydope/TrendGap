@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T06:17:43.615554+00:00",
-  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-11-25, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
+  "generated_at": "2026-12-03T10:49:34.842863+00:00",
+  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-11-26, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
   "sources": [
     {
       "name": "GitHub Search API",
-      "url": "https://api.github.com/search/repositories?q=created:%3E2026-11-25&sort=stars&order=desc&per_page=30",
+      "url": "https://api.github.com/search/repositories?q=created:%3E2026-11-26&sort=stars&order=desc&per_page=30",
       "status": "ok",
       "note": "Unauthenticated, no key. Search API returns max 1,000 results per query; this snapshot uses the first 30."
     },
@@ -28,80 +28,66 @@
       "kind": "language",
       "count_in_snapshot": 9,
       "hn_mentions": 0,
-      "devto_mentions": 0
+      "devto_mentions": 1
+    },
+    {
+      "name": "C",
+      "kind": "language",
+      "count_in_snapshot": 5,
+      "hn_mentions": 18,
+      "devto_mentions": 13
     },
     {
       "name": "Python",
-      "kind": "language",
-      "count_in_snapshot": 8,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "TypeScript",
       "kind": "language",
       "count_in_snapshot": 5,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "cli",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "windows",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "C",
+      "name": "TypeScript",
       "kind": "language",
-      "count_in_snapshot": 3,
-      "hn_mentions": 18,
-      "devto_mentions": 14
-    },
-    {
-      "name": "mcp",
-      "kind": "topic",
-      "count_in_snapshot": 3,
+      "count_in_snapshot": 4,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
       "name": "rust",
       "kind": "topic",
-      "count_in_snapshot": 3,
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 1
+    },
+    {
+      "name": "Go",
+      "kind": "language",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 1
+    },
+    {
+      "name": "HTML",
+      "kind": "language",
+      "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "downloader",
+      "name": "ai-agents",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "pro",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 1,
-      "devto_mentions": 2
-    },
-    {
-      "name": "solana",
+      "name": "launcher",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "solana-trading-bot",
+      "name": "shaders",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
@@ -115,35 +101,42 @@
       "devto_mentions": 0
     },
     {
-      "name": "typescript",
+      "name": "windows",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "3d-vision",
+      "name": "3d",
       "kind": "topic",
       "count_in_snapshot": 1,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
+      "name": "3mf",
+      "kind": "topic",
+      "count_in_snapshot": 1,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "60fps",
+      "kind": "topic",
+      "count_in_snapshot": 1,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "C++",
+      "kind": "language",
+      "count_in_snapshot": 1,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
       "name": "GLSL",
-      "kind": "language",
-      "count_in_snapshot": 1,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "Go",
-      "kind": "language",
-      "count_in_snapshot": 1,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "HTML",
       "kind": "language",
       "count_in_snapshot": 1,
       "hn_mentions": 0,
@@ -157,14 +150,21 @@
       "devto_mentions": 0
     },
     {
-      "name": "Lua",
-      "kind": "language",
+      "name": "accessibility",
+      "kind": "topic",
       "count_in_snapshot": 1,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "agile",
+      "name": "agent-skills",
+      "kind": "topic",
+      "count_in_snapshot": 1,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "ai-security",
       "kind": "topic",
       "count_in_snapshot": 1,
       "hn_mentions": 0,
@@ -179,82 +179,37 @@
       "description": null,
       "language": "Rust",
       "topics": [],
-      "stars": 4500,
-      "forks": 582,
+      "stars": 5969,
+      "forks": 774,
       "created_at": "2026-11-27T20:42:34Z",
-      "pushed_at": "2026-12-02T03:20:29Z",
-      "updated_at": "2026-12-02T06:16:38Z",
-      "stars_per_day": 1125.0,
-      "age_days": 4
-    },
-    {
-      "full_name": "gary23w/f-ck_data_brokers",
-      "name": "f-ck_data_brokers",
-      "html_url": "https://github.com/gary23w/f-ck_data_brokers",
-      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
-      "language": "Python",
-      "topics": [
-        "ccpa",
-        "cli",
-        "data-brokers",
-        "data-deletion",
-        "gdpr",
-        "lgpd",
-        "mcp",
-        "mcp-server",
-        "opt-out",
-        "personal-data",
-        "pipeda",
-        "privacy",
-        "privacy-tools",
-        "python"
-      ],
-      "stars": 3793,
-      "forks": 365,
-      "created_at": "2026-11-26T17:53:07Z",
-      "pushed_at": "2026-12-02T00:06:40Z",
-      "updated_at": "2026-12-02T06:16:20Z",
-      "stars_per_day": 758.6,
+      "pushed_at": "2026-12-03T10:29:13Z",
+      "updated_at": "2026-12-03T10:47:54Z",
+      "stars_per_day": 1193.8,
       "age_days": 5
     },
     {
-      "full_name": "readmet3xt-lab/foxhound",
-      "name": "foxhound",
-      "html_url": "https://github.com/readmet3xt-lab/foxhound",
-      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
-      "language": "Rust",
-      "topics": [],
-      "stars": 2908,
-      "forks": 437,
-      "created_at": "2026-11-26T21:26:45Z",
-      "pushed_at": "2026-12-01T18:45:09Z",
-      "updated_at": "2026-12-02T06:14:38Z",
-      "stars_per_day": 581.6,
-      "age_days": 5
-    },
-    {
-      "full_name": "sol1560/Captae",
-      "name": "Captae",
-      "html_url": "https://github.com/sol1560/Captae",
-      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "full_name": "wrong-nebula/forma",
+      "name": "forma",
+      "html_url": "https://github.com/wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
       "topics": [
-        "browser-extension",
-        "downloader",
+        "3d",
+        "3mf",
+        "ai-agents",
+        "cad",
+        "gltf",
         "mcp",
-        "media-library",
         "rust",
-        "tauri",
-        "video-downloader",
-        "yt-dlp"
+        "step"
       ],
-      "stars": 1710,
-      "forks": 219,
-      "created_at": "2026-11-26T17:28:47Z",
-      "pushed_at": "2026-12-02T05:19:59Z",
-      "updated_at": "2026-12-02T06:02:16Z",
-      "stars_per_day": 342.0,
-      "age_days": 5
+      "stars": 2588,
+      "forks": 211,
+      "created_at": "2026-12-02T18:09:07Z",
+      "pushed_at": "2026-12-03T08:54:35Z",
+      "updated_at": "2026-12-03T10:49:31Z",
+      "stars_per_day": 2588.0,
+      "age_days": 1
     },
     {
       "full_name": "Nwflower/Reims-Go",
@@ -274,58 +229,43 @@
         "whpx",
         "windows"
       ],
-      "stars": 1588,
-      "forks": 146,
+      "stars": 1921,
+      "forks": 175,
       "created_at": "2026-11-28T10:38:22Z",
-      "pushed_at": "2026-12-02T04:05:11Z",
-      "updated_at": "2026-12-02T06:16:56Z",
-      "stars_per_day": 529.3,
-      "age_days": 3
-    },
-    {
-      "full_name": "beautifulrem/tdl-next",
-      "name": "tdl-next",
-      "html_url": "https://github.com/beautifulrem/tdl-next",
-      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-      "language": "Rust",
-      "topics": [
-        "cli",
-        "downloader",
-        "file-transfer",
-        "mtproto",
-        "ratatui",
-        "resumable-download",
-        "rust",
-        "tdl",
-        "telegram",
-        "telegram-downloader",
-        "telegram-export",
-        "telegram-uploader",
-        "tui",
-        "uploader"
-      ],
-      "stars": 1564,
-      "forks": 33,
-      "created_at": "2026-11-26T17:00:03Z",
-      "pushed_at": "2026-12-01T16:57:33Z",
-      "updated_at": "2026-12-02T06:00:53Z",
-      "stars_per_day": 312.8,
+      "pushed_at": "2026-12-03T10:00:11Z",
+      "updated_at": "2026-12-03T10:28:40Z",
+      "stars_per_day": 384.2,
       "age_days": 5
     },
     {
-      "full_name": "DoubleGhosty/cool_fox",
-      "name": "cool_fox",
-      "html_url": "https://github.com/DoubleGhosty/cool_fox",
-      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+      "full_name": "lobomfz/VIctory-xmem",
+      "name": "VIctory-xmem",
+      "html_url": "https://github.com/lobomfz/VIctory-xmem",
+      "description": null,
       "language": "Rust",
       "topics": [],
-      "stars": 1243,
-      "forks": 530,
-      "created_at": "2026-11-26T08:48:31Z",
-      "pushed_at": "2026-12-01T13:17:28Z",
-      "updated_at": "2026-12-02T06:09:48Z",
-      "stars_per_day": 248.6,
+      "stars": 1657,
+      "forks": 375,
+      "created_at": "2026-11-28T02:16:43Z",
+      "pushed_at": "2026-12-03T03:58:19Z",
+      "updated_at": "2026-12-03T10:48:37Z",
+      "stars_per_day": 331.4,
       "age_days": 5
+    },
+    {
+      "full_name": "mxhm11cr/WSM",
+      "name": "WSM",
+      "html_url": "https://github.com/mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "topics": [],
+      "stars": 1546,
+      "forks": 107,
+      "created_at": "2026-12-02T08:36:55Z",
+      "pushed_at": "2026-12-03T10:18:58Z",
+      "updated_at": "2026-12-03T10:49:06Z",
+      "stars_per_day": 1546.0,
+      "age_days": 1
     },
     {
       "full_name": "Wangdev0/ebti",
@@ -345,13 +285,13 @@
         "trading",
         "typescript"
       ],
-      "stars": 1160,
+      "stars": 1159,
       "forks": 132,
       "created_at": "2026-11-30T16:12:36Z",
       "pushed_at": "2026-12-01T10:49:09Z",
-      "updated_at": "2026-12-02T04:32:04Z",
-      "stars_per_day": 1160.0,
-      "age_days": 1
+      "updated_at": "2026-12-03T00:53:02Z",
+      "stars_per_day": 579.5,
+      "age_days": 2
     },
     {
       "full_name": "gokayfem/glsl-studies",
@@ -371,28 +311,13 @@
         "volume-rendering",
         "webgl2"
       ],
-      "stars": 1080,
-      "forks": 104,
+      "stars": 1138,
+      "forks": 112,
       "created_at": "2026-11-27T09:15:43Z",
       "pushed_at": "2026-11-30T13:13:54Z",
-      "updated_at": "2026-12-02T06:14:06Z",
-      "stars_per_day": 270.0,
-      "age_days": 4
-    },
-    {
-      "full_name": "lobomfz/VIctory-xmem",
-      "name": "VIctory-xmem",
-      "html_url": "https://github.com/lobomfz/VIctory-xmem",
-      "description": null,
-      "language": "Rust",
-      "topics": [],
-      "stars": 1061,
-      "forks": 244,
-      "created_at": "2026-11-28T02:16:43Z",
-      "pushed_at": "2026-12-02T05:12:25Z",
-      "updated_at": "2026-12-02T06:16:58Z",
-      "stars_per_day": 265.2,
-      "age_days": 4
+      "updated_at": "2026-12-03T10:49:13Z",
+      "stars_per_day": 189.7,
+      "age_days": 6
     },
     {
       "full_name": "ZiZc3/VI-Patch",
@@ -401,13 +326,13 @@
       "description": "VI patches for PS5",
       "language": "C",
       "topics": [],
-      "stars": 1053,
-      "forks": 39,
+      "stars": 1123,
+      "forks": 43,
       "created_at": "2026-11-27T02:41:47Z",
       "pushed_at": "2026-12-02T04:20:19Z",
-      "updated_at": "2026-12-02T05:57:20Z",
-      "stars_per_day": 210.6,
-      "age_days": 5
+      "updated_at": "2026-12-03T09:29:29Z",
+      "stars_per_day": 187.2,
+      "age_days": 6
     },
     {
       "full_name": "eikkapine/jaxe",
@@ -416,13 +341,43 @@
       "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
       "language": "Rust",
       "topics": [],
-      "stars": 920,
-      "forks": 143,
+      "stars": 1049,
+      "forks": 157,
       "created_at": "2026-11-27T13:53:26Z",
-      "pushed_at": "2026-12-01T22:30:30Z",
-      "updated_at": "2026-12-02T06:01:08Z",
-      "stars_per_day": 230.0,
-      "age_days": 4
+      "pushed_at": "2026-12-03T03:10:15Z",
+      "updated_at": "2026-12-03T10:45:41Z",
+      "stars_per_day": 209.8,
+      "age_days": 5
+    },
+    {
+      "full_name": "paipiange/uncensored-nsfw-ai-zh",
+      "name": "uncensored-nsfw-ai-zh",
+      "html_url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
+      "language": "HTML",
+      "topics": [],
+      "stars": 1021,
+      "forks": 217,
+      "created_at": "2026-12-01T11:45:03Z",
+      "pushed_at": "2026-12-02T23:35:02Z",
+      "updated_at": "2026-12-03T10:23:56Z",
+      "stars_per_day": 1021.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "EchoStretch/kstuff-ng",
+      "name": "kstuff-ng",
+      "html_url": "https://github.com/EchoStretch/kstuff-ng",
+      "description": null,
+      "language": "C",
+      "topics": [],
+      "stars": 1009,
+      "forks": 41,
+      "created_at": "2026-11-30T01:52:39Z",
+      "pushed_at": "2026-12-03T07:28:55Z",
+      "updated_at": "2026-12-03T10:37:06Z",
+      "stars_per_day": 336.3,
+      "age_days": 3
     },
     {
       "full_name": "dazacode/vilauncher",
@@ -441,125 +396,13 @@
         "tauri",
         "windows"
       ],
-      "stars": 917,
-      "forks": 93,
+      "stars": 936,
+      "forks": 96,
       "created_at": "2026-11-27T01:11:31Z",
-      "pushed_at": "2026-12-02T02:11:19Z",
-      "updated_at": "2026-12-02T06:17:25Z",
-      "stars_per_day": 183.4,
-      "age_days": 5
-    },
-    {
-      "full_name": "EchoStretch/kstuff-ng",
-      "name": "kstuff-ng",
-      "html_url": "https://github.com/EchoStretch/kstuff-ng",
-      "description": null,
-      "language": "C",
-      "topics": [],
-      "stars": 887,
-      "forks": 33,
-      "created_at": "2026-11-30T01:52:39Z",
-      "pushed_at": "2026-12-02T00:31:12Z",
-      "updated_at": "2026-12-02T05:56:21Z",
-      "stars_per_day": 443.5,
-      "age_days": 2
-    },
-    {
-      "full_name": "stonemillkeystone33/nsp-box-emulator-x64",
-      "name": "nsp-box-emulator-x64",
-      "html_url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
-      "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
-      "language": "Python",
-      "topics": [
-        "box",
-        "download",
-        "emulator",
-        "free",
-        "nsp",
-        "nsp-box",
-        "nsp-box-download",
-        "nsp-box-emulator",
-        "nsp-box-free",
-        "nsp-box-portable",
-        "nsp-box-pro",
-        "nsp-box-setup",
-        "portable",
-        "pro",
-        "setup",
-        "windows",
-        "x64"
-      ],
-      "stars": 671,
-      "forks": 13,
-      "created_at": "2026-11-30T20:31:14Z",
-      "pushed_at": "2026-11-30T20:31:34Z",
-      "updated_at": "2026-12-02T05:35:07Z",
-      "stars_per_day": 671.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "wespreadjam/openaeo",
-      "name": "openaeo",
-      "html_url": "https://github.com/wespreadjam/openaeo",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 667,
-      "forks": 65,
-      "created_at": "2026-11-29T19:24:32Z",
-      "pushed_at": "2026-12-01T08:18:23Z",
-      "updated_at": "2026-12-02T06:15:26Z",
-      "stars_per_day": 333.5,
-      "age_days": 2
-    },
-    {
-      "full_name": "HSgod/ps5-fpsunlocker-gta6",
-      "name": "ps5-fpsunlocker-gta6",
-      "html_url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
-      "description": "Unlock FPS and enable FrameGen on Vice City for jailbroken PS5, better than ever before [.elf]",
-      "language": "C",
-      "topics": [
-        "fpsunlocker",
-        "gta6",
-        "gtavi",
-        "ps5",
-        "ps5-payload"
-      ],
-      "stars": 663,
-      "forks": 35,
-      "created_at": "2026-11-26T08:38:39Z",
-      "pushed_at": "2026-12-01T22:07:35Z",
-      "updated_at": "2026-12-02T06:03:55Z",
-      "stars_per_day": 132.6,
-      "age_days": 5
-    },
-    {
-      "full_name": "oatraven/pro-tools-audio-x64",
-      "name": "pro-tools-audio-x64",
-      "html_url": "https://github.com/oatraven/pro-tools-audio-x64",
-      "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
-      "language": "Python",
-      "topics": [
-        "pro",
-        "pro-tools",
-        "pro-tools-2026",
-        "pro-tools-audio",
-        "pro-tools-audio-suite",
-        "pro-tools-audio-x64",
-        "pro-tools-full",
-        "pro-tools-portable",
-        "pro-tools-setup",
-        "pro-tools-vst3",
-        "pro-tools-windows",
-        "pro-tools-windows-download"
-      ],
-      "stars": 663,
-      "forks": 17,
-      "created_at": "2026-11-30T07:12:27Z",
-      "pushed_at": "2026-11-30T07:12:50Z",
-      "updated_at": "2026-12-02T05:34:59Z",
-      "stars_per_day": 663.0,
-      "age_days": 1
+      "pushed_at": "2026-12-03T05:04:00Z",
+      "updated_at": "2026-12-03T10:12:28Z",
+      "stars_per_day": 156.0,
+      "age_days": 6
     },
     {
       "full_name": "antfu/img-auto-parallax",
@@ -575,95 +418,79 @@
         "webgl",
         "webgpu"
       ],
-      "stars": 637,
-      "forks": 20,
+      "stars": 803,
+      "forks": 29,
       "created_at": "2026-11-30T07:59:14Z",
-      "pushed_at": "2026-12-02T03:06:32Z",
-      "updated_at": "2026-12-02T06:14:42Z",
-      "stars_per_day": 637.0,
-      "age_days": 1
+      "pushed_at": "2026-12-03T02:48:14Z",
+      "updated_at": "2026-12-03T10:46:43Z",
+      "stars_per_day": 267.7,
+      "age_days": 3
     },
     {
-      "full_name": "AttilaHuff/roblox-executor-x64",
-      "name": "roblox-executor-x64",
-      "html_url": "https://github.com/AttilaHuff/roblox-executor-x64",
-      "description": "Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download",
-      "language": "Lua",
+      "full_name": "wespreadjam/openaeo",
+      "name": "openaeo",
+      "html_url": "https://github.com/wespreadjam/openaeo",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 770,
+      "forks": 85,
+      "created_at": "2026-11-29T19:24:32Z",
+      "pushed_at": "2026-12-01T08:18:23Z",
+      "updated_at": "2026-12-03T09:07:46Z",
+      "stars_per_day": 256.7,
+      "age_days": 3
+    },
+    {
+      "full_name": "finiteloop/truss",
+      "name": "truss",
+      "html_url": "https://github.com/finiteloop/truss",
+      "description": "Truss is a programming language designed for agent-written software",
+      "language": "Rust",
+      "topics": [],
+      "stars": 683,
+      "forks": 44,
+      "created_at": "2026-11-30T05:06:40Z",
+      "pushed_at": "2026-12-03T09:57:50Z",
+      "updated_at": "2026-12-03T10:49:19Z",
+      "stars_per_day": 227.7,
+      "age_days": 3
+    },
+    {
+      "full_name": "Futureppo/fuck_baidunetdisk",
+      "name": "fuck_baidunetdisk",
+      "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
+      "description": "\u53bb\u4f60\u5988\u7684\u9650\u901f\uff0c\u767e\u5ea6\u7f51\u76d8\u4e0d\u9650\u901f\u4e0b\u8f7d\uff01",
+      "language": "Go",
       "topics": [
-        "cheat",
-        "executor",
-        "hack",
-        "keyless",
-        "luau",
-        "luau-executor",
-        "roblox",
-        "roblox-download-pc",
-        "roblox-executor",
-        "roblox-executor-x64",
-        "roblox-keyless",
-        "roblox-roblox",
-        "roblox-roblox-executor",
-        "roblox-script",
-        "robloxexecutor",
-        "robloxexecutor-setup",
-        "script-executor",
-        "windows"
+        "baidu",
+        "baidu-api",
+        "baidu-netdisk",
+        "baidu-pan",
+        "baidunetdisk",
+        "baidupan"
       ],
-      "stars": 628,
-      "forks": 12,
-      "created_at": "2026-11-30T05:39:37Z",
-      "pushed_at": "2026-12-02T05:31:57Z",
-      "updated_at": "2026-12-02T05:34:56Z",
-      "stars_per_day": 314.0,
+      "stars": 642,
+      "forks": 175,
+      "created_at": "2026-11-30T11:52:19Z",
+      "pushed_at": "2026-12-03T08:40:09Z",
+      "updated_at": "2026-12-03T10:48:28Z",
+      "stars_per_day": 321.0,
       "age_days": 2
     },
     {
-      "full_name": "Robbyant/lingbot-map-v2",
-      "name": "lingbot-map-v2",
-      "html_url": "https://github.com/Robbyant/lingbot-map-v2",
-      "description": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
-      "language": "Python",
-      "topics": [
-        "3d-vision",
-        "reconstruction",
-        "slam"
-      ],
-      "stars": 614,
-      "forks": 24,
-      "created_at": "2026-11-26T10:17:03Z",
-      "pushed_at": "2026-12-01T11:56:52Z",
-      "updated_at": "2026-12-02T06:14:27Z",
-      "stars_per_day": 122.8,
-      "age_days": 5
-    },
-    {
-      "full_name": "sherwinvishesh/clara",
-      "name": "clara",
-      "html_url": "https://github.com/sherwinvishesh/clara",
-      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
-      "language": "TypeScript",
-      "topics": [
-        "agile",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "git-worktree",
-        "kanban",
-        "markdown",
-        "mcp",
-        "model-context-protocol",
-        "project-management",
-        "typescript"
-      ],
-      "stars": 608,
-      "forks": 148,
-      "created_at": "2026-11-26T23:46:06Z",
-      "pushed_at": "2026-12-01T04:20:13Z",
-      "updated_at": "2026-12-02T06:15:36Z",
-      "stars_per_day": 121.6,
+      "full_name": "ReTerryDavis/ReVIctory",
+      "name": "ReVIctory",
+      "html_url": "https://github.com/ReTerryDavis/ReVIctory",
+      "description": null,
+      "language": "Rust",
+      "topics": [],
+      "stars": 637,
+      "forks": 138,
+      "created_at": "2026-11-27T20:34:18Z",
+      "pushed_at": "2026-12-03T07:38:53Z",
+      "updated_at": "2026-12-03T10:48:47Z",
+      "stars_per_day": 127.4,
       "age_days": 5
     },
     {
@@ -681,176 +508,241 @@
         "supply-chain-security",
         "yara"
       ],
-      "stars": 598,
-      "forks": 63,
+      "stars": 636,
+      "forks": 65,
       "created_at": "2026-11-27T16:43:35Z",
-      "pushed_at": "2026-12-01T21:30:14Z",
-      "updated_at": "2026-12-02T05:49:20Z",
-      "stars_per_day": 149.5,
+      "pushed_at": "2026-12-02T21:11:03Z",
+      "updated_at": "2026-12-03T10:41:20Z",
+      "stars_per_day": 127.2,
+      "age_days": 5
+    },
+    {
+      "full_name": "forguse/ref-to-pptx-skill",
+      "name": "ref-to-pptx-skill",
+      "html_url": "https://github.com/forguse/ref-to-pptx-skill",
+      "description": "Ref-to-PPTX \u00b7 \u4ece\u89c6\u89c9\u53c2\u8003\u62c6\u89e3\u5230\u53ef\u7f16\u8f91 PowerPoint \u7684\u5236\u4f5c Skill",
+      "language": "Python",
+      "topics": [],
+      "stars": 545,
+      "forks": 71,
+      "created_at": "2026-11-28T02:11:59Z",
+      "pushed_at": "2026-12-01T04:20:37Z",
+      "updated_at": "2026-12-03T08:10:19Z",
+      "stars_per_day": 109.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "mocasus/unprompted",
+      "name": "unprompted",
+      "html_url": "https://github.com/mocasus/unprompted",
+      "description": "Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+      "language": "JavaScript",
+      "topics": [
+        "accessibility",
+        "agent-skills",
+        "ai-agents",
+        "anti-slop",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "cursor",
+        "cursor-rules",
+        "design-system",
+        "design-tokens",
+        "hermes-agent",
+        "mcp-server",
+        "openclaw",
+        "shadcn-ui",
+        "tailwindcss",
+        "ui-design",
+        "wcag",
+        "web-design"
+      ],
+      "stars": 541,
+      "forks": 7,
+      "created_at": "2026-11-29T15:09:21Z",
+      "pushed_at": "2026-12-02T16:00:45Z",
+      "updated_at": "2026-12-03T10:38:23Z",
+      "stars_per_day": 180.3,
+      "age_days": 3
+    },
+    {
+      "full_name": "Danil0v3s/ui-catalogue",
+      "name": "ui-catalogue",
+      "html_url": "https://github.com/Danil0v3s/ui-catalogue",
+      "description": null,
+      "language": "HTML",
+      "topics": [],
+      "stars": 540,
+      "forks": 283,
+      "created_at": "2026-11-29T19:24:44Z",
+      "pushed_at": "2026-12-01T13:47:32Z",
+      "updated_at": "2026-12-03T10:39:48Z",
+      "stars_per_day": 180.0,
+      "age_days": 3
+    },
+    {
+      "full_name": "DEEIX-AI/cpui",
+      "name": "cpui",
+      "html_url": "https://github.com/DEEIX-AI/cpui",
+      "description": "Native desktop apps in Rust, rendered on the CPU.",
+      "language": "Rust",
+      "topics": [
+        "cpui",
+        "framework",
+        "gui",
+        "icons",
+        "immediate-mode",
+        "rust",
+        "ui"
+      ],
+      "stars": 528,
+      "forks": 26,
+      "created_at": "2026-11-28T09:44:59Z",
+      "pushed_at": "2026-12-03T10:25:51Z",
+      "updated_at": "2026-12-03T10:23:00Z",
+      "stars_per_day": 105.6,
+      "age_days": 5
+    },
+    {
+      "full_name": "firecrawl/yoji",
+      "name": "yoji",
+      "html_url": "https://github.com/firecrawl/yoji",
+      "description": "yoji is a minimal agentic workspace that organizes everything you need in one place, so you can stay focused on what matters.",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 510,
+      "forks": 47,
+      "created_at": "2026-11-27T22:17:06Z",
+      "pushed_at": "2026-12-03T02:23:08Z",
+      "updated_at": "2026-12-03T10:47:53Z",
+      "stars_per_day": 102.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "nullmoth/daisy",
+      "name": "daisy",
+      "html_url": "https://github.com/nullmoth/daisy",
+      "description": "Rewrites Windows programs, old 32-bit Mac apps and VST plug-ins into 64-bit Mac apps. Full source.",
+      "language": "C",
+      "topics": [],
+      "stars": 497,
+      "forks": 27,
+      "created_at": "2026-11-28T18:11:52Z",
+      "pushed_at": "2026-12-03T04:12:08Z",
+      "updated_at": "2026-12-03T10:22:05Z",
+      "stars_per_day": 124.2,
       "age_days": 4
     },
     {
-      "full_name": "egretprairie62787/solana-bot-cli",
-      "name": "solana-bot-cli",
-      "html_url": "https://github.com/egretprairie62787/solana-bot-cli",
-      "description": "Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana",
+      "full_name": "tshadofr/Leila",
+      "name": "Leila",
+      "html_url": "https://github.com/tshadofr/Leila",
+      "description": "GTA 6 on PC with one click. All the public port work merged with my own, in one launcher.",
       "language": "TypeScript",
       "topics": [
-        "pumpfun",
-        "sniper-bot",
-        "solana",
-        "solana-2026",
-        "solana-bot",
-        "solana-bot-cli",
-        "solana-github",
-        "solana-portable",
-        "solana-pro",
-        "solana-sniper-bot",
-        "solana-trading-bot",
-        "solana-windows"
+        "dlss",
+        "emulation",
+        "gta-vi",
+        "gta6",
+        "launcher",
+        "rust",
+        "tauri",
+        "xbox"
       ],
-      "stars": 590,
-      "forks": 13,
-      "created_at": "2026-11-30T04:27:26Z",
-      "pushed_at": "2026-11-30T04:27:49Z",
-      "updated_at": "2026-12-02T05:34:50Z",
-      "stars_per_day": 295.0,
-      "age_days": 2
+      "stars": 489,
+      "forks": 50,
+      "created_at": "2026-11-28T18:09:03Z",
+      "pushed_at": "2026-12-02T00:51:16Z",
+      "updated_at": "2026-12-03T10:12:11Z",
+      "stars_per_day": 122.2,
+      "age_days": 4
     },
     {
-      "full_name": "douglas3554/uniswap-v4-mev-bot",
-      "name": "uniswap-v4-mev-bot",
-      "html_url": "https://github.com/douglas3554/uniswap-v4-mev-bot",
-      "description": "Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot",
-      "language": "TypeScript",
-      "topics": [
-        "solana-trading-bot",
-        "uniswap",
-        "uniswap-v4",
-        "uniswap-v4-2026",
-        "uniswap-v4-mev",
-        "uniswap-v4-mev-bot",
-        "uniswap-v4-mev-bot-github",
-        "uniswap-v4-mev-sniper-bot",
-        "uniswap-v4-portable",
-        "uniswap-v4-windows",
-        "uniswapv4mev-bot",
-        "uniswapv4mevbot"
-      ],
-      "stars": 575,
-      "forks": 11,
-      "created_at": "2026-11-30T04:20:36Z",
-      "pushed_at": "2026-12-02T05:31:48Z",
-      "updated_at": "2026-12-02T05:35:23Z",
-      "stars_per_day": 287.5,
-      "age_days": 2
-    },
-    {
-      "full_name": "tantivyassembly/american-truck-simulator-companion-x64",
-      "name": "american-truck-simulator-companion-x64",
-      "html_url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
-      "description": "American Truck Simulator Companion, American Truck Simulator Companion Windows, American Truck Simulator Companion, American Truck Simulator",
+      "full_name": "NebuSec/ArtexPot",
+      "name": "ArtexPot",
+      "html_url": "https://github.com/NebuSec/ArtexPot",
+      "description": "Honeypots that hack the hacking agent back",
       "language": "Python",
-      "topics": [
-        "american",
-        "american-cheat",
-        "american-trainer",
-        "american-truck",
-        "american-truck-cheat",
-        "american-truck-mod-menu",
-        "american-truck-simulator",
-        "american-truck-simulator-cheat",
-        "american-truck-simulator-cheat-trai",
-        "american-truck-simulator-companion",
-        "american-truck-simulator-trainer",
-        "american-truck-trainer"
-      ],
-      "stars": 574,
-      "forks": 17,
-      "created_at": "2026-11-30T07:06:23Z",
-      "pushed_at": "2026-11-30T07:06:45Z",
-      "updated_at": "2026-12-02T05:34:59Z",
-      "stars_per_day": 574.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "Fanch-hui/agy-lab",
-      "name": "agy-lab",
-      "html_url": "https://github.com/Fanch-hui/agy-lab",
-      "description": "\u5c06\u4f60\u7684GPT\u8ba2\u9605\u3001\u7b2c\u4e09\u65b9\u6a21\u578b\u63a5\u5165agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
-      "language": "JavaScript",
-      "topics": [
-        "antigravity",
-        "antigravity-cli",
-        "antigravity-plugin",
-        "antigravity-plugins",
-        "chatgpt"
-      ],
-      "stars": 572,
-      "forks": 39,
-      "created_at": "2026-11-26T08:04:30Z",
-      "pushed_at": "2026-12-01T19:57:52Z",
-      "updated_at": "2026-12-02T02:59:54Z",
-      "stars_per_day": 114.4,
-      "age_days": 5
-    },
-    {
-      "full_name": "0x1A6C1A9Y/focus-clock",
-      "name": "focus-clock",
-      "html_url": "https://github.com/0x1A6C1A9Y/focus-clock",
-      "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose \u00e0 la fois.",
-      "language": "HTML",
       "topics": [],
-      "stars": 558,
-      "forks": 3,
-      "created_at": "2026-11-26T13:54:20Z",
-      "pushed_at": "2026-11-26T13:57:06Z",
-      "updated_at": "2026-12-02T02:27:48Z",
-      "stars_per_day": 111.6,
-      "age_days": 5
+      "stars": 481,
+      "forks": 195,
+      "created_at": "2026-11-30T23:33:35Z",
+      "pushed_at": "2026-12-01T15:02:46Z",
+      "updated_at": "2026-12-03T10:46:57Z",
+      "stars_per_day": 240.5,
+      "age_days": 2
     },
     {
-      "full_name": "DimitriFourny/fast-decomp",
-      "name": "fast-decomp",
-      "html_url": "https://github.com/DimitriFourny/fast-decomp",
-      "description": "Ultrafast x86-64 decompiler",
+      "full_name": "Lilpez/LPZ-Framegen",
+      "name": "LPZ-Framegen",
+      "html_url": "https://github.com/Lilpez/LPZ-Framegen",
+      "description": "Frame generation for PPSA38500 on a jailbroken PS5: 30 -> 60 FPS with MihawkGen + Guard",
+      "language": "C",
+      "topics": [
+        "60fps",
+        "frame-generation",
+        "framegen",
+        "gpu",
+        "homebrew",
+        "neural-network",
+        "ps5",
+        "ps5-jailbreak",
+        "ps5-payload",
+        "shaders"
+      ],
+      "stars": 481,
+      "forks": 22,
+      "created_at": "2026-11-29T16:33:46Z",
+      "pushed_at": "2026-12-02T12:29:22Z",
+      "updated_at": "2026-12-03T10:15:44Z",
+      "stars_per_day": 160.3,
+      "age_days": 3
+    },
+    {
+      "full_name": "LumineResearch/Lumine2",
+      "name": "Lumine2",
+      "html_url": "https://github.com/LumineResearch/Lumine2",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 457,
+      "forks": 46,
+      "created_at": "2026-11-30T13:16:58Z",
+      "pushed_at": "2026-12-03T03:17:47Z",
+      "updated_at": "2026-12-03T10:44:55Z",
+      "stars_per_day": 228.5,
+      "age_days": 2
+    },
+    {
+      "full_name": "Swordpdf/ps5-mvfg",
+      "name": "ps5-mvfg",
+      "html_url": "https://github.com/Swordpdf/ps5-mvfg",
+      "description": "Frame generation injected into PS5 games on a jailbroken PS5 Pro (private research)",
+      "language": "C",
+      "topics": [],
+      "stars": 456,
+      "forks": 59,
+      "created_at": "2026-11-29T15:07:54Z",
+      "pushed_at": "2026-12-03T03:59:55Z",
+      "updated_at": "2026-12-03T10:09:32Z",
+      "stars_per_day": 152.0,
+      "age_days": 3
+    },
+    {
+      "full_name": "vix0e0e/VIctory-LITE",
+      "name": "VIctory-LITE",
+      "html_url": "https://github.com/vix0e0e/VIctory-LITE",
+      "description": "VIctory LITE \u2014 VIctory fork optimized for 4 GB VRAM GPUs and 16 GB RAM (native 1080p menus/loading, low SHARED footprint, fast scene streaming)",
       "language": "Rust",
       "topics": [],
-      "stars": 537,
-      "forks": 46,
-      "created_at": "2026-11-26T08:03:46Z",
-      "pushed_at": "2026-11-29T16:55:38Z",
-      "updated_at": "2026-12-02T05:07:50Z",
-      "stars_per_day": 107.4,
+      "stars": 456,
+      "forks": 68,
+      "created_at": "2026-11-27T22:52:49Z",
+      "pushed_at": "2026-12-01T06:14:43Z",
+      "updated_at": "2026-12-03T09:04:22Z",
+      "stars_per_day": 91.2,
       "age_days": 5
-    },
-    {
-      "full_name": "statorwander4815/reaper-daw",
-      "name": "reaper-daw",
-      "html_url": "https://github.com/statorwander4815/reaper-daw",
-      "description": "Reaper Daw, Reaper Daw Windows, Reaper Daw, Reaper",
-      "language": "Python",
-      "topics": [
-        "reaper",
-        "reaper-2026",
-        "reaper-daw",
-        "reaper-full",
-        "reaper-portable",
-        "reaper-pro",
-        "reaper-setup",
-        "reaper-vst",
-        "reaper-vst3",
-        "reaper-windows",
-        "reaper-windows-download",
-        "vst3"
-      ],
-      "stars": 534,
-      "forks": 12,
-      "created_at": "2026-11-30T01:11:13Z",
-      "pushed_at": "2026-11-30T17:02:11Z",
-      "updated_at": "2026-12-02T05:34:59Z",
-      "stars_per_day": 267.0,
-      "age_days": 2
     }
   ],
   "hn_items": [
@@ -927,74 +819,74 @@
   ],
   "devto_items": [
     {
-      "title": "The mental toll of working in tech",
-      "url": "https://dev.to/klaudiagrz/the-mental-toll-of-working-in-tech-2m6k",
-      "reactions": 157,
-      "comments": 94,
-      "published_at": "2026-11-25T14:05:36Z"
-    },
-    {
-      "title": "The Price You Pay for Passion",
-      "url": "https://dev.to/thethirdcup/the-price-you-pay-for-passion-3h5l",
-      "reactions": 182,
-      "comments": 115,
-      "published_at": "2026-11-25T08:29:06Z"
-    },
-    {
       "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
       "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
-      "reactions": 167,
-      "comments": 78,
+      "reactions": 192,
+      "comments": 118,
       "published_at": "2026-11-30T08:33:45Z"
     },
     {
       "title": "What was your win this week!?",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-h3d",
-      "reactions": 111,
+      "reactions": 114,
       "comments": 59,
       "published_at": "2026-11-27T14:00:00Z"
     },
     {
-      "title": "Nostalgia and the AI Productivity Paradox",
-      "url": "https://dev.to/gramli/nostalgia-and-the-ai-productivity-paradox-4f33",
-      "reactions": 134,
-      "comments": 106,
-      "published_at": "2026-11-26T08:03:09Z"
+      "title": "What to do when users create multiple accounts to abuse your AI",
+      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
+      "reactions": 67,
+      "comments": 90,
+      "published_at": "2026-11-30T18:12:02Z"
     },
     {
-      "title": "I Built My First Multi-Agent System on AWS, and It Was Easier Than I Expected",
-      "url": "https://dev.to/hemapriya_kanagala/i-built-my-first-multi-agent-system-on-aws-and-it-was-easier-than-i-expected-58c2",
-      "reactions": 121,
-      "comments": 70,
-      "published_at": "2026-11-25T15:26:38Z"
-    },
-    {
-      "title": "I Know It's You, But I Can't Prove It",
-      "url": "https://dev.to/codingwithjiro/i-know-its-you-but-i-cant-prove-it-39i2",
-      "reactions": 36,
-      "comments": 22,
-      "published_at": "2026-11-25T12:24:08Z"
+      "title": "is-kit Reached 200 Stars \u2b50\ud83c\udf89 It's No Longer Just My Project!",
+      "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
+      "reactions": 92,
+      "comments": 25,
+      "published_at": "2026-12-02T17:50:13Z"
     },
     {
       "title": "\ud83c\udf72 Welcome to the OSS Potluck Party! \ud83c\udf89",
       "url": "https://dev.to/necoz/welcome-to-the-oss-potluck-party-hcl",
-      "reactions": 107,
-      "comments": 155,
+      "reactions": 118,
+      "comments": 201,
       "published_at": "2026-11-29T13:42:07Z"
     },
     {
-      "title": "I Built AI Test Automation. Today, I Went Back to Manual Testing.",
-      "url": "https://dev.to/thethirdcup/i-built-ai-test-automation-today-i-went-back-to-manual-testing-mlh",
-      "reactions": 122,
-      "comments": 146,
-      "published_at": "2026-11-26T08:16:05Z"
+      "title": "30 minutes, they said \ud83d\ude05",
+      "url": "https://dev.to/necoz/30-minutes-they-said-1h0h",
+      "reactions": 70,
+      "comments": 30,
+      "published_at": "2026-11-28T08:27:17Z"
     },
     {
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "reactions": 47,
-      "comments": 51,
-      "published_at": "2026-11-30T18:12:02Z"
+      "title": "Zero Repeat Regressions: The Golden Metric & The Future of Agentic Trust",
+      "url": "https://dev.to/gde/zero-repeat-regressions-the-golden-metric-the-future-of-agentic-trust-4857",
+      "reactions": 48,
+      "comments": 64,
+      "published_at": "2026-11-27T16:31:24Z"
+    },
+    {
+      "title": "\ud83d\uddd3\ufe0f Monthly Dev Report: November 2026",
+      "url": "https://dev.to/francistrdev/monthly-dev-report-november-2026-29ml",
+      "reactions": 104,
+      "comments": 26,
+      "published_at": "2026-11-30T14:47:45Z"
+    },
+    {
+      "title": "How I built my own OS",
+      "url": "https://dev.to/cloudwerx/how-i-built-my-own-os-942",
+      "reactions": 96,
+      "comments": 29,
+      "published_at": "2026-11-27T09:12:07Z"
+    },
+    {
+      "title": "\ud83d\udc3e DEV Pet Corner #8: Show Us Your Pets!",
+      "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-8-show-us-your-pets-2gf0",
+      "reactions": 100,
+      "comments": 49,
+      "published_at": "2026-11-29T14:14:24Z"
     }
   ],
   "languages": [
@@ -1003,69 +895,53 @@
       9
     ],
     [
-      "Python",
-      8
-    ],
-    [
-      "TypeScript",
+      "C",
       5
     ],
     [
-      "C",
-      3
+      "Python",
+      5
+    ],
+    [
+      "TypeScript",
+      4
+    ],
+    [
+      "Go",
+      2
+    ],
+    [
+      "HTML",
+      2
+    ],
+    [
+      "C++",
+      1
     ],
     [
       "GLSL",
       1
     ],
     [
-      "Go",
-      1
-    ],
-    [
-      "HTML",
-      1
-    ],
-    [
       "JavaScript",
-      1
-    ],
-    [
-      "Lua",
       1
     ]
   ],
   "topics": [
     [
-      "cli",
-      4
-    ],
-    [
-      "windows",
-      4
-    ],
-    [
-      "mcp",
-      3
-    ],
-    [
       "rust",
-      3
+      4
     ],
     [
-      "downloader",
+      "ai-agents",
       2
     ],
     [
-      "pro",
+      "launcher",
       2
     ],
     [
-      "solana",
-      2
-    ],
-    [
-      "solana-trading-bot",
+      "shaders",
       2
     ],
     [
@@ -1073,19 +949,27 @@
       2
     ],
     [
-      "typescript",
+      "windows",
       2
     ],
     [
-      "3d-vision",
+      "3d",
       1
     ],
     [
-      "agile",
+      "3mf",
       1
     ],
     [
-      "ai-agents",
+      "60fps",
+      1
+    ],
+    [
+      "accessibility",
+      1
+    ],
+    [
+      "agent-skills",
       1
     ],
     [
@@ -1093,51 +977,7 @@
       1
     ],
     [
-      "american",
-      1
-    ],
-    [
-      "american-cheat",
-      1
-    ],
-    [
-      "american-trainer",
-      1
-    ],
-    [
-      "american-truck",
-      1
-    ],
-    [
-      "american-truck-cheat",
-      1
-    ],
-    [
-      "american-truck-mod-menu",
-      1
-    ],
-    [
-      "american-truck-simulator",
-      1
-    ],
-    [
-      "american-truck-simulator-cheat",
-      1
-    ],
-    [
-      "american-truck-simulator-cheat-trai",
-      1
-    ],
-    [
-      "american-truck-simulator-companion",
-      1
-    ],
-    [
-      "american-truck-simulator-trainer",
-      1
-    ],
-    [
-      "american-truck-trainer",
+      "anti-slop",
       1
     ],
     [
@@ -1145,15 +985,27 @@
       1
     ],
     [
-      "antigravity-cli",
+      "baidu",
       1
     ],
     [
-      "antigravity-plugin",
+      "baidu-api",
       1
     ],
     [
-      "antigravity-plugins",
+      "baidu-netdisk",
+      1
+    ],
+    [
+      "baidu-pan",
+      1
+    ],
+    [
+      "baidunetdisk",
+      1
+    ],
+    [
+      "baidupan",
       1
     ],
     [
@@ -1161,23 +1013,7 @@
       1
     ],
     [
-      "box",
-      1
-    ],
-    [
-      "browser-extension",
-      1
-    ],
-    [
-      "ccpa",
-      1
-    ],
-    [
-      "chatgpt",
-      1
-    ],
-    [
-      "cheat",
+      "cad",
       1
     ],
     [
@@ -1185,11 +1021,11 @@
       1
     ],
     [
-      "codex",
+      "cli",
       1
     ],
     [
-      "coding-agents",
+      "codex",
       1
     ],
     [
@@ -1197,15 +1033,19 @@
       1
     ],
     [
+      "cpui",
+      1
+    ],
+    [
       "cryptocurrency",
       1
     ],
     [
-      "data-brokers",
+      "cursor",
       1
     ],
     [
-      "data-deletion",
+      "cursor-rules",
       1
     ],
     [
@@ -1217,15 +1057,19 @@
       1
     ],
     [
-      "developer-tools",
+      "design-system",
       1
     ],
     [
-      "download",
+      "design-tokens",
       1
     ],
     [
-      "emulator",
+      "dlss",
+      1
+    ],
+    [
+      "emulation",
       1
     ],
     [
@@ -1233,23 +1077,19 @@
       1
     ],
     [
-      "executor",
-      1
-    ],
-    [
-      "file-transfer",
-      1
-    ],
-    [
-      "fpsunlocker",
-      1
-    ],
-    [
       "fragment-shader",
       1
     ],
     [
-      "free",
+      "frame-generation",
+      1
+    ],
+    [
+      "framegen",
+      1
+    ],
+    [
+      "framework",
       1
     ],
     [
@@ -1257,15 +1097,7 @@
       1
     ],
     [
-      "gdpr",
-      1
-    ],
-    [
       "gguf",
-      1
-    ],
-    [
-      "git-worktree",
       1
     ],
     [
@@ -1273,7 +1105,15 @@
       1
     ],
     [
+      "gltf",
+      1
+    ],
+    [
       "golang",
+      1
+    ],
+    [
+      "gpu",
       1
     ],
     [
@@ -1285,43 +1125,35 @@
       1
     ],
     [
+      "gta-vi",
+      1
+    ],
+    [
       "gta6",
       1
     ],
     [
-      "gtavi",
+      "gui",
       1
     ],
     [
-      "hack",
+      "hermes-agent",
       1
     ],
     [
-      "kanban",
+      "homebrew",
       1
     ],
     [
-      "keyless",
+      "icons",
       1
     ],
     [
-      "launcher",
-      1
-    ],
-    [
-      "lgpd",
+      "immediate-mode",
       1
     ],
     [
       "llm-security",
-      1
-    ],
-    [
-      "luau",
-      1
-    ],
-    [
-      "luau-executor",
       1
     ],
     [
@@ -1333,11 +1165,11 @@
       1
     ],
     [
-      "markdown",
+      "market-data",
       1
     ],
     [
-      "market-data",
+      "mcp",
       1
     ],
     [
@@ -1345,47 +1177,7 @@
       1
     ],
     [
-      "media-library",
-      1
-    ],
-    [
-      "model-context-protocol",
-      1
-    ],
-    [
-      "mtproto",
-      1
-    ],
-    [
-      "nsp",
-      1
-    ],
-    [
-      "nsp-box",
-      1
-    ],
-    [
-      "nsp-box-download",
-      1
-    ],
-    [
-      "nsp-box-emulator",
-      1
-    ],
-    [
-      "nsp-box-free",
-      1
-    ],
-    [
-      "nsp-box-portable",
-      1
-    ],
-    [
-      "nsp-box-pro",
-      1
-    ],
-    [
-      "nsp-box-setup",
+      "neural-network",
       1
     ],
     [
@@ -1393,75 +1185,11 @@
       1
     ],
     [
-      "opt-out",
-      1
-    ],
-    [
-      "personal-data",
+      "openclaw",
       1
     ],
     [
       "photo-gallery",
-      1
-    ],
-    [
-      "pipeda",
-      1
-    ],
-    [
-      "portable",
-      1
-    ],
-    [
-      "privacy",
-      1
-    ],
-    [
-      "privacy-tools",
-      1
-    ],
-    [
-      "pro-tools",
-      1
-    ],
-    [
-      "pro-tools-2026",
-      1
-    ],
-    [
-      "pro-tools-audio",
-      1
-    ],
-    [
-      "pro-tools-audio-suite",
-      1
-    ],
-    [
-      "pro-tools-audio-x64",
-      1
-    ],
-    [
-      "pro-tools-full",
-      1
-    ],
-    [
-      "pro-tools-portable",
-      1
-    ],
-    [
-      "pro-tools-setup",
-      1
-    ],
-    [
-      "pro-tools-vst3",
-      1
-    ],
-    [
-      "pro-tools-windows",
-      1
-    ],
-    [
-      "pro-tools-windows-download",
       1
     ],
     [
@@ -1473,11 +1201,11 @@
       1
     ],
     [
-      "project-management",
+      "ps5",
       1
     ],
     [
-      "ps5",
+      "ps5-jailbreak",
       1
     ],
     [
@@ -1485,19 +1213,7 @@
       1
     ],
     [
-      "pumpfun",
-      1
-    ],
-    [
-      "python",
-      1
-    ],
-    [
       "qemu",
-      1
-    ],
-    [
-      "ratatui",
       1
     ],
     [
@@ -1505,99 +1221,7 @@
       1
     ],
     [
-      "reaper",
-      1
-    ],
-    [
-      "reaper-2026",
-      1
-    ],
-    [
-      "reaper-daw",
-      1
-    ],
-    [
-      "reaper-full",
-      1
-    ],
-    [
-      "reaper-portable",
-      1
-    ],
-    [
-      "reaper-pro",
-      1
-    ],
-    [
-      "reaper-setup",
-      1
-    ],
-    [
-      "reaper-vst",
-      1
-    ],
-    [
-      "reaper-vst3",
-      1
-    ],
-    [
-      "reaper-windows",
-      1
-    ],
-    [
-      "reaper-windows-download",
-      1
-    ],
-    [
-      "reconstruction",
-      1
-    ],
-    [
       "reims-vgpu",
-      1
-    ],
-    [
-      "resumable-download",
-      1
-    ],
-    [
-      "roblox",
-      1
-    ],
-    [
-      "roblox-download-pc",
-      1
-    ],
-    [
-      "roblox-executor",
-      1
-    ],
-    [
-      "roblox-executor-x64",
-      1
-    ],
-    [
-      "roblox-keyless",
-      1
-    ],
-    [
-      "roblox-roblox",
-      1
-    ],
-    [
-      "roblox-roblox-executor",
-      1
-    ],
-    [
-      "roblox-script",
-      1
-    ],
-    [
-      "robloxexecutor",
-      1
-    ],
-    [
-      "robloxexecutor-setup",
       1
     ],
     [
@@ -1617,15 +1241,7 @@
       1
     ],
     [
-      "script-executor",
-      1
-    ],
-    [
-      "setup",
-      1
-    ],
-    [
-      "shaders",
+      "shadcn-ui",
       1
     ],
     [
@@ -1633,43 +1249,11 @@
       1
     ],
     [
-      "slam",
+      "solana",
       1
     ],
     [
-      "sniper-bot",
-      1
-    ],
-    [
-      "solana-2026",
-      1
-    ],
-    [
-      "solana-bot",
-      1
-    ],
-    [
-      "solana-bot-cli",
-      1
-    ],
-    [
-      "solana-github",
-      1
-    ],
-    [
-      "solana-portable",
-      1
-    ],
-    [
-      "solana-pro",
-      1
-    ],
-    [
-      "solana-sniper-bot",
-      1
-    ],
-    [
-      "solana-windows",
+      "step",
       1
     ],
     [
@@ -1677,23 +1261,7 @@
       1
     ],
     [
-      "tdl",
-      1
-    ],
-    [
-      "telegram",
-      1
-    ],
-    [
-      "telegram-downloader",
-      1
-    ],
-    [
-      "telegram-export",
-      1
-    ],
-    [
-      "telegram-uploader",
+      "tailwindcss",
       1
     ],
     [
@@ -1701,63 +1269,19 @@
       1
     ],
     [
-      "tui",
+      "typescript",
       1
     ],
     [
-      "uniswap",
+      "ui",
       1
     ],
     [
-      "uniswap-v4",
-      1
-    ],
-    [
-      "uniswap-v4-2026",
-      1
-    ],
-    [
-      "uniswap-v4-mev",
-      1
-    ],
-    [
-      "uniswap-v4-mev-bot",
-      1
-    ],
-    [
-      "uniswap-v4-mev-bot-github",
-      1
-    ],
-    [
-      "uniswap-v4-mev-sniper-bot",
-      1
-    ],
-    [
-      "uniswap-v4-portable",
-      1
-    ],
-    [
-      "uniswap-v4-windows",
-      1
-    ],
-    [
-      "uniswapv4mev-bot",
-      1
-    ],
-    [
-      "uniswapv4mevbot",
-      1
-    ],
-    [
-      "uploader",
+      "ui-design",
       1
     ],
     [
       "vgpu",
-      1
-    ],
-    [
-      "video-downloader",
       1
     ],
     [
@@ -1769,15 +1293,19 @@
       1
     ],
     [
-      "vst3",
-      1
-    ],
-    [
       "vulkan",
       1
     ],
     [
       "wails",
+      1
+    ],
+    [
+      "wcag",
+      1
+    ],
+    [
+      "web-design",
       1
     ],
     [
@@ -1801,15 +1329,11 @@
       1
     ],
     [
-      "x64",
+      "xbox",
       1
     ],
     [
       "yara",
-      1
-    ],
-    [
-      "yt-dlp",
       1
     ]
   ]

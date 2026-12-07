@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T17:33:17.975818+00:00",
-  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-11-29, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
+  "generated_at": "2026-12-07T22:16:40.389386+00:00",
+  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-11-30, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
   "sources": [
     {
       "name": "GitHub Search API",
-      "url": "https://api.github.com/search/repositories?q=created:%3E2026-11-29&sort=stars&order=desc&per_page=30",
+      "url": "https://api.github.com/search/repositories?q=created:%3E2026-11-30&sort=stars&order=desc&per_page=30",
       "status": "ok",
       "note": "Unauthenticated, no key. Search API returns max 1,000 results per query; this snapshot uses the first 30."
     },
@@ -26,14 +26,49 @@
     {
       "name": "Python",
       "kind": "language",
-      "count_in_snapshot": 7,
+      "count_in_snapshot": 6,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
       "name": "Rust",
       "kind": "language",
-      "count_in_snapshot": 5,
+      "count_in_snapshot": 6,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "JavaScript",
+      "kind": "language",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "ai-agents",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "mcp",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "rust",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "windows",
+      "kind": "topic",
+      "count_in_snapshot": 4,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
@@ -41,6 +76,20 @@
       "name": "TypeScript",
       "kind": "language",
       "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "llm",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "3d",
+      "kind": "topic",
+      "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
@@ -59,27 +108,6 @@
       "devto_mentions": 0
     },
     {
-      "name": "JavaScript",
-      "kind": "language",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "ai-agent",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "ai-agents",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
       "name": "claude",
       "kind": "topic",
       "count_in_snapshot": 2,
@@ -87,38 +115,17 @@
       "devto_mentions": 0
     },
     {
-      "name": "llm",
+      "name": "claude-code",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "mcp",
+      "name": "open-source",
       "kind": "topic",
       "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "ollama",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "opencode",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "rust",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
+      "hn_mentions": 4,
       "devto_mentions": 0
     },
     {
@@ -129,14 +136,7 @@
       "devto_mentions": 0
     },
     {
-      "name": "windows",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "3d",
+      "name": "3d-modeling",
       "kind": "topic",
       "count_in_snapshot": 1,
       "hn_mentions": 0,
@@ -150,21 +150,21 @@
       "devto_mentions": 0
     },
     {
-      "name": "C",
-      "kind": "language",
-      "count_in_snapshot": 1,
-      "hn_mentions": 18,
-      "devto_mentions": 16
-    },
-    {
-      "name": "Go",
+      "name": "HLSL",
       "kind": "language",
       "count_in_snapshot": 1,
       "hn_mentions": 0,
-      "devto_mentions": 1
+      "devto_mentions": 0
     },
     {
-      "name": "HLSL",
+      "name": "Jupyter Notebook",
+      "kind": "language",
+      "count_in_snapshot": 1,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "Lean",
       "kind": "language",
       "count_in_snapshot": 1,
       "hn_mentions": 0,
@@ -173,9 +173,9 @@
   ],
   "repos": [
     {
-      "full_name": "wrong-nebula/forma",
-      "name": "forma",
-      "html_url": "https://github.com/wrong-nebula/forma",
+      "full_name": "wrong-nebula/sculta",
+      "name": "sculta",
+      "html_url": "https://github.com/wrong-nebula/sculta",
       "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
       "language": "Rust",
       "topics": [
@@ -188,28 +188,28 @@
         "rust",
         "step"
       ],
-      "stars": 10945,
-      "forks": 869,
+      "stars": 12622,
+      "forks": 1013,
       "created_at": "2026-12-02T18:09:07Z",
-      "pushed_at": "2026-12-06T17:29:19Z",
-      "updated_at": "2026-12-06T17:33:10Z",
-      "stars_per_day": 3648.3,
-      "age_days": 3
+      "pushed_at": "2026-12-07T13:45:15Z",
+      "updated_at": "2026-12-07T22:13:54Z",
+      "stars_per_day": 2524.4,
+      "age_days": 5
     },
     {
-      "full_name": "gamingwithhomie/larp",
+      "full_name": "larpcity/larp",
       "name": "larp",
-      "html_url": "https://github.com/gamingwithhomie/larp",
+      "html_url": "https://github.com/larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "language": "HLSL",
       "topics": [],
-      "stars": 4744,
-      "forks": 856,
+      "stars": 9076,
+      "forks": 1581,
       "created_at": "2026-12-05T11:09:19Z",
-      "pushed_at": "2026-12-06T17:26:23Z",
-      "updated_at": "2026-12-06T17:33:09Z",
-      "stars_per_day": 4744.0,
-      "age_days": 1
+      "pushed_at": "2026-12-07T22:16:28Z",
+      "updated_at": "2026-12-07T22:16:23Z",
+      "stars_per_day": 4538.0,
+      "age_days": 2
     },
     {
       "full_name": "mxhm11cr/WSM",
@@ -218,13 +218,13 @@
       "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
       "language": "C++",
       "topics": [],
-      "stars": 4255,
-      "forks": 272,
+      "stars": 5017,
+      "forks": 322,
       "created_at": "2026-12-02T08:36:55Z",
-      "pushed_at": "2026-12-05T22:09:59Z",
-      "updated_at": "2026-12-06T17:33:03Z",
-      "stars_per_day": 1063.8,
-      "age_days": 4
+      "pushed_at": "2026-12-06T18:15:46Z",
+      "updated_at": "2026-12-07T22:16:07Z",
+      "stars_per_day": 1003.4,
+      "age_days": 5
     },
     {
       "full_name": "openai/mcpfs",
@@ -233,13 +233,39 @@
       "description": "MCP Filesystem Tools",
       "language": "Rust",
       "topics": [],
-      "stars": 2394,
-      "forks": 126,
+      "stars": 2961,
+      "forks": 160,
       "created_at": "2026-12-01T22:52:12Z",
       "pushed_at": "2026-12-01T22:52:24Z",
-      "updated_at": "2026-12-06T17:30:43Z",
-      "stars_per_day": 598.5,
-      "age_days": 4
+      "updated_at": "2026-12-07T22:14:54Z",
+      "stars_per_day": 592.2,
+      "age_days": 5
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "name": "Game-Anything",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "stars": 2267,
+      "forks": 220,
+      "created_at": "2026-12-06T05:12:35Z",
+      "pushed_at": "2026-12-07T16:57:24Z",
+      "updated_at": "2026-12-07T22:15:51Z",
+      "stars_per_day": 2267.0,
+      "age_days": 1
     },
     {
       "full_name": "luka0x12/Lyra",
@@ -248,102 +274,43 @@
       "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
       "language": "Python",
       "topics": [],
-      "stars": 1702,
-      "forks": 191,
+      "stars": 1807,
+      "forks": 211,
       "created_at": "2026-12-02T20:52:39Z",
       "pushed_at": "2026-12-03T20:44:32Z",
-      "updated_at": "2026-12-06T17:09:08Z",
-      "stars_per_day": 567.3,
+      "updated_at": "2026-12-07T21:59:10Z",
+      "stars_per_day": 361.4,
+      "age_days": 5
+    },
+    {
+      "full_name": "xikhar/pixelcore",
+      "name": "pixelcore",
+      "html_url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 1433,
+      "forks": 128,
+      "created_at": "2026-12-04T00:52:37Z",
+      "pushed_at": "2026-12-05T21:00:14Z",
+      "updated_at": "2026-12-07T22:16:16Z",
+      "stars_per_day": 477.7,
       "age_days": 3
     },
     {
-      "full_name": "rinbayconra1977/mit-institute-free-ai-api",
-      "name": "mit-institute-free-ai-api",
-      "html_url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
-      "description": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
-      "language": null,
-      "topics": [
-        "ai-api",
-        "ai-models",
-        "api-gateway",
-        "artificial-intelligence",
-        "chatbot",
-        "claude",
-        "developer-tools",
-        "free-ai",
-        "free-api",
-        "free-llm",
-        "glm",
-        "gpt",
-        "institute",
-        "institute-of-technology",
-        "llm",
-        "llm-api",
-        "massachusetts-institute-of-technology",
-        "mit",
-        "openai-compatible",
-        "opencode"
-      ],
-      "stars": 1541,
-      "forks": 32,
-      "created_at": "2026-12-04T15:01:52Z",
-      "pushed_at": "2026-12-04T15:15:39Z",
-      "updated_at": "2026-12-06T17:32:15Z",
-      "stars_per_day": 770.5,
+      "full_name": "MiniMax-AI/MFlashKV",
+      "name": "MFlashKV",
+      "html_url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": null,
+      "language": "C++",
+      "topics": [],
+      "stars": 1386,
+      "forks": 113,
+      "created_at": "2026-12-05T06:13:39Z",
+      "pushed_at": "2026-12-06T15:36:13Z",
+      "updated_at": "2026-12-07T22:12:25Z",
+      "stars_per_day": 693.0,
       "age_days": 2
-    },
-    {
-      "full_name": "okimesem1983/blender-ai-mcp-addon",
-      "name": "blender-ai-mcp-addon",
-      "html_url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
-      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration.",
-      "language": null,
-      "topics": [
-        "ai-agents",
-        "ai-assistant",
-        "blender",
-        "blender-addon",
-        "blender-ai",
-        "blender-automation",
-        "blender-mcp",
-        "blender-plugin",
-        "blender-scripting",
-        "bpy",
-        "chatgpt",
-        "claude",
-        "gemini",
-        "llm",
-        "mcp",
-        "mcp-for-blender",
-        "mcp-server",
-        "model-context-protocol",
-        "ollama",
-        "opencode"
-      ],
-      "stars": 1507,
-      "forks": 4,
-      "created_at": "2026-12-04T15:18:15Z",
-      "pushed_at": "2026-12-04T15:19:32Z",
-      "updated_at": "2026-12-06T17:32:59Z",
-      "stars_per_day": 753.5,
-      "age_days": 2
-    },
-    {
-      "full_name": "ibelick/skills",
-      "name": "skills",
-      "html_url": "https://github.com/ibelick/skills",
-      "description": "Making things with agents.",
-      "language": "Markdown",
-      "topics": [
-        "skills"
-      ],
-      "stars": 1443,
-      "forks": 53,
-      "created_at": "2026-11-30T08:15:42Z",
-      "pushed_at": "2026-12-04T08:41:04Z",
-      "updated_at": "2026-12-06T17:32:16Z",
-      "stars_per_day": 240.5,
-      "age_days": 6
     },
     {
       "full_name": "paipiange/uncensored-nsfw-ai-zh",
@@ -352,49 +319,12 @@
       "description": "\u65e0\u5ba1\u67e5 NSFW AI \u56fe\u50cf\u4e0e\u89c6\u9891\u5de5\u5177\u5bfc\u822a\uff08\u7b80\u4f53\u4e2d\u6587\u6c49\u5316\u7248\uff0c\u542b 54 \u6b3e\u5de5\u5177\u4e0e 8 \u6b3e\u7cbe\u9009\u6a21\u578b\u6559\u7a0b\uff0c18+\uff09",
       "language": "HTML",
       "topics": [],
-      "stars": 1286,
-      "forks": 264,
+      "stars": 1350,
+      "forks": 275,
       "created_at": "2026-12-01T11:45:03Z",
       "pushed_at": "2026-12-06T03:55:19Z",
-      "updated_at": "2026-12-06T17:22:41Z",
-      "stars_per_day": 257.2,
-      "age_days": 5
-    },
-    {
-      "full_name": "Futureppo/fuck_baidunetdisk",
-      "name": "fuck_baidunetdisk",
-      "html_url": "https://github.com/Futureppo/fuck_baidunetdisk",
-      "description": "\u53bb\u4f60\u5988\u7684\u9650\u901f\uff0c\u767e\u5ea6\u7f51\u76d8\u4e0d\u9650\u901f\u4e0b\u8f7d\uff01",
-      "language": "Go",
-      "topics": [
-        "baidu",
-        "baidu-api",
-        "baidu-netdisk",
-        "baidu-pan",
-        "baidunetdisk",
-        "baidupan"
-      ],
-      "stars": 1265,
-      "forks": 325,
-      "created_at": "2026-11-30T11:52:19Z",
-      "pushed_at": "2026-12-05T15:21:34Z",
-      "updated_at": "2026-12-06T17:32:04Z",
-      "stars_per_day": 210.8,
-      "age_days": 6
-    },
-    {
-      "full_name": "EchoStretch/kstuff-ng",
-      "name": "kstuff-ng",
-      "html_url": "https://github.com/EchoStretch/kstuff-ng",
-      "description": null,
-      "language": "C",
-      "topics": [],
-      "stars": 1205,
-      "forks": 44,
-      "created_at": "2026-11-30T01:52:39Z",
-      "pushed_at": "2026-12-04T23:19:31Z",
-      "updated_at": "2026-12-06T15:24:44Z",
-      "stars_per_day": 200.8,
+      "updated_at": "2026-12-07T19:23:30Z",
+      "stars_per_day": 225.0,
       "age_days": 6
     },
     {
@@ -405,9 +335,12 @@
       "language": "Python",
       "topics": [
         "ai-key",
+        "ai-port",
         "computer-vision",
+        "face-recognition",
         "home-assistant",
         "homelab",
+        "license-plate-recognition",
         "local-ai",
         "nvr",
         "ollama",
@@ -416,162 +349,19 @@
         "proxmox",
         "security-camera",
         "self-hosted",
+        "semantic-search",
         "ubiquiti",
         "unifi",
         "unifi-protect",
         "unraid"
       ],
-      "stars": 1164,
-      "forks": 130,
+      "stars": 1311,
+      "forks": 143,
       "created_at": "2026-12-01T19:40:17Z",
-      "pushed_at": "2026-12-06T17:08:56Z",
-      "updated_at": "2026-12-06T17:30:52Z",
-      "stars_per_day": 291.0,
-      "age_days": 4
-    },
-    {
-      "full_name": "Wangdev0/ebti",
-      "name": "ebti",
-      "html_url": "https://github.com/Wangdev0/ebti",
-      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
-      "language": "TypeScript",
-      "topics": [
-        "blockchain",
-        "cli",
-        "cryptocurrency",
-        "defi",
-        "ethereum",
-        "market-data",
-        "open-source",
-        "solana",
-        "trading",
-        "typescript"
-      ],
-      "stars": 1151,
-      "forks": 129,
-      "created_at": "2026-11-30T16:12:36Z",
-      "pushed_at": "2026-12-01T10:49:09Z",
-      "updated_at": "2026-12-06T13:36:58Z",
-      "stars_per_day": 191.8,
+      "pushed_at": "2026-12-07T22:01:53Z",
+      "updated_at": "2026-12-07T22:11:17Z",
+      "stars_per_day": 218.5,
       "age_days": 6
-    },
-    {
-      "full_name": "MiniMax-AI/MiniMax-M4",
-      "name": "MiniMax-M4",
-      "html_url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "description": null,
-      "language": null,
-      "topics": [],
-      "stars": 1093,
-      "forks": 45,
-      "created_at": "2026-12-03T07:05:26Z",
-      "pushed_at": "2026-12-04T07:22:21Z",
-      "updated_at": "2026-12-06T17:25:07Z",
-      "stars_per_day": 364.3,
-      "age_days": 3
-    },
-    {
-      "full_name": "NebuSec/ArtexPot",
-      "name": "ArtexPot",
-      "html_url": "https://github.com/NebuSec/ArtexPot",
-      "description": "Honeypots that hack the hacking agent back",
-      "language": "Python",
-      "topics": [],
-      "stars": 993,
-      "forks": 284,
-      "created_at": "2026-11-30T23:33:35Z",
-      "pushed_at": "2026-12-01T15:02:46Z",
-      "updated_at": "2026-12-06T17:17:44Z",
-      "stars_per_day": 198.6,
-      "age_days": 5
-    },
-    {
-      "full_name": "RX-003/g1-multiline-research",
-      "name": "g1-multiline-research",
-      "html_url": "https://github.com/RX-003/g1-multiline-research",
-      "description": "Google One \u591a\u5546\u54c1\u8ba2\u9605\u94fe\u8def\u590d\u73b0\u7b14\u8bb0\uff1a\u64cd\u4f5c\u624b\u518c + \u8e29\u5751\u6e05\u5355",
-      "language": "Python",
-      "topics": [],
-      "stars": 954,
-      "forks": 424,
-      "created_at": "2026-12-03T15:07:52Z",
-      "pushed_at": "2026-12-04T09:36:43Z",
-      "updated_at": "2026-12-06T17:25:53Z",
-      "stars_per_day": 318.0,
-      "age_days": 3
-    },
-    {
-      "full_name": "antfu/img-auto-parallax",
-      "name": "img-auto-parallax",
-      "html_url": "https://github.com/antfu/img-auto-parallax",
-      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
-      "language": "TypeScript",
-      "topics": [
-        "depth-estimation",
-        "photo-gallery",
-        "vgpu",
-        "webcomponents",
-        "webgl",
-        "webgpu"
-      ],
-      "stars": 923,
-      "forks": 39,
-      "created_at": "2026-11-30T07:59:14Z",
-      "pushed_at": "2026-12-03T02:48:14Z",
-      "updated_at": "2026-12-06T15:45:54Z",
-      "stars_per_day": 153.8,
-      "age_days": 6
-    },
-    {
-      "full_name": "finiteloop/truss",
-      "name": "truss",
-      "html_url": "https://github.com/finiteloop/truss",
-      "description": "Truss is a programming language designed for agent-written software",
-      "language": "Rust",
-      "topics": [],
-      "stars": 856,
-      "forks": 58,
-      "created_at": "2026-11-30T05:06:40Z",
-      "pushed_at": "2026-12-04T17:44:13Z",
-      "updated_at": "2026-12-06T17:00:49Z",
-      "stars_per_day": 142.7,
-      "age_days": 6
-    },
-    {
-      "full_name": "LumineResearch/Lumine2",
-      "name": "Lumine2",
-      "html_url": "https://github.com/LumineResearch/Lumine2",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 826,
-      "forks": 90,
-      "created_at": "2026-11-30T13:16:58Z",
-      "pushed_at": "2026-12-05T23:11:11Z",
-      "updated_at": "2026-12-06T17:31:53Z",
-      "stars_per_day": 137.7,
-      "age_days": 6
-    },
-    {
-      "full_name": "sarvarbekabdupattoyev/dictator-win",
-      "name": "dictator-win",
-      "html_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "description": "Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "dictation",
-        "telegram",
-        "whisper",
-        "windows"
-      ],
-      "stars": 754,
-      "forks": 5,
-      "created_at": "2026-12-03T11:33:09Z",
-      "pushed_at": "2026-12-04T12:32:42Z",
-      "updated_at": "2026-12-06T15:51:59Z",
-      "stars_per_day": 251.3,
-      "age_days": 3
     },
     {
       "full_name": "google-deepmind/formal-papers",
@@ -580,28 +370,71 @@
       "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
       "language": "Lean",
       "topics": [],
-      "stars": 744,
-      "forks": 67,
+      "stars": 1257,
+      "forks": 144,
       "created_at": "2026-12-04T17:14:54Z",
-      "pushed_at": "2026-12-05T22:52:04Z",
-      "updated_at": "2026-12-06T17:30:54Z",
-      "stars_per_day": 372.0,
-      "age_days": 2
+      "pushed_at": "2026-12-07T22:07:59Z",
+      "updated_at": "2026-12-07T22:16:14Z",
+      "stars_per_day": 419.0,
+      "age_days": 3
     },
     {
-      "full_name": "xikhar/pixelcore",
-      "name": "pixelcore",
-      "html_url": "https://github.com/xikhar/pixelcore",
-      "description": "An Agent Skill for making pixel art games and animations",
-      "language": "JavaScript",
+      "full_name": "MiniMax-AI/MiniMax-M4",
+      "name": "MiniMax-M4",
+      "html_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "description": null,
+      "language": null,
       "topics": [],
-      "stars": 727,
-      "forks": 68,
-      "created_at": "2026-12-04T00:52:37Z",
-      "pushed_at": "2026-12-05T21:00:14Z",
-      "updated_at": "2026-12-06T17:31:08Z",
-      "stars_per_day": 363.5,
-      "age_days": 2
+      "stars": 1181,
+      "forks": 53,
+      "created_at": "2026-12-03T07:05:26Z",
+      "pushed_at": "2026-12-04T07:22:21Z",
+      "updated_at": "2026-12-07T21:33:56Z",
+      "stars_per_day": 295.2,
+      "age_days": 4
+    },
+    {
+      "full_name": "RX-003/g1-multiline-research",
+      "name": "g1-multiline-research",
+      "html_url": "https://github.com/RX-003/g1-multiline-research",
+      "description": "Google One \u591a\u5546\u54c1\u8ba2\u9605\u94fe\u8def\u590d\u73b0\u7b14\u8bb0\uff1a\u64cd\u4f5c\u624b\u518c + \u8e29\u5751\u6e05\u5355",
+      "language": "Python",
+      "topics": [],
+      "stars": 1084,
+      "forks": 457,
+      "created_at": "2026-12-03T15:07:52Z",
+      "pushed_at": "2026-12-07T13:19:51Z",
+      "updated_at": "2026-12-07T19:37:05Z",
+      "stars_per_day": 271.0,
+      "age_days": 4
+    },
+    {
+      "full_name": "atomsprout/vphone-windows",
+      "name": "vphone-windows",
+      "html_url": "https://github.com/atomsprout/vphone-windows",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "language": "PowerShell",
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ],
+      "stars": 893,
+      "forks": 82,
+      "created_at": "2026-12-06T02:37:02Z",
+      "pushed_at": "2026-12-07T19:00:39Z",
+      "updated_at": "2026-12-07T22:06:04Z",
+      "stars_per_day": 893.0,
+      "age_days": 1
     },
     {
       "full_name": "DimitriFourny/vibeOS",
@@ -610,68 +443,112 @@
       "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
       "language": "Rust",
       "topics": [],
-      "stars": 720,
-      "forks": 78,
+      "stars": 861,
+      "forks": 98,
       "created_at": "2026-12-04T07:40:42Z",
       "pushed_at": "2026-12-04T07:41:45Z",
-      "updated_at": "2026-12-06T17:17:22Z",
-      "stars_per_day": 360.0,
-      "age_days": 2
+      "updated_at": "2026-12-07T22:07:14Z",
+      "stars_per_day": 287.0,
+      "age_days": 3
     },
     {
-      "full_name": "GTA-Vl-Port-PC/.github",
-      "name": ".github",
-      "html_url": "https://github.com/GTA-Vl-Port-PC/.github",
-      "description": "Grand Theft Auto VI takes players into the fictional state of Leonida, featuring the iconic Vice City alongside diverse environments, detailed streets, and an expansive criminal underworld.",
-      "language": null,
+      "full_name": "sarvarbekabdupattoyev/dictator-win",
+      "name": "dictator-win",
+      "html_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "language": "Python",
       "topics": [
-        "cyberleak-launcher",
-        "game-software",
-        "grand-theft-auto",
-        "grand-theft-auto-v",
-        "gta",
-        "gta-six-pc",
-        "gta-v-windows",
-        "gta-vi-pc-hype",
-        "gta6-pc-port-windows",
-        "gtaiv",
-        "gtapc",
-        "leaked-assets"
+        "agent-memory",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "dictation",
+        "docker",
+        "hermes-agent",
+        "mcp",
+        "telegram",
+        "telegram-bot",
+        "whisper",
+        "windows",
+        "windows-automation"
       ],
-      "stars": 713,
-      "forks": 0,
-      "created_at": "2026-12-04T14:53:13Z",
-      "pushed_at": "2026-12-04T15:01:26Z",
-      "updated_at": "2026-12-06T13:59:44Z",
-      "stars_per_day": 356.5,
-      "age_days": 2
+      "stars": 818,
+      "forks": 5,
+      "created_at": "2026-12-03T11:33:09Z",
+      "pushed_at": "2026-12-07T16:33:50Z",
+      "updated_at": "2026-12-07T22:01:18Z",
+      "stars_per_day": 204.5,
+      "age_days": 4
     },
     {
-      "full_name": "3kh0/portal-2",
-      "name": "portal-2",
-      "html_url": "https://github.com/3kh0/portal-2",
-      "description": "The full source code for Portal 2, including some leftovers from Half-Life 2: Episode Three and other games from Source engine.",
-      "language": "C++",
+      "full_name": "datawhalechina/how-agentic",
+      "name": "how-agentic",
+      "html_url": "https://github.com/datawhalechina/how-agentic",
+      "description": "\ud83d\udcda \u300a\u4ece\u96f6\u5f00\u59cb\u8bbe\u8ba1\u667a\u80fd\u4f53\u300b",
+      "language": "Python",
+      "topics": [],
+      "stars": 776,
+      "forks": 60,
+      "created_at": "2026-12-04T11:00:47Z",
+      "pushed_at": "2026-12-07T09:29:16Z",
+      "updated_at": "2026-12-07T21:52:10Z",
+      "stars_per_day": 258.7,
+      "age_days": 3
+    },
+    {
+      "full_name": "nvdriver/nvdriver-windows",
+      "name": "nvdriver-windows",
+      "html_url": "https://github.com/nvdriver/nvdriver-windows",
+      "description": "The Official Unofficial NVIDIA Windows Driver \u2014 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "language": "Rust",
       "topics": [
-        "half-life",
-        "half-life-2",
-        "portal-2",
-        "portal2",
-        "steam",
-        "valve",
-        "valve-games",
-        "vpk",
-        "vpk-ecosystem",
-        "vpk-parser",
-        "vpk-viewer"
+        "driver",
+        "gpu",
+        "no-std",
+        "nvdriver",
+        "open-source",
+        "rust",
+        "wddm",
+        "windows"
       ],
-      "stars": 646,
-      "forks": 299,
-      "created_at": "2026-11-30T16:18:53Z",
-      "pushed_at": "2026-11-30T16:38:51Z",
-      "updated_at": "2026-12-06T15:34:12Z",
-      "stars_per_day": 107.7,
-      "age_days": 6
+      "stars": 702,
+      "forks": 40,
+      "created_at": "2026-12-03T00:52:13Z",
+      "pushed_at": "2026-12-07T21:51:03Z",
+      "updated_at": "2026-12-07T22:14:54Z",
+      "stars_per_day": 175.5,
+      "age_days": 4
+    },
+    {
+      "full_name": "EL4CTEO/rust-blender-mcp",
+      "name": "rust-blender-mcp",
+      "html_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ],
+      "stars": 699,
+      "forks": 42,
+      "created_at": "2026-12-03T19:33:16Z",
+      "pushed_at": "2026-12-07T16:16:12Z",
+      "updated_at": "2026-12-07T22:11:54Z",
+      "stars_per_day": 174.8,
+      "age_days": 4
     },
     {
       "full_name": "VRonGitHub/RustCord",
@@ -692,13 +569,13 @@
         "rust",
         "windows"
       ],
-      "stars": 618,
-      "forks": 70,
+      "stars": 688,
+      "forks": 84,
       "created_at": "2026-12-02T18:00:25Z",
-      "pushed_at": "2026-12-06T15:48:58Z",
-      "updated_at": "2026-12-06T16:54:48Z",
-      "stars_per_day": 206.0,
-      "age_days": 3
+      "pushed_at": "2026-12-07T21:23:47Z",
+      "updated_at": "2026-12-07T21:44:30Z",
+      "stars_per_day": 137.6,
+      "age_days": 5
     },
     {
       "full_name": "huladabang/luci-theme-maofan",
@@ -707,48 +584,91 @@
       "description": "MaoFan\uff08\u732b\u70b9\u996d\uff09OpenWrt / ImmortalWrt 24.10+ \u73b0\u4ee3\u6781\u7b80\u4e3b\u9898\u4e0e\u5bb6\u5ead\u7f51\u7edc\u4eea\u8868\u76d8",
       "language": "JavaScript",
       "topics": [],
-      "stars": 512,
-      "forks": 49,
+      "stars": 633,
+      "forks": 63,
       "created_at": "2026-12-02T13:34:33Z",
       "pushed_at": "2026-12-06T16:49:18Z",
-      "updated_at": "2026-12-06T17:32:29Z",
-      "stars_per_day": 128.0,
-      "age_days": 4
+      "updated_at": "2026-12-07T20:17:31Z",
+      "stars_per_day": 126.6,
+      "age_days": 5
     },
     {
-      "full_name": "xuliang2024/wechat-notify-agent",
-      "name": "wechat-notify-agent",
-      "html_url": "https://github.com/xuliang2024/wechat-notify-agent",
-      "description": "\u4f01\u4e1a\u5fae\u4fe1\u63a8\u9001\u4e0e\u5fae\u4fe1\u901a\u77e5\u7f51\u5173\uff08Server\u9171 / PushPlus \u5f00\u6e90\u66ff\u4ee3\uff09\u2014 Claude Code / AI Agent \u4e00\u6761 HTTP \u53d1\u6d88\u606f\u76f4\u8fbe\u4e2a\u4eba\u5fae\u4fe1 | Self-hosted WeCom / WeChat notification & push gateway",
-      "language": "Python",
+      "full_name": "BilibiliSponsorBlock/plugin",
+      "name": "plugin",
+      "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "description": "\u5c0f\u7535\u89c6\u7a7a\u964d\u52a9\u624b\uff08Re \u590d\u6d3b\u7248\uff1f\uff09",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 623,
+      "forks": 43,
+      "created_at": "2026-12-05T08:21:46Z",
+      "pushed_at": "2026-12-07T15:19:53Z",
+      "updated_at": "2026-12-07T20:10:38Z",
+      "stars_per_day": 311.5,
+      "age_days": 2
+    },
+    {
+      "full_name": "vercel-labs/tui",
+      "name": "tui",
+      "html_url": "https://github.com/vercel-labs/tui",
+      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 610,
+      "forks": 28,
+      "created_at": "2026-12-05T01:34:25Z",
+      "pushed_at": "2026-12-07T18:02:49Z",
+      "updated_at": "2026-12-07T21:47:13Z",
+      "stars_per_day": 305.0,
+      "age_days": 2
+    },
+    {
+      "full_name": "l0K1ngg/how-to-train-your-gpt-zh",
+      "name": "how-to-train-your-gpt-zh",
+      "html_url": "https://github.com/l0K1ngg/how-to-train-your-gpt-zh",
+      "description": "How to Train Your GPT \u4e2d\u6587\u7248\uff1a\u4ece\u96f6\u624b\u5199\u4e00\u4e2a GPT\uff08\u5206\u8bcd\u3001\u6ce8\u610f\u529b\u3001\u8bad\u7ec3\u3001\u63a8\u7406\u3001LoRA/QLoRA/DPO \u5fae\u8c03\uff09\uff0c\u6bcf\u884c\u4ee3\u7801\u90fd\u6709\u4e2d\u6587\u6ce8\u91ca",
+      "language": "Jupyter Notebook",
       "topics": [
-        "ai-agent",
-        "claude-code",
-        "codex",
-        "cursor",
-        "docker",
-        "notifications",
-        "push-notification",
-        "pushplus",
-        "python",
-        "self-hosted",
-        "serverchan",
-        "webhook",
-        "wechat",
-        "wechat-notify",
-        "wechat-push",
-        "wechat-work",
-        "wecom",
-        "wecom-push",
-        "wecomchan",
-        "weixin"
+        "chinese",
+        "deep-learning",
+        "from-scratch",
+        "gpt",
+        "llm",
+        "lora",
+        "pytorch",
+        "transformer",
+        "tutorial"
       ],
-      "stars": 508,
-      "forks": 64,
-      "created_at": "2026-11-30T09:07:21Z",
-      "pushed_at": "2026-12-01T11:52:53Z",
-      "updated_at": "2026-12-06T15:52:25Z",
-      "stars_per_day": 84.7,
+      "stars": 548,
+      "forks": 46,
+      "created_at": "2026-12-01T09:45:30Z",
+      "pushed_at": "2026-12-04T08:29:01Z",
+      "updated_at": "2026-12-07T20:55:14Z",
+      "stars_per_day": 91.3,
+      "age_days": 6
+    },
+    {
+      "full_name": "sidharthrajaram/walle",
+      "name": "walle",
+      "html_url": "https://github.com/sidharthrajaram/walle",
+      "description": "Cleans up after your coding agents like Claude Code and Codex. Entirely local utility, skill, and menu bar extension.",
+      "language": "Swift",
+      "topics": [
+        "claude-code",
+        "claude-skills",
+        "codex",
+        "codex-skill",
+        "coding-agents",
+        "skills",
+        "space-optimization",
+        "storage"
+      ],
+      "stars": 528,
+      "forks": 53,
+      "created_at": "2026-12-01T21:06:56Z",
+      "pushed_at": "2026-12-04T21:41:55Z",
+      "updated_at": "2026-12-07T21:59:38Z",
+      "stars_per_day": 88.0,
       "age_days": 6
     },
     {
@@ -758,28 +678,94 @@
       "description": null,
       "language": "HTML",
       "topics": [],
-      "stars": 508,
-      "forks": 112,
+      "stars": 518,
+      "forks": 118,
       "created_at": "2026-12-02T22:51:25Z",
       "pushed_at": "2026-12-03T08:17:11Z",
-      "updated_at": "2026-12-06T17:31:53Z",
-      "stars_per_day": 169.3,
+      "updated_at": "2026-12-07T17:38:49Z",
+      "stars_per_day": 129.5,
+      "age_days": 4
+    },
+    {
+      "full_name": "viante-ai/free-face-recognition",
+      "name": "free-face-recognition",
+      "html_url": "https://github.com/viante-ai/free-face-recognition",
+      "description": "face recognition, face recognition sdk, face detection, face match, face attributes, open source face recognition",
+      "language": "Python",
+      "topics": [],
+      "stars": 455,
+      "forks": 353,
+      "created_at": "2026-12-04T16:13:10Z",
+      "pushed_at": "2026-12-06T13:14:41Z",
+      "updated_at": "2026-12-06T13:08:17Z",
+      "stars_per_day": 151.7,
       "age_days": 3
     },
     {
-      "full_name": "vercel-labs/tui",
-      "name": "tui",
-      "html_url": "https://github.com/vercel-labs/tui",
-      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "full_name": "PIE-xu/WCDuoGlass",
+      "name": "WCDuoGlass",
+      "html_url": "https://github.com/PIE-xu/WCDuoGlass",
+      "description": "\u5728\u975e iPhone Duo \u7684\u76f4\u677f\u673a\u4e0a\uff0c\u7528\u6570\u636e\u5c42\u65b9\u5f0f\u6253\u5f00\u5fae\u4fe1 8.0.81 \u7684\u6db2\u6001\u73bb\u7483\uff08Liquid Glass\uff09\u754c\u9762\u3002",
+      "language": "Objective-C",
+      "topics": [],
+      "stars": 440,
+      "forks": 38,
+      "created_at": "2026-12-05T15:49:17Z",
+      "pushed_at": "2026-12-07T13:01:57Z",
+      "updated_at": "2026-12-07T20:30:38Z",
+      "stars_per_day": 220.0,
+      "age_days": 2
+    },
+    {
+      "full_name": "matheusmongarde/zapflow",
+      "name": "zapflow",
+      "html_url": "https://github.com/matheusmongarde/zapflow",
+      "description": "\ud83e\udd16 Seu WhatsApp virou CRM. Gr\u00e1tis e open source: atendimento, funil Kanban, Pix, agenda e agentes de IA (Claude, GPT, Gemini) rodando no seu PC ou VPS.",
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "baileys",
+        "brasil",
+        "chatbot",
+        "claude",
+        "crm",
+        "kanban",
+        "mcp",
+        "nodejs",
+        "open-source",
+        "openai",
+        "pix",
+        "react",
+        "self-hosted",
+        "sqlite",
+        "typescript",
+        "whatsapp",
+        "whatsapp-api",
+        "whatsapp-bot",
+        "whatsapp-crm"
+      ],
+      "stars": 430,
+      "forks": 124,
+      "created_at": "2026-12-02T01:45:35Z",
+      "pushed_at": "2026-12-05T00:25:45Z",
+      "updated_at": "2026-12-07T22:05:19Z",
+      "stars_per_day": 86.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "coytx/gora",
+      "name": "gora",
+      "html_url": "https://github.com/coytx/gora",
+      "description": "A whole AI team. In one app, on your server. Made in Armenia and Russia.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 471,
-      "forks": 21,
-      "created_at": "2026-12-05T01:34:25Z",
-      "pushed_at": "2026-12-06T17:28:41Z",
-      "updated_at": "2026-12-06T17:33:09Z",
-      "stars_per_day": 471.0,
-      "age_days": 1
+      "stars": 419,
+      "forks": 4,
+      "created_at": "2026-12-05T15:53:49Z",
+      "pushed_at": "2026-12-05T22:03:49Z",
+      "updated_at": "2026-12-07T21:44:27Z",
+      "stars_per_day": 209.5,
+      "age_days": 2
     }
   ],
   "hn_items": [
@@ -856,84 +842,88 @@
   ],
   "devto_items": [
     {
-      "title": "Everyone Can Code Now: 8 Tips for Becoming a Senior Developer in the AI Era",
-      "url": "https://dev.to/sylwia-lask/everyone-can-code-now-8-tips-for-becoming-a-senior-developer-in-the-ai-era-3ig8",
-      "reactions": 254,
-      "comments": 161,
-      "published_at": "2026-11-30T08:33:45Z"
-    },
-    {
-      "title": "What to do when users create multiple accounts to abuse your AI",
-      "url": "https://dev.to/hiper2d/what-to-do-when-users-create-multiple-accounts-to-abuse-your-ai-3mb2",
-      "reactions": 110,
-      "comments": 160,
-      "published_at": "2026-11-30T18:12:02Z"
+      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community \u2764\ufe0f",
+      "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
+      "reactions": 169,
+      "comments": 66,
+      "published_at": "2026-12-06T13:50:17Z"
     },
     {
       "title": "What was your win this week?",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
-      "reactions": 108,
-      "comments": 71,
+      "reactions": 121,
+      "comments": 79,
       "published_at": "2026-12-04T14:00:00Z"
-    },
-    {
-      "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community \u2764\ufe0f",
-      "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
-      "reactions": 87,
-      "comments": 26,
-      "published_at": "2026-12-06T13:50:17Z"
-    },
-    {
-      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
-      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
-      "reactions": 72,
-      "comments": 4,
-      "published_at": "2026-12-04T17:14:11Z"
     },
     {
       "title": "is-kit Reached 200 Stars \u2b50\ud83c\udf89 It's No Longer Just My Project!",
       "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
-      "reactions": 144,
-      "comments": 54,
+      "reactions": 165,
+      "comments": 59,
       "published_at": "2026-12-02T17:50:13Z"
+    },
+    {
+      "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
+      "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
+      "reactions": 81,
+      "comments": 6,
+      "published_at": "2026-12-04T17:14:11Z"
     },
     {
       "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
       "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
-      "reactions": 69,
-      "comments": 9,
+      "reactions": 77,
+      "comments": 11,
       "published_at": "2026-12-04T19:19:45Z"
-    },
-    {
-      "title": "2026 Developer Advent Calendars.",
-      "url": "https://dev.to/jarvisscript/2026-developer-advent-calendars-djd",
-      "reactions": 78,
-      "comments": 15,
-      "published_at": "2026-11-30T20:29:53Z"
-    },
-    {
-      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots \ud83d\ude08",
-      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-      "reactions": 116,
-      "comments": 118,
-      "published_at": "2026-12-04T11:36:26Z"
     },
     {
       "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
       "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
-      "reactions": 84,
-      "comments": 19,
+      "reactions": 100,
+      "comments": 24,
       "published_at": "2026-12-04T18:28:40Z"
+    },
+    {
+      "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots \ud83d\ude08",
+      "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
+      "reactions": 126,
+      "comments": 135,
+      "published_at": "2026-12-04T11:36:26Z"
+    },
+    {
+      "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
+      "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
+      "reactions": 60,
+      "comments": 10,
+      "published_at": "2026-12-07T15:10:45Z"
+    },
+    {
+      "title": "Has an AI Agent Ever Deleted Your Data? Tell Us What Happened",
+      "url": "https://dev.to/codenewbie/has-an-ai-agent-ever-deleted-your-data-tell-us-what-happened-4j9a",
+      "reactions": 25,
+      "comments": 11,
+      "published_at": "2026-12-04T14:10:23Z"
+    },
+    {
+      "title": "The latent heat of developer tools",
+      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
+      "reactions": 19,
+      "comments": 0,
+      "published_at": "2026-12-07T14:11:25Z"
     }
   ],
   "languages": [
     [
       "Python",
-      7
+      6
     ],
     [
       "Rust",
-      5
+      6
+    ],
+    [
+      "JavaScript",
+      4
     ],
     [
       "TypeScript",
@@ -948,19 +938,11 @@
       2
     ],
     [
-      "JavaScript",
-      2
-    ],
-    [
-      "C",
-      1
-    ],
-    [
-      "Go",
-      1
-    ],
-    [
       "HLSL",
+      1
+    ],
+    [
+      "Jupyter Notebook",
       1
     ],
     [
@@ -968,17 +950,41 @@
       1
     ],
     [
-      "Markdown",
+      "Objective-C",
+      1
+    ],
+    [
+      "PowerShell",
+      1
+    ],
+    [
+      "Swift",
       1
     ]
   ],
   "topics": [
     [
-      "ai-agent",
-      2
+      "ai-agents",
+      4
     ],
     [
-      "ai-agents",
+      "mcp",
+      4
+    ],
+    [
+      "rust",
+      4
+    ],
+    [
+      "windows",
+      4
+    ],
+    [
+      "llm",
+      3
+    ],
+    [
+      "3d",
       2
     ],
     [
@@ -986,23 +992,11 @@
       2
     ],
     [
-      "llm",
+      "claude-code",
       2
     ],
     [
-      "mcp",
-      2
-    ],
-    [
-      "ollama",
-      2
-    ],
-    [
-      "opencode",
-      2
-    ],
-    [
-      "rust",
+      "open-source",
       2
     ],
     [
@@ -1010,11 +1004,7 @@
       2
     ],
     [
-      "windows",
-      2
-    ],
-    [
-      "3d",
+      "3d-modeling",
       1
     ],
     [
@@ -1022,11 +1012,15 @@
       1
     ],
     [
-      "ai-api",
+      "agent-memory",
       1
     ],
     [
-      "ai-assistant",
+      "agentic-ai",
+      1
+    ],
+    [
+      "ai-agent",
       1
     ],
     [
@@ -1034,39 +1028,15 @@
       1
     ],
     [
-      "ai-models",
+      "ai-port",
       1
     ],
     [
-      "api-gateway",
+      "arm64",
       1
     ],
     [
-      "artificial-intelligence",
-      1
-    ],
-    [
-      "baidu",
-      1
-    ],
-    [
-      "baidu-api",
-      1
-    ],
-    [
-      "baidu-netdisk",
-      1
-    ],
-    [
-      "baidu-pan",
-      1
-    ],
-    [
-      "baidunetdisk",
-      1
-    ],
-    [
-      "baidupan",
+      "baileys",
       1
     ],
     [
@@ -1078,31 +1048,11 @@
       1
     ],
     [
-      "blender-ai",
+      "brasil",
       1
     ],
     [
-      "blender-automation",
-      1
-    ],
-    [
-      "blender-mcp",
-      1
-    ],
-    [
-      "blender-plugin",
-      1
-    ],
-    [
-      "blender-scripting",
-      1
-    ],
-    [
-      "blockchain",
-      1
-    ],
-    [
-      "bpy",
+      "browser-games",
       1
     ],
     [
@@ -1114,15 +1064,11 @@
       1
     ],
     [
-      "chatgpt",
+      "chinese",
       1
     ],
     [
-      "claude-code",
-      1
-    ],
-    [
-      "cli",
+      "claude-skills",
       1
     ],
     [
@@ -1130,27 +1076,27 @@
       1
     ],
     [
+      "codex-skill",
+      1
+    ],
+    [
+      "coding-agents",
+      1
+    ],
+    [
+      "computer-use",
+      1
+    ],
+    [
       "computer-vision",
       1
     ],
     [
-      "cryptocurrency",
+      "crm",
       1
     ],
     [
-      "cursor",
-      1
-    ],
-    [
-      "cyberleak-launcher",
-      1
-    ],
-    [
-      "defi",
-      1
-    ],
-    [
-      "depth-estimation",
+      "deep-learning",
       1
     ],
     [
@@ -1158,7 +1104,7 @@
       1
     ],
     [
-      "developer-tools",
+      "desktop-automation",
       1
     ],
     [
@@ -1178,6 +1124,14 @@
       1
     ],
     [
+      "driver",
+      1
+    ],
+    [
+      "edtech",
+      1
+    ],
+    [
       "egui",
       1
     ],
@@ -1186,31 +1140,31 @@
       1
     ],
     [
-      "ethereum",
+      "emulator",
       1
     ],
     [
-      "free-ai",
+      "face-recognition",
       1
     ],
     [
-      "free-api",
+      "from-scratch",
       1
     ],
     [
-      "free-llm",
+      "game-based-learning",
       1
     ],
     [
-      "game-software",
+      "game-development",
       1
     ],
     [
-      "gemini",
+      "game-generation",
       1
     ],
     [
-      "glm",
+      "gamedev",
       1
     ],
     [
@@ -1222,47 +1176,11 @@
       1
     ],
     [
-      "grand-theft-auto",
+      "gpu",
       1
     ],
     [
-      "grand-theft-auto-v",
-      1
-    ],
-    [
-      "gta",
-      1
-    ],
-    [
-      "gta-six-pc",
-      1
-    ],
-    [
-      "gta-v-windows",
-      1
-    ],
-    [
-      "gta-vi-pc-hype",
-      1
-    ],
-    [
-      "gta6-pc-port-windows",
-      1
-    ],
-    [
-      "gtaiv",
-      1
-    ],
-    [
-      "gtapc",
-      1
-    ],
-    [
-      "half-life",
-      1
-    ],
-    [
-      "half-life-2",
+      "hermes-agent",
       1
     ],
     [
@@ -1274,15 +1192,19 @@
       1
     ],
     [
-      "institute",
+      "ios",
       1
     ],
     [
-      "institute-of-technology",
+      "iphone",
       1
     ],
     [
-      "leaked-assets",
+      "kanban",
+      1
+    ],
+    [
+      "license-plate-recognition",
       1
     ],
     [
@@ -1294,11 +1216,11 @@
       1
     ],
     [
-      "llm-api",
+      "local-ai",
       1
     ],
     [
-      "local-ai",
+      "lora",
       1
     ],
     [
@@ -1306,23 +1228,11 @@
       1
     ],
     [
-      "market-data",
-      1
-    ],
-    [
-      "massachusetts-institute-of-technology",
-      1
-    ],
-    [
-      "mcp-for-blender",
-      1
-    ],
-    [
       "mcp-server",
       1
     ],
     [
-      "mit",
+      "metal",
       1
     ],
     [
@@ -1334,7 +1244,15 @@
       1
     ],
     [
-      "notifications",
+      "no-std",
+      1
+    ],
+    [
+      "nodejs",
+      1
+    ],
+    [
+      "nvdriver",
       1
     ],
     [
@@ -1342,15 +1260,15 @@
       1
     ],
     [
+      "ollama",
+      1
+    ],
+    [
       "onvif",
       1
     ],
     [
-      "open-source",
-      1
-    ],
-    [
-      "openai-compatible",
+      "openai",
       1
     ],
     [
@@ -1358,15 +1276,7 @@
       1
     ],
     [
-      "photo-gallery",
-      1
-    ],
-    [
-      "portal-2",
-      1
-    ],
-    [
-      "portal2",
+      "pix",
       1
     ],
     [
@@ -1374,15 +1284,35 @@
       1
     ],
     [
-      "push-notification",
+      "pyo3",
       1
     ],
     [
-      "pushplus",
+      "pytorch",
       1
     ],
     [
-      "python",
+      "qemu",
+      1
+    ],
+    [
+      "react",
+      1
+    ],
+    [
+      "reinforcement-learning",
+      1
+    ],
+    [
+      "rendering",
+      1
+    ],
+    [
+      "reverse-engineering",
+      1
+    ],
+    [
+      "rl-environment",
       1
     ],
     [
@@ -1390,7 +1320,7 @@
       1
     ],
     [
-      "serverchan",
+      "semantic-search",
       1
     ],
     [
@@ -1398,11 +1328,11 @@
       1
     ],
     [
-      "solana",
+      "space-optimization",
       1
     ],
     [
-      "steam",
+      "sqlite",
       1
     ],
     [
@@ -1410,11 +1340,27 @@
       1
     ],
     [
+      "storage",
+      1
+    ],
+    [
+      "tcg",
+      1
+    ],
+    [
       "telegram",
       1
     ],
     [
-      "trading",
+      "telegram-bot",
+      1
+    ],
+    [
+      "transformer",
+      1
+    ],
+    [
+      "tutorial",
       1
     ],
     [
@@ -1438,83 +1384,43 @@
       1
     ],
     [
-      "valve",
+      "virtualization",
       1
     ],
     [
-      "valve-games",
+      "vphone",
       1
     ],
     [
-      "vgpu",
+      "vulkan",
       1
     ],
     [
-      "vpk",
+      "wddm",
       1
     ],
     [
-      "vpk-ecosystem",
+      "whatsapp",
       1
     ],
     [
-      "vpk-parser",
+      "whatsapp-api",
       1
     ],
     [
-      "vpk-viewer",
+      "whatsapp-bot",
       1
     ],
     [
-      "webcomponents",
-      1
-    ],
-    [
-      "webgl",
-      1
-    ],
-    [
-      "webgpu",
-      1
-    ],
-    [
-      "webhook",
-      1
-    ],
-    [
-      "wechat",
-      1
-    ],
-    [
-      "wechat-notify",
-      1
-    ],
-    [
-      "wechat-push",
-      1
-    ],
-    [
-      "wechat-work",
-      1
-    ],
-    [
-      "wecom",
-      1
-    ],
-    [
-      "wecom-push",
-      1
-    ],
-    [
-      "wecomchan",
-      1
-    ],
-    [
-      "weixin",
+      "whatsapp-crm",
       1
     ],
     [
       "whisper",
+      1
+    ],
+    [
+      "windows-automation",
       1
     ]
   ]

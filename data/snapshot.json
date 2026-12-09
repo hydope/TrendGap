@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-08T21:00:04.179122+00:00",
-  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-01, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
+  "generated_at": "2026-12-09T23:46:46.769124+00:00",
+  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-02, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
   "sources": [
+    {
+      "name": "GitHub Search API",
+      "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-02&sort=stars&order=desc&per_page=30",
+      "status": "ok",
+      "note": "Unauthenticated, no key. Search API returns max 1,000 results per query; this snapshot uses the first 30."
+    },
     {
       "name": "Hacker News Algolia API",
       "url": "https://hn.algolia.com/api/v1/search?query=open%20source&tags=story&hitsPerPage=10",
@@ -15,14 +21,749 @@
       "note": "10 top articles from the last 7 days; mention counts are title matches in this sample only."
     }
   ],
-  "unavailable_sources": [
+  "unavailable_sources": [],
+  "rising": [
     {
-      "name": "GitHub Search API",
-      "reason": "HTTP Error 403: rate limit exceeded"
+      "name": "Python",
+      "kind": "language",
+      "count_in_snapshot": 8,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "Rust",
+      "kind": "language",
+      "count_in_snapshot": 5,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "blender",
+      "kind": "topic",
+      "count_in_snapshot": 5,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "llm",
+      "kind": "topic",
+      "count_in_snapshot": 5,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "windows",
+      "kind": "topic",
+      "count_in_snapshot": 5,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "mcp",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "3d-modeling",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "JavaScript",
+      "kind": "language",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "TypeScript",
+      "kind": "language",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "ai-agents",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "blender-addon",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "C++",
+      "kind": "language",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "ai",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 3,
+      "devto_mentions": 7
+    },
+    {
+      "name": "arm64",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "blender-extension",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "claude",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "claude-code",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "creative-tools",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "games",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "mcp-server",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "model-context-protocol",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
     }
   ],
-  "rising": [],
-  "repos": [],
+  "repos": [
+    {
+      "full_name": "larpcity/larp",
+      "name": "larp",
+      "html_url": "https://github.com/larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+      "language": "HLSL",
+      "topics": [],
+      "stars": 14075,
+      "forks": 2245,
+      "created_at": "2026-12-05T11:09:19Z",
+      "pushed_at": "2026-12-09T23:41:45Z",
+      "updated_at": "2026-12-09T23:46:46Z",
+      "stars_per_day": 3518.8,
+      "age_days": 4
+    },
+    {
+      "full_name": "HKUDS/Game-Anything",
+      "name": "Game-Anything",
+      "html_url": "https://github.com/HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "browser-games",
+        "edtech",
+        "game-based-learning",
+        "game-development",
+        "game-generation",
+        "llm",
+        "reinforcement-learning",
+        "rl-environment"
+      ],
+      "stars": 4653,
+      "forks": 451,
+      "created_at": "2026-12-06T05:12:35Z",
+      "pushed_at": "2026-12-09T06:41:24Z",
+      "updated_at": "2026-12-09T23:45:56Z",
+      "stars_per_day": 1551.0,
+      "age_days": 3
+    },
+    {
+      "full_name": "RitOnchain/awesome-claude-trading",
+      "name": "awesome-claude-trading",
+      "html_url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "language": "Python",
+      "topics": [
+        "algorithmic-trading",
+        "claude"
+      ],
+      "stars": 3557,
+      "forks": 517,
+      "created_at": "2026-12-08T10:52:45Z",
+      "pushed_at": "2026-12-09T10:21:23Z",
+      "updated_at": "2026-12-09T23:46:41Z",
+      "stars_per_day": 3557.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "MiniMax-AI/MFlashKV",
+      "name": "MFlashKV",
+      "html_url": "https://github.com/MiniMax-AI/MFlashKV",
+      "description": null,
+      "language": "C++",
+      "topics": [],
+      "stars": 2647,
+      "forks": 256,
+      "created_at": "2026-12-05T06:13:39Z",
+      "pushed_at": "2026-12-09T20:12:35Z",
+      "updated_at": "2026-12-09T23:39:56Z",
+      "stars_per_day": 661.8,
+      "age_days": 4
+    },
+    {
+      "full_name": "Covex-Code/covex-neuron",
+      "name": "covex-neuron",
+      "html_url": "https://github.com/Covex-Code/covex-neuron",
+      "description": null,
+      "language": "Python",
+      "topics": [],
+      "stars": 2390,
+      "forks": 1204,
+      "created_at": "2026-12-05T14:06:06Z",
+      "pushed_at": "2026-12-09T10:44:07Z",
+      "updated_at": "2026-12-09T22:54:23Z",
+      "stars_per_day": 597.5,
+      "age_days": 4
+    },
+    {
+      "full_name": "xikhar/pixelcore",
+      "name": "pixelcore",
+      "html_url": "https://github.com/xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 2255,
+      "forks": 191,
+      "created_at": "2026-12-04T00:52:37Z",
+      "pushed_at": "2026-12-05T21:00:14Z",
+      "updated_at": "2026-12-09T23:44:49Z",
+      "stars_per_day": 451.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "name": "zword",
+      "html_url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 1809,
+      "forks": 216,
+      "created_at": "2026-12-07T06:58:03Z",
+      "pushed_at": "2026-12-09T13:52:53Z",
+      "updated_at": "2026-12-09T23:37:44Z",
+      "stars_per_day": 904.5,
+      "age_days": 2
+    },
+    {
+      "full_name": "QwinkleTee/fastsh",
+      "name": "fastsh",
+      "html_url": "https://github.com/QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "language": "Rust",
+      "topics": [],
+      "stars": 1568,
+      "forks": 97,
+      "created_at": "2026-12-06T10:15:16Z",
+      "pushed_at": "2026-12-09T20:18:36Z",
+      "updated_at": "2026-12-09T23:38:17Z",
+      "stars_per_day": 522.7,
+      "age_days": 3
+    },
+    {
+      "full_name": "atomsprout/vphone-windows",
+      "name": "vphone-windows",
+      "html_url": "https://github.com/atomsprout/vphone-windows",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "language": "Swift",
+      "topics": [
+        "arm64",
+        "emulator",
+        "ios",
+        "iphone",
+        "metal",
+        "qemu",
+        "reverse-engineering",
+        "tcg",
+        "virtualization",
+        "vphone",
+        "vulkan",
+        "windows"
+      ],
+      "stars": 1548,
+      "forks": 158,
+      "created_at": "2026-12-06T02:37:02Z",
+      "pushed_at": "2026-12-09T23:12:42Z",
+      "updated_at": "2026-12-09T23:37:48Z",
+      "stars_per_day": 516.0,
+      "age_days": 3
+    },
+    {
+      "full_name": "google-deepmind/formal-papers",
+      "name": "formal-papers",
+      "html_url": "https://github.com/google-deepmind/formal-papers",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "language": "Lean",
+      "topics": [],
+      "stars": 1465,
+      "forks": 170,
+      "created_at": "2026-12-04T17:14:54Z",
+      "pushed_at": "2026-12-09T21:17:19Z",
+      "updated_at": "2026-12-09T23:43:06Z",
+      "stars_per_day": 293.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "liebridunin1973/meshmuse",
+      "name": "meshmuse",
+      "html_url": "https://github.com/liebridunin1973/meshmuse",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "language": null,
+      "topics": [
+        "3d-modeling",
+        "ai-3d",
+        "ai-assistant",
+        "automation",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "lighting",
+        "llm",
+        "local-llm",
+        "materials",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "procedural-modeling",
+        "scene-generation",
+        "text-to-3d",
+        "windows"
+      ],
+      "stars": 1416,
+      "forks": 19,
+      "created_at": "2026-12-07T01:16:07Z",
+      "pushed_at": "2026-12-07T01:17:01Z",
+      "updated_at": "2026-12-09T20:03:00Z",
+      "stars_per_day": 708.0,
+      "age_days": 2
+    },
+    {
+      "full_name": "tiann/iDroid",
+      "name": "iDroid",
+      "html_url": "https://github.com/tiann/iDroid",
+      "description": null,
+      "language": "C++",
+      "topics": [],
+      "stars": 1344,
+      "forks": 270,
+      "created_at": "2026-12-09T12:52:57Z",
+      "pushed_at": "2026-12-09T14:04:13Z",
+      "updated_at": "2026-12-09T23:46:39Z",
+      "stars_per_day": 1344.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "datawhalechina/how-agentic",
+      "name": "how-agentic",
+      "html_url": "https://github.com/datawhalechina/how-agentic",
+      "description": "\ud83d\udcda \u300a\u4ece\u96f6\u5f00\u59cb\u8bbe\u8ba1\u667a\u80fd\u4f53\u300b",
+      "language": "Python",
+      "topics": [],
+      "stars": 1344,
+      "forks": 127,
+      "created_at": "2026-12-04T11:00:47Z",
+      "pushed_at": "2026-12-09T11:33:10Z",
+      "updated_at": "2026-12-09T23:41:32Z",
+      "stars_per_day": 268.8,
+      "age_days": 5
+    },
+    {
+      "full_name": "MiniMax-AI/MiniMax-M4",
+      "name": "MiniMax-M4",
+      "html_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "description": null,
+      "language": null,
+      "topics": [],
+      "stars": 1258,
+      "forks": 57,
+      "created_at": "2026-12-03T07:05:26Z",
+      "pushed_at": "2026-12-04T07:22:21Z",
+      "updated_at": "2026-12-09T23:37:06Z",
+      "stars_per_day": 209.7,
+      "age_days": 6
+    },
+    {
+      "full_name": "RX-003/g1-multiline-research",
+      "name": "g1-multiline-research",
+      "html_url": "https://github.com/RX-003/g1-multiline-research",
+      "description": "Google One \u591a\u5546\u54c1\u8ba2\u9605\u94fe\u8def\u590d\u73b0\u7b14\u8bb0\uff1a\u64cd\u4f5c\u624b\u518c + \u8e29\u5751\u6e05\u5355",
+      "language": "Python",
+      "topics": [],
+      "stars": 1251,
+      "forks": 486,
+      "created_at": "2026-12-03T15:07:52Z",
+      "pushed_at": "2026-12-07T13:19:51Z",
+      "updated_at": "2026-12-09T23:37:11Z",
+      "stars_per_day": 208.5,
+      "age_days": 6
+    },
+    {
+      "full_name": "EL4CTEO/rust-blender-mcp",
+      "name": "rust-blender-mcp",
+      "html_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "language": "Rust",
+      "topics": [
+        "3d",
+        "3d-modeling",
+        "ai-agents",
+        "blender",
+        "blender-addon",
+        "claude",
+        "claude-code",
+        "gamedev",
+        "llm",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "pyo3",
+        "rendering",
+        "rust"
+      ],
+      "stars": 1152,
+      "forks": 88,
+      "created_at": "2026-12-03T19:33:16Z",
+      "pushed_at": "2026-12-08T20:58:13Z",
+      "updated_at": "2026-12-09T23:09:21Z",
+      "stars_per_day": 192.0,
+      "age_days": 6
+    },
+    {
+      "full_name": "shengshu-ai/Vidu-S3",
+      "name": "Vidu-S3",
+      "html_url": "https://github.com/shengshu-ai/Vidu-S3",
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "language": "Python",
+      "topics": [],
+      "stars": 1110,
+      "forks": 159,
+      "created_at": "2026-12-07T12:41:56Z",
+      "pushed_at": "2026-12-07T14:26:40Z",
+      "updated_at": "2026-12-09T23:46:26Z",
+      "stars_per_day": 555.0,
+      "age_days": 2
+    },
+    {
+      "full_name": "nvdriver/nvdriver-windows",
+      "name": "nvdriver-windows",
+      "html_url": "https://github.com/nvdriver/nvdriver-windows",
+      "description": "The Official Unofficial NVIDIA Windows Driver \u2014 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "language": "Rust",
+      "topics": [
+        "driver",
+        "gpu",
+        "no-std",
+        "nvdriver",
+        "open-source",
+        "rust",
+        "wddm",
+        "windows"
+      ],
+      "stars": 1063,
+      "forks": 56,
+      "created_at": "2026-12-03T00:52:13Z",
+      "pushed_at": "2026-12-09T09:04:58Z",
+      "updated_at": "2026-12-09T23:36:24Z",
+      "stars_per_day": 177.2,
+      "age_days": 6
+    },
+    {
+      "full_name": "DimitriFourny/vibeOS",
+      "name": "vibeOS",
+      "html_url": "https://github.com/DimitriFourny/vibeOS",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 970,
+      "forks": 116,
+      "created_at": "2026-12-04T07:40:42Z",
+      "pushed_at": "2026-12-04T07:41:45Z",
+      "updated_at": "2026-12-09T21:22:02Z",
+      "stars_per_day": 194.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "BilibiliSponsorBlock/plugin",
+      "name": "plugin",
+      "html_url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "description": "\u5c0f\u7535\u89c6\u7a7a\u964d\u52a9\u624b\uff08Re \u590d\u6d3b\u7248\uff1f\uff09",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 906,
+      "forks": 59,
+      "created_at": "2026-12-05T08:21:46Z",
+      "pushed_at": "2026-12-09T16:38:39Z",
+      "updated_at": "2026-12-09T23:31:19Z",
+      "stars_per_day": 226.5,
+      "age_days": 4
+    },
+    {
+      "full_name": "Aditya1404Sal/wasmdroid",
+      "name": "wasmdroid",
+      "html_url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "description": "\ud83d\udcf1 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+      "language": "JavaScript",
+      "topics": [
+        "android",
+        "android-emulator",
+        "apk",
+        "arm64",
+        "browser",
+        "jit",
+        "lineageos",
+        "linux-kernel",
+        "unkernel",
+        "wasm",
+        "webassembly",
+        "webgl2"
+      ],
+      "stars": 896,
+      "forks": 95,
+      "created_at": "2026-12-06T06:16:11Z",
+      "pushed_at": "2026-12-09T20:14:48Z",
+      "updated_at": "2026-12-09T23:45:08Z",
+      "stars_per_day": 298.7,
+      "age_days": 3
+    },
+    {
+      "full_name": "sarvarbekabdupattoyev/dictator-win",
+      "name": "dictator-win",
+      "html_url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "language": "Python",
+      "topics": [
+        "agent-memory",
+        "ai-agent",
+        "computer-use",
+        "desktop-automation",
+        "dictation",
+        "docker",
+        "hermes-agent",
+        "mcp",
+        "telegram",
+        "telegram-bot",
+        "whisper",
+        "windows",
+        "windows-automation"
+      ],
+      "stars": 821,
+      "forks": 7,
+      "created_at": "2026-12-03T11:33:09Z",
+      "pushed_at": "2026-12-07T16:33:50Z",
+      "updated_at": "2026-12-09T19:20:35Z",
+      "stars_per_day": 136.8,
+      "age_days": 6
+    },
+    {
+      "full_name": "bunnymarcus/nano-banana-3-api",
+      "name": "nano-banana-3-api",
+      "html_url": "https://github.com/bunnymarcus/nano-banana-3-api",
+      "description": "\ud83c\udf4c\ud83d\udc49 Nano Banana 3 API \u2014 Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+      "language": "Python",
+      "topics": [],
+      "stars": 801,
+      "forks": 133,
+      "created_at": "2026-12-08T20:33:54Z",
+      "pushed_at": "2026-12-08T20:34:47Z",
+      "updated_at": "2026-12-09T20:49:41Z",
+      "stars_per_day": 801.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "aporiafox/AI-Xue",
+      "name": "AI-Xue",
+      "html_url": "https://github.com/aporiafox/AI-Xue",
+      "description": "Foundations of AI (\u300aAI\u5b66\u300b/ AI-Xue) \u2014 Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1\u20132 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "language": "Typst",
+      "topics": [
+        "ai",
+        "chinese",
+        "education",
+        "high-school",
+        "llm",
+        "textbook",
+        "typst"
+      ],
+      "stars": 773,
+      "forks": 91,
+      "created_at": "2026-12-04T04:57:01Z",
+      "pushed_at": "2026-12-09T06:54:40Z",
+      "updated_at": "2026-12-09T20:13:17Z",
+      "stars_per_day": 154.6,
+      "age_days": 5
+    },
+    {
+      "full_name": "vercel-labs/tui",
+      "name": "tui",
+      "html_url": "https://github.com/vercel-labs/tui",
+      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 721,
+      "forks": 31,
+      "created_at": "2026-12-05T01:34:25Z",
+      "pushed_at": "2026-12-09T23:39:10Z",
+      "updated_at": "2026-12-09T23:27:56Z",
+      "stars_per_day": 180.2,
+      "age_days": 4
+    },
+    {
+      "full_name": "onuncapca1973/patchmind-free-api-for-blender",
+      "name": "patchmind-free-api-for-blender",
+      "html_url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "language": null,
+      "topics": [
+        "3d-modeling",
+        "3d-sculpting",
+        "ai",
+        "ai-materials",
+        "ai-texturing",
+        "blender",
+        "blender-addon",
+        "blender-extension",
+        "creative-tools",
+        "free-api",
+        "game-assets",
+        "generative-ai",
+        "inpainting",
+        "no-api-key",
+        "pbr-materials",
+        "stable-diffusion",
+        "texture-generation",
+        "texture-projection",
+        "windows"
+      ],
+      "stars": 713,
+      "forks": 7,
+      "created_at": "2026-12-07T11:16:52Z",
+      "pushed_at": "2026-12-07T11:17:42Z",
+      "updated_at": "2026-12-09T09:42:31Z",
+      "stars_per_day": 356.5,
+      "age_days": 2
+    },
+    {
+      "full_name": "NVlabs/nanolize",
+      "name": "nanolize",
+      "html_url": "https://github.com/NVlabs/nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "language": "Python",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "coding-agents",
+        "llm",
+        "mcp",
+        "token-efficiency"
+      ],
+      "stars": 701,
+      "forks": 38,
+      "created_at": "2026-12-04T16:03:58Z",
+      "pushed_at": "2026-12-09T20:59:39Z",
+      "updated_at": "2026-12-09T23:13:08Z",
+      "stars_per_day": 140.2,
+      "age_days": 5
+    },
+    {
+      "full_name": "righrasliastif1987/quadsmith",
+      "name": "quadsmith",
+      "html_url": "https://github.com/righrasliastif1987/quadsmith",
+      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
+      "language": null,
+      "topics": [
+        "blender",
+        "games"
+      ],
+      "stars": 695,
+      "forks": 8,
+      "created_at": "2026-12-07T11:49:18Z",
+      "pushed_at": "2026-12-07T11:50:11Z",
+      "updated_at": "2026-12-09T16:18:34Z",
+      "stars_per_day": 347.5,
+      "age_days": 2
+    },
+    {
+      "full_name": "bigedpauprof1983/commonvault",
+      "name": "commonvault",
+      "html_url": "https://github.com/bigedpauprof1983/commonvault",
+      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
+      "language": null,
+      "topics": [
+        "blender",
+        "games"
+      ],
+      "stars": 678,
+      "forks": 8,
+      "created_at": "2026-12-07T11:15:48Z",
+      "pushed_at": "2026-12-07T11:16:44Z",
+      "updated_at": "2026-12-09T09:49:22Z",
+      "stars_per_day": 339.0,
+      "age_days": 2
+    },
+    {
+      "full_name": "bruceblay/materia-ui",
+      "name": "materia-ui",
+      "html_url": "https://github.com/bruceblay/materia-ui",
+      "description": null,
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 647,
+      "forks": 20,
+      "created_at": "2026-12-06T18:08:40Z",
+      "pushed_at": "2026-12-08T14:11:44Z",
+      "updated_at": "2026-12-09T22:10:38Z",
+      "stars_per_day": 215.7,
+      "age_days": 3
+    }
+  ],
   "hn_items": [
     {
       "title": "Replit used legal threats to kill my open-source project",
@@ -99,74 +840,500 @@
     {
       "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community \u2764\ufe0f",
       "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
-      "reactions": 219,
-      "comments": 103,
+      "reactions": 244,
+      "comments": 115,
       "published_at": "2026-12-06T13:50:17Z"
     },
     {
       "title": "Her AI Studio's year-end fundraiser is live, and we'd love your help!",
       "url": "https://dev.to/heraistudio/her-ai-studios-year-end-fundraiser-is-live-and-wed-love-your-help-25ha",
-      "reactions": 90,
+      "reactions": 91,
       "comments": 7,
       "published_at": "2026-12-04T17:14:11Z"
     },
     {
       "title": "What was your win this week?",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-2j2k",
-      "reactions": 128,
-      "comments": 80,
+      "reactions": 131,
+      "comments": 86,
       "published_at": "2026-12-04T14:00:00Z"
-    },
-    {
-      "title": "is-kit Reached 200 Stars \u2b50\ud83c\udf89 It's No Longer Just My Project!",
-      "url": "https://dev.to/necoz/is-kit-reached-200-stars-its-no-longer-just-my-project-4l5f",
-      "reactions": 169,
-      "comments": 62,
-      "published_at": "2026-12-02T17:50:13Z"
     },
     {
       "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
       "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
-      "reactions": 107,
-      "comments": 20,
+      "reactions": 117,
+      "comments": 26,
       "published_at": "2026-12-07T15:10:45Z"
+    },
+    {
+      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
+      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
+      "reactions": 130,
+      "comments": 147,
+      "published_at": "2026-12-08T06:24:53Z"
     },
     {
       "title": "Congrats to November's MLH x DEV Writing Challenge Winner!",
       "url": "https://dev.to/devteam/congrats-to-novembers-mlh-x-dev-writing-challenge-winner-293e",
-      "reactions": 81,
-      "comments": 11,
+      "reactions": 83,
+      "comments": 13,
       "published_at": "2026-12-04T19:19:45Z"
     },
     {
       "title": "Dev Opportunity Radar #28: $1M Equity-Free Startup Grants, OpenAI Foundation Fellowship, and Free Google Play x Unity Game Developer Program",
       "url": "https://dev.to/devengers/dev-opportunity-radar-28-1m-equity-free-startup-grants-openai-foundation-fellowship-and-free-3h3e",
-      "reactions": 102,
-      "comments": 24,
+      "reactions": 106,
+      "comments": 26,
       "published_at": "2026-12-04T18:28:40Z"
     },
     {
       "title": "I built a VS Code extension to replace paid AI coding agents by exploiting free chatbots \ud83d\ude08",
       "url": "https://dev.to/necoz/i-built-a-vs-code-extension-to-replace-paid-ai-coding-agents-by-exploiting-free-chatbots-366d",
-      "reactions": 134,
-      "comments": 140,
+      "reactions": 136,
+      "comments": 150,
       "published_at": "2026-12-04T11:36:26Z"
     },
     {
-      "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
-      "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-      "reactions": 91,
-      "comments": 50,
-      "published_at": "2026-12-08T06:24:53Z"
+      "title": "Every Experiment Led Me Here",
+      "url": "https://dev.to/devengers/every-experiment-led-me-here-54mg",
+      "reactions": 69,
+      "comments": 19,
+      "published_at": "2026-12-09T13:30:00Z"
     },
     {
-      "title": "The latent heat of developer tools",
-      "url": "https://blog.mlh.com/the-latent-heat-of-developer-tools-529b",
-      "reactions": 31,
-      "comments": 5,
-      "published_at": "2026-12-07T14:11:25Z"
+      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
+      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
+      "reactions": 139,
+      "comments": 117,
+      "published_at": "2026-12-05T12:22:36Z"
     }
   ],
-  "languages": [],
-  "topics": []
+  "languages": [
+    [
+      "Python",
+      8
+    ],
+    [
+      "Rust",
+      5
+    ],
+    [
+      "JavaScript",
+      3
+    ],
+    [
+      "TypeScript",
+      3
+    ],
+    [
+      "C++",
+      2
+    ],
+    [
+      "HLSL",
+      1
+    ],
+    [
+      "Lean",
+      1
+    ],
+    [
+      "Swift",
+      1
+    ],
+    [
+      "Typst",
+      1
+    ]
+  ],
+  "topics": [
+    [
+      "blender",
+      5
+    ],
+    [
+      "llm",
+      5
+    ],
+    [
+      "windows",
+      5
+    ],
+    [
+      "mcp",
+      4
+    ],
+    [
+      "3d-modeling",
+      3
+    ],
+    [
+      "ai-agents",
+      3
+    ],
+    [
+      "blender-addon",
+      3
+    ],
+    [
+      "ai",
+      2
+    ],
+    [
+      "arm64",
+      2
+    ],
+    [
+      "blender-extension",
+      2
+    ],
+    [
+      "claude",
+      2
+    ],
+    [
+      "claude-code",
+      2
+    ],
+    [
+      "creative-tools",
+      2
+    ],
+    [
+      "games",
+      2
+    ],
+    [
+      "mcp-server",
+      2
+    ],
+    [
+      "model-context-protocol",
+      2
+    ],
+    [
+      "rust",
+      2
+    ],
+    [
+      "3d",
+      1
+    ],
+    [
+      "3d-sculpting",
+      1
+    ],
+    [
+      "agent-memory",
+      1
+    ],
+    [
+      "agentic-ai",
+      1
+    ],
+    [
+      "ai-3d",
+      1
+    ],
+    [
+      "ai-agent",
+      1
+    ],
+    [
+      "ai-assistant",
+      1
+    ],
+    [
+      "ai-materials",
+      1
+    ],
+    [
+      "ai-texturing",
+      1
+    ],
+    [
+      "algorithmic-trading",
+      1
+    ],
+    [
+      "android",
+      1
+    ],
+    [
+      "android-emulator",
+      1
+    ],
+    [
+      "apk",
+      1
+    ],
+    [
+      "automation",
+      1
+    ],
+    [
+      "browser",
+      1
+    ],
+    [
+      "browser-games",
+      1
+    ],
+    [
+      "chinese",
+      1
+    ],
+    [
+      "codex",
+      1
+    ],
+    [
+      "coding-agents",
+      1
+    ],
+    [
+      "computer-use",
+      1
+    ],
+    [
+      "desktop-automation",
+      1
+    ],
+    [
+      "dictation",
+      1
+    ],
+    [
+      "docker",
+      1
+    ],
+    [
+      "driver",
+      1
+    ],
+    [
+      "edtech",
+      1
+    ],
+    [
+      "education",
+      1
+    ],
+    [
+      "emulator",
+      1
+    ],
+    [
+      "free-api",
+      1
+    ],
+    [
+      "game-assets",
+      1
+    ],
+    [
+      "game-based-learning",
+      1
+    ],
+    [
+      "game-development",
+      1
+    ],
+    [
+      "game-generation",
+      1
+    ],
+    [
+      "gamedev",
+      1
+    ],
+    [
+      "generative-ai",
+      1
+    ],
+    [
+      "gpu",
+      1
+    ],
+    [
+      "hermes-agent",
+      1
+    ],
+    [
+      "high-school",
+      1
+    ],
+    [
+      "inpainting",
+      1
+    ],
+    [
+      "ios",
+      1
+    ],
+    [
+      "iphone",
+      1
+    ],
+    [
+      "jit",
+      1
+    ],
+    [
+      "lighting",
+      1
+    ],
+    [
+      "lineageos",
+      1
+    ],
+    [
+      "linux-kernel",
+      1
+    ],
+    [
+      "local-llm",
+      1
+    ],
+    [
+      "materials",
+      1
+    ],
+    [
+      "metal",
+      1
+    ],
+    [
+      "no-api-key",
+      1
+    ],
+    [
+      "no-std",
+      1
+    ],
+    [
+      "nvdriver",
+      1
+    ],
+    [
+      "open-source",
+      1
+    ],
+    [
+      "pbr-materials",
+      1
+    ],
+    [
+      "procedural-modeling",
+      1
+    ],
+    [
+      "pyo3",
+      1
+    ],
+    [
+      "qemu",
+      1
+    ],
+    [
+      "reinforcement-learning",
+      1
+    ],
+    [
+      "rendering",
+      1
+    ],
+    [
+      "reverse-engineering",
+      1
+    ],
+    [
+      "rl-environment",
+      1
+    ],
+    [
+      "scene-generation",
+      1
+    ],
+    [
+      "stable-diffusion",
+      1
+    ],
+    [
+      "tcg",
+      1
+    ],
+    [
+      "telegram",
+      1
+    ],
+    [
+      "telegram-bot",
+      1
+    ],
+    [
+      "text-to-3d",
+      1
+    ],
+    [
+      "textbook",
+      1
+    ],
+    [
+      "texture-generation",
+      1
+    ],
+    [
+      "texture-projection",
+      1
+    ],
+    [
+      "token-efficiency",
+      1
+    ],
+    [
+      "typst",
+      1
+    ],
+    [
+      "unkernel",
+      1
+    ],
+    [
+      "virtualization",
+      1
+    ],
+    [
+      "vphone",
+      1
+    ],
+    [
+      "vulkan",
+      1
+    ],
+    [
+      "wasm",
+      1
+    ],
+    [
+      "wddm",
+      1
+    ],
+    [
+      "webassembly",
+      1
+    ],
+    [
+      "webgl2",
+      1
+    ],
+    [
+      "whisper",
+      1
+    ],
+    [
+      "windows-automation",
+      1
+    ]
+  ]
 }

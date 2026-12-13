@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12T01:59:37.429063+00:00",
-  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-05, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
+  "generated_at": "2026-12-13T00:43:35.280714+00:00",
+  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-06, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
   "sources": [
     {
       "name": "GitHub Search API",
-      "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-05&sort=stars&order=desc&per_page=30",
+      "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-06&sort=stars&order=desc&per_page=30",
       "status": "ok",
       "note": "Unauthenticated, no key. Search API returns max 1,000 results per query; this snapshot uses the first 30."
     },
@@ -26,16 +26,9 @@
     {
       "name": "Python",
       "kind": "language",
-      "count_in_snapshot": 9,
+      "count_in_snapshot": 12,
       "hn_mentions": 0,
       "devto_mentions": 0
-    },
-    {
-      "name": "TypeScript",
-      "kind": "language",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 1
     },
     {
       "name": "blender",
@@ -52,18 +45,18 @@
       "devto_mentions": 0
     },
     {
-      "name": "JavaScript",
+      "name": "Rust",
       "kind": "language",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "Rust",
+      "name": "TypeScript",
       "kind": "language",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
-      "devto_mentions": 0
+      "devto_mentions": 1
     },
     {
       "name": "ai",
@@ -73,7 +66,28 @@
       "devto_mentions": 5
     },
     {
-      "name": "ai-agents",
+      "name": "algorithmic-trading",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "cli",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "python",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "rust",
       "kind": "topic",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
@@ -94,28 +108,21 @@
       "devto_mentions": 0
     },
     {
-      "name": "agentic-ai",
+      "name": "C++",
+      "kind": "language",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "agent-skills",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "algorithmic-trading",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "android",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "arm64",
+      "name": "ai-agents",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
@@ -150,21 +157,14 @@
       "devto_mentions": 0
     },
     {
-      "name": "cli",
+      "name": "claude-code-plugin",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "coding-agents",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "creative-tools",
+      "name": "codex",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
@@ -183,39 +183,13 @@
         "ios",
         "virtual-machine"
       ],
-      "stars": 8186,
-      "forks": 871,
+      "stars": 10076,
+      "forks": 1076,
       "created_at": "2026-12-09T12:52:57Z",
-      "pushed_at": "2026-12-12T01:35:23Z",
-      "updated_at": "2026-12-12T01:59:19Z",
-      "stars_per_day": 4093.0,
-      "age_days": 2
-    },
-    {
-      "full_name": "HKUDS/Game-Anything",
-      "name": "Game-Anything",
-      "html_url": "https://github.com/HKUDS/Game-Anything",
-      "description": "Game-Anything: Play Games. Learn Anything",
-      "language": "JavaScript",
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "browser-games",
-        "edtech",
-        "game-based-learning",
-        "game-development",
-        "game-generation",
-        "llm",
-        "reinforcement-learning",
-        "rl-environment"
-      ],
-      "stars": 6233,
-      "forks": 578,
-      "created_at": "2026-12-06T05:12:35Z",
-      "pushed_at": "2026-12-11T18:09:00Z",
-      "updated_at": "2026-12-12T01:54:53Z",
-      "stars_per_day": 1246.6,
-      "age_days": 5
+      "pushed_at": "2026-12-13T00:35:38Z",
+      "updated_at": "2026-12-13T00:42:24Z",
+      "stars_per_day": 3358.7,
+      "age_days": 3
     },
     {
       "full_name": "51bodila/all-uncensored-ai",
@@ -238,13 +212,13 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 5030,
-      "forks": 492,
+      "stars": 5790,
+      "forks": 596,
       "created_at": "2026-12-10T16:25:28Z",
       "pushed_at": "2026-12-10T23:26:39Z",
-      "updated_at": "2026-12-12T01:57:37Z",
-      "stars_per_day": 5030.0,
-      "age_days": 1
+      "updated_at": "2026-12-13T00:42:00Z",
+      "stars_per_day": 2895.0,
+      "age_days": 2
     },
     {
       "full_name": "RitOnchain/awesome-claude-trading",
@@ -256,28 +230,13 @@
         "algorithmic-trading",
         "claude"
       ],
-      "stars": 4357,
-      "forks": 648,
+      "stars": 4439,
+      "forks": 657,
       "created_at": "2026-12-08T10:52:45Z",
       "pushed_at": "2026-12-09T10:21:23Z",
-      "updated_at": "2026-12-12T01:57:08Z",
-      "stars_per_day": 1452.3,
-      "age_days": 3
-    },
-    {
-      "full_name": "skuza-oss/vodka",
-      "name": "vodka",
-      "html_url": "https://github.com/skuza-oss/vodka",
-      "description": "VODKA \u2014 high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
-      "language": "HLSL",
-      "topics": [],
-      "stars": 3587,
-      "forks": 352,
-      "created_at": "2026-12-06T21:12:44Z",
-      "pushed_at": "2026-12-11T23:18:21Z",
-      "updated_at": "2026-12-12T01:59:05Z",
-      "stars_per_day": 717.4,
-      "age_days": 5
+      "updated_at": "2026-12-13T00:06:10Z",
+      "stars_per_day": 1109.8,
+      "age_days": 4
     },
     {
       "full_name": "51bodila/quant-trading-math",
@@ -293,13 +252,28 @@
         "quant-interview",
         "quantitative-finance"
       ],
-      "stars": 3459,
-      "forks": 781,
+      "stars": 3665,
+      "forks": 820,
       "created_at": "2026-12-09T22:03:13Z",
       "pushed_at": "2026-12-10T17:31:23Z",
-      "updated_at": "2026-12-12T01:58:17Z",
-      "stars_per_day": 1729.5,
-      "age_days": 2
+      "updated_at": "2026-12-13T00:25:13Z",
+      "stars_per_day": 1221.7,
+      "age_days": 3
+    },
+    {
+      "full_name": "QwenLM/Qwen-SVG",
+      "name": "Qwen-SVG",
+      "html_url": "https://github.com/QwenLM/Qwen-SVG",
+      "description": null,
+      "language": null,
+      "topics": [],
+      "stars": 2931,
+      "forks": 116,
+      "created_at": "2026-12-08T14:10:15Z",
+      "pushed_at": "2026-12-11T06:28:27Z",
+      "updated_at": "2026-12-13T00:38:57Z",
+      "stars_per_day": 732.8,
+      "age_days": 4
     },
     {
       "full_name": "Misakago/langcore-live2d-studio",
@@ -327,43 +301,13 @@
         "webgl2",
         "zero-sdk"
       ],
-      "stars": 2647,
-      "forks": 284,
+      "stars": 2900,
+      "forks": 330,
       "created_at": "2026-12-09T12:17:22Z",
-      "pushed_at": "2026-12-11T09:28:44Z",
-      "updated_at": "2026-12-12T01:55:31Z",
-      "stars_per_day": 1323.5,
-      "age_days": 2
-    },
-    {
-      "full_name": "QwenLM/Qwen-SVG",
-      "name": "Qwen-SVG",
-      "html_url": "https://github.com/QwenLM/Qwen-SVG",
-      "description": null,
-      "language": null,
-      "topics": [],
-      "stars": 2628,
-      "forks": 96,
-      "created_at": "2026-12-08T14:10:15Z",
-      "pushed_at": "2026-12-11T06:28:27Z",
-      "updated_at": "2026-12-12T01:58:37Z",
-      "stars_per_day": 876.0,
+      "pushed_at": "2026-12-12T23:56:23Z",
+      "updated_at": "2026-12-13T00:11:49Z",
+      "stars_per_day": 966.7,
       "age_days": 3
-    },
-    {
-      "full_name": "sai2fast/zword",
-      "name": "zword",
-      "html_url": "https://github.com/sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "language": "Rust",
-      "topics": [],
-      "stars": 2521,
-      "forks": 302,
-      "created_at": "2026-12-07T06:58:03Z",
-      "pushed_at": "2026-12-10T19:39:23Z",
-      "updated_at": "2026-12-12T01:34:24Z",
-      "stars_per_day": 630.2,
-      "age_days": 4
     },
     {
       "full_name": "anshpay/simbox",
@@ -385,13 +329,28 @@
         "x86sim",
         "xcode"
       ],
-      "stars": 2032,
-      "forks": 178,
+      "stars": 2863,
+      "forks": 268,
       "created_at": "2026-12-08T11:49:20Z",
-      "pushed_at": "2026-12-11T19:43:03Z",
-      "updated_at": "2026-12-12T01:59:16Z",
-      "stars_per_day": 677.3,
-      "age_days": 3
+      "pushed_at": "2026-12-12T22:22:24Z",
+      "updated_at": "2026-12-13T00:36:26Z",
+      "stars_per_day": 715.8,
+      "age_days": 4
+    },
+    {
+      "full_name": "sai2fast/zword",
+      "name": "zword",
+      "html_url": "https://github.com/sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 2671,
+      "forks": 331,
+      "created_at": "2026-12-07T06:58:03Z",
+      "pushed_at": "2026-12-10T19:39:23Z",
+      "updated_at": "2026-12-13T00:40:06Z",
+      "stars_per_day": 534.2,
+      "age_days": 5
     },
     {
       "full_name": "RitOnchain/awesome-free-ai-apis",
@@ -403,56 +362,13 @@
         "awesome-list",
         "free-llm-api"
       ],
-      "stars": 1996,
-      "forks": 257,
+      "stars": 2548,
+      "forks": 302,
       "created_at": "2026-12-10T15:21:20Z",
       "pushed_at": "2026-12-10T21:54:21Z",
-      "updated_at": "2026-12-12T01:59:08Z",
-      "stars_per_day": 1996.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "QwinkleTee/fastsh",
-      "name": "fastsh",
-      "html_url": "https://github.com/QwinkleTee/fastsh",
-      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-      "language": "Rust",
-      "topics": [],
-      "stars": 1995,
-      "forks": 124,
-      "created_at": "2026-12-06T10:15:16Z",
-      "pushed_at": "2026-12-10T22:21:22Z",
-      "updated_at": "2026-12-12T01:56:34Z",
-      "stars_per_day": 399.0,
-      "age_days": 5
-    },
-    {
-      "full_name": "atomsprout/vphone-windows",
-      "name": "vphone-windows",
-      "html_url": "https://github.com/atomsprout/vphone-windows",
-      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "language": "Swift",
-      "topics": [
-        "arm64",
-        "emulator",
-        "ios",
-        "iphone",
-        "metal",
-        "qemu",
-        "reverse-engineering",
-        "tcg",
-        "virtualization",
-        "vphone",
-        "vulkan",
-        "windows"
-      ],
-      "stars": 1988,
-      "forks": 225,
-      "created_at": "2026-12-06T02:37:02Z",
-      "pushed_at": "2026-12-12T00:47:00Z",
-      "updated_at": "2026-12-12T01:30:51Z",
-      "stars_per_day": 397.6,
-      "age_days": 5
+      "updated_at": "2026-12-13T00:28:23Z",
+      "stars_per_day": 1274.0,
+      "age_days": 2
     },
     {
       "full_name": "anomalyco/tear",
@@ -461,13 +377,43 @@
       "description": "Deterministic simulation and model-based testing. Verify your code.",
       "language": "TypeScript",
       "topics": [],
-      "stars": 1523,
-      "forks": 36,
+      "stars": 1665,
+      "forks": 45,
       "created_at": "2026-12-10T17:27:35Z",
-      "pushed_at": "2026-12-12T00:47:26Z",
-      "updated_at": "2026-12-12T01:59:29Z",
-      "stars_per_day": 1523.0,
-      "age_days": 1
+      "pushed_at": "2026-12-12T21:07:14Z",
+      "updated_at": "2026-12-13T00:29:24Z",
+      "stars_per_day": 832.5,
+      "age_days": 2
+    },
+    {
+      "full_name": "shengshu-ai/Vidu-S3",
+      "name": "Vidu-S3",
+      "html_url": "https://github.com/shengshu-ai/Vidu-S3",
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "language": "Python",
+      "topics": [],
+      "stars": 1510,
+      "forks": 195,
+      "created_at": "2026-12-07T12:41:56Z",
+      "pushed_at": "2026-12-10T06:09:27Z",
+      "updated_at": "2026-12-12T23:04:41Z",
+      "stars_per_day": 302.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "facebookresearch/universal-brain",
+      "name": "universal-brain",
+      "html_url": "https://github.com/facebookresearch/universal-brain",
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "language": "Jupyter Notebook",
+      "topics": [],
+      "stars": 1481,
+      "forks": 195,
+      "created_at": "2026-12-09T09:17:43Z",
+      "pushed_at": "2026-12-09T14:21:23Z",
+      "updated_at": "2026-12-13T00:36:27Z",
+      "stars_per_day": 493.7,
+      "age_days": 3
     },
     {
       "full_name": "liebridunin1973/meshmuse",
@@ -496,88 +442,78 @@
         "text-to-3d",
         "windows"
       ],
-      "stars": 1434,
-      "forks": 21,
+      "stars": 1438,
+      "forks": 22,
       "created_at": "2026-12-07T01:16:07Z",
       "pushed_at": "2026-12-10T18:32:27Z",
-      "updated_at": "2026-12-12T01:33:16Z",
-      "stars_per_day": 286.8,
+      "updated_at": "2026-12-13T00:20:00Z",
+      "stars_per_day": 287.6,
       "age_days": 5
     },
     {
-      "full_name": "shengshu-ai/Vidu-S3",
-      "name": "Vidu-S3",
-      "html_url": "https://github.com/shengshu-ai/Vidu-S3",
-      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-      "language": "Python",
-      "topics": [],
-      "stars": 1431,
-      "forks": 188,
-      "created_at": "2026-12-07T12:41:56Z",
-      "pushed_at": "2026-12-10T06:09:27Z",
-      "updated_at": "2026-12-12T01:55:51Z",
-      "stars_per_day": 357.8,
-      "age_days": 4
-    },
-    {
-      "full_name": "facebookresearch/universal-brain",
-      "name": "universal-brain",
-      "html_url": "https://github.com/facebookresearch/universal-brain",
-      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-      "language": "Jupyter Notebook",
-      "topics": [],
-      "stars": 1379,
-      "forks": 174,
-      "created_at": "2026-12-09T09:17:43Z",
-      "pushed_at": "2026-12-09T14:21:23Z",
-      "updated_at": "2026-12-12T01:55:28Z",
-      "stars_per_day": 689.5,
-      "age_days": 2
-    },
-    {
-      "full_name": "Aditya1404Sal/wasmdroid",
-      "name": "wasmdroid",
-      "html_url": "https://github.com/Aditya1404Sal/wasmdroid",
-      "description": "\ud83d\udcf1 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-      "language": "JavaScript",
-      "topics": [
-        "android",
-        "android-emulator",
-        "apk",
-        "arm64",
-        "browser",
-        "jit",
-        "lineageos",
-        "linux-kernel",
-        "unkernel",
-        "wasm",
-        "webassembly",
-        "webgl2"
-      ],
-      "stars": 1356,
-      "forks": 151,
-      "created_at": "2026-12-06T06:16:11Z",
-      "pushed_at": "2026-12-11T07:42:10Z",
-      "updated_at": "2026-12-12T01:51:29Z",
-      "stars_per_day": 271.2,
-      "age_days": 5
-    },
-    {
-      "full_name": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
-      "name": "Lossless-Scaling-Desktop",
-      "html_url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+      "full_name": "MeshInfiltratorGuide/Lossless-Scaling-2026",
+      "name": "Lossless-Scaling-2026",
+      "html_url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
       "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
       "language": "HTML",
       "topics": [
         "lossless-scal-download",
         "lossless-scaling-patched"
       ],
-      "stars": 961,
+      "stars": 1354,
       "forks": 0,
-      "created_at": "2026-12-12T01:20:05Z",
-      "pushed_at": "2026-12-12T01:22:17Z",
-      "updated_at": "2026-12-12T01:48:01Z",
-      "stars_per_day": 961.0,
+      "created_at": "2026-12-12T16:01:55Z",
+      "pushed_at": "2026-12-12T16:03:42Z",
+      "updated_at": "2026-12-12T22:50:53Z",
+      "stars_per_day": 1354.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "ACE-Music/ACE-Music-V1-Flash",
+      "name": "ACE-Music-V1-Flash",
+      "html_url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "language": "Python",
+      "topics": [
+        "llama-cpp",
+        "local-ai",
+        "looped-transformer",
+        "mlx",
+        "music-generation",
+        "song-generation",
+        "text-to-audio",
+        "text-to-music",
+        "vllm"
+      ],
+      "stars": 1262,
+      "forks": 99,
+      "created_at": "2026-12-11T04:21:45Z",
+      "pushed_at": "2026-12-12T12:07:49Z",
+      "updated_at": "2026-12-13T00:43:06Z",
+      "stars_per_day": 1262.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "anomalyco/blood",
+      "name": "blood",
+      "html_url": "https://github.com/anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": null,
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "stars": 1100,
+      "forks": 12,
+      "created_at": "2026-12-12T01:26:58Z",
+      "pushed_at": "2026-12-12T01:27:04Z",
+      "updated_at": "2026-12-13T00:43:28Z",
+      "stars_per_day": 1100.0,
       "age_days": 1
     },
     {
@@ -602,12 +538,35 @@
         "rust",
         "tokens"
       ],
-      "stars": 938,
-      "forks": 81,
+      "stars": 1069,
+      "forks": 102,
       "created_at": "2026-12-08T11:07:44Z",
-      "pushed_at": "2026-12-11T20:24:39Z",
-      "updated_at": "2026-12-12T01:46:59Z",
-      "stars_per_day": 312.7,
+      "pushed_at": "2026-12-12T18:58:31Z",
+      "updated_at": "2026-12-13T00:41:41Z",
+      "stars_per_day": 267.2,
+      "age_days": 4
+    },
+    {
+      "full_name": "warpdotdev/open-factory-spec",
+      "name": "open-factory-spec",
+      "html_url": "https://github.com/warpdotdev/open-factory-spec",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "language": null,
+      "topics": [
+        "agentic-ai",
+        "ai-agents",
+        "coding-agents",
+        "developer-tools",
+        "factories-as-code",
+        "open-specification",
+        "software-factory"
+      ],
+      "stars": 1069,
+      "forks": 71,
+      "created_at": "2026-12-09T22:12:08Z",
+      "pushed_at": "2026-12-11T22:36:27Z",
+      "updated_at": "2026-12-13T00:41:39Z",
+      "stars_per_day": 356.3,
       "age_days": 3
     },
     {
@@ -617,13 +576,45 @@
       "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition \u2014 real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
       "language": "Python",
       "topics": [],
-      "stars": 903,
-      "forks": 77,
+      "stars": 1013,
+      "forks": 104,
       "created_at": "2026-12-09T16:31:18Z",
       "pushed_at": "2026-12-11T01:07:39Z",
-      "updated_at": "2026-12-12T01:54:07Z",
-      "stars_per_day": 451.5,
-      "age_days": 2
+      "updated_at": "2026-12-13T00:31:35Z",
+      "stars_per_day": 337.7,
+      "age_days": 3
+    },
+    {
+      "full_name": "51bodila/awesome-chatgpt-trading",
+      "name": "awesome-chatgpt-trading",
+      "html_url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "language": "Python",
+      "topics": [
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt",
+        "codex",
+        "learn-trading",
+        "llm",
+        "multi-agent",
+        "openai",
+        "paper-trading",
+        "python",
+        "quant-trading",
+        "quantitative-finance",
+        "trading-agents",
+        "trading-bot"
+      ],
+      "stars": 860,
+      "forks": 89,
+      "created_at": "2026-12-11T21:31:11Z",
+      "pushed_at": "2026-12-12T11:46:44Z",
+      "updated_at": "2026-12-13T00:32:45Z",
+      "stars_per_day": 860.0,
+      "age_days": 1
     },
     {
       "full_name": "bunnymarcus/nano-banana-3-api",
@@ -632,13 +623,13 @@
       "description": "\ud83c\udf4c\ud83d\udc49 Nano Banana 3 API \u2014 Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
       "language": "Python",
       "topics": [],
-      "stars": 804,
-      "forks": 133,
+      "stars": 803,
+      "forks": 134,
       "created_at": "2026-12-08T20:33:54Z",
       "pushed_at": "2026-12-08T20:34:47Z",
-      "updated_at": "2026-12-11T05:27:37Z",
-      "stars_per_day": 268.0,
-      "age_days": 3
+      "updated_at": "2026-12-12T07:28:43Z",
+      "stars_per_day": 200.8,
+      "age_days": 4
     },
     {
       "full_name": "DominikScholz/walzer",
@@ -657,13 +648,13 @@
         "wasm",
         "web-audio"
       ],
-      "stars": 717,
-      "forks": 61,
+      "stars": 748,
+      "forks": 63,
       "created_at": "2026-12-07T22:52:50Z",
       "pushed_at": "2026-12-11T09:33:58Z",
-      "updated_at": "2026-12-12T00:50:13Z",
-      "stars_per_day": 179.2,
-      "age_days": 4
+      "updated_at": "2026-12-12T23:16:47Z",
+      "stars_per_day": 149.6,
+      "age_days": 5
     },
     {
       "full_name": "onuncapca1973/patchmind-free-api-for-blender",
@@ -692,87 +683,13 @@
         "texture-projection",
         "windows"
       ],
-      "stars": 715,
+      "stars": 716,
       "forks": 8,
       "created_at": "2026-12-07T11:16:52Z",
       "pushed_at": "2026-12-11T22:32:34Z",
-      "updated_at": "2026-12-11T03:55:30Z",
-      "stars_per_day": 178.8,
-      "age_days": 4
-    },
-    {
-      "full_name": "warpdotdev/open-factory-spec",
-      "name": "open-factory-spec",
-      "html_url": "https://github.com/warpdotdev/open-factory-spec",
-      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "language": null,
-      "topics": [
-        "agentic-ai",
-        "ai-agents",
-        "coding-agents",
-        "developer-tools",
-        "factories-as-code",
-        "open-specification",
-        "software-factory"
-      ],
-      "stars": 705,
-      "forks": 42,
-      "created_at": "2026-12-09T22:12:08Z",
-      "pushed_at": "2026-12-11T22:36:27Z",
-      "updated_at": "2026-12-12T01:59:35Z",
-      "stars_per_day": 352.5,
-      "age_days": 2
-    },
-    {
-      "full_name": "righrasliastif1987/quadsmith",
-      "name": "quadsmith",
-      "html_url": "https://github.com/righrasliastif1987/quadsmith",
-      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
-      "language": null,
-      "topics": [
-        "blender",
-        "games"
-      ],
-      "stars": 696,
-      "forks": 9,
-      "created_at": "2026-12-07T11:49:18Z",
-      "pushed_at": "2026-12-12T01:57:45Z",
-      "updated_at": "2026-12-10T04:27:06Z",
-      "stars_per_day": 174.0,
-      "age_days": 4
-    },
-    {
-      "full_name": "bruceblay/materia-ui",
-      "name": "materia-ui",
-      "html_url": "https://github.com/bruceblay/materia-ui",
-      "description": null,
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 695,
-      "forks": 24,
-      "created_at": "2026-12-06T18:08:40Z",
-      "pushed_at": "2026-12-08T14:11:44Z",
-      "updated_at": "2026-12-12T01:29:58Z",
-      "stars_per_day": 139.0,
+      "updated_at": "2026-12-12T11:16:50Z",
+      "stars_per_day": 143.2,
       "age_days": 5
-    },
-    {
-      "full_name": "bigedpauprof1983/commonvault",
-      "name": "commonvault",
-      "html_url": "https://github.com/bigedpauprof1983/commonvault",
-      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
-      "language": null,
-      "topics": [
-        "blender",
-        "games"
-      ],
-      "stars": 679,
-      "forks": 9,
-      "created_at": "2026-12-07T11:15:48Z",
-      "pushed_at": "2026-12-12T01:57:21Z",
-      "updated_at": "2026-12-10T04:28:55Z",
-      "stars_per_day": 169.8,
-      "age_days": 4
     },
     {
       "full_name": "weightspacelabs/theta",
@@ -787,13 +704,31 @@
         "weight-space-learning",
         "weight-space-programming"
       ],
-      "stars": 677,
-      "forks": 71,
+      "stars": 706,
+      "forks": 77,
       "created_at": "2026-12-08T11:59:52Z",
       "pushed_at": "2026-12-11T16:11:52Z",
-      "updated_at": "2026-12-12T01:30:56Z",
-      "stars_per_day": 225.7,
-      "age_days": 3
+      "updated_at": "2026-12-13T00:18:42Z",
+      "stars_per_day": 176.5,
+      "age_days": 4
+    },
+    {
+      "full_name": "righrasliastif1987/quadsmith",
+      "name": "quadsmith",
+      "html_url": "https://github.com/righrasliastif1987/quadsmith",
+      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
+      "language": null,
+      "topics": [
+        "blender",
+        "games"
+      ],
+      "stars": 696,
+      "forks": 9,
+      "created_at": "2026-12-07T11:49:18Z",
+      "pushed_at": "2026-12-12T23:58:40Z",
+      "updated_at": "2026-12-10T04:27:06Z",
+      "stars_per_day": 139.2,
+      "age_days": 5
     },
     {
       "full_name": "papapitufo/atlas",
@@ -809,13 +744,101 @@
         "git-history",
         "visualization"
       ],
-      "stars": 586,
-      "forks": 41,
+      "stars": 693,
+      "forks": 48,
       "created_at": "2026-12-07T16:42:54Z",
-      "pushed_at": "2026-12-12T01:59:29Z",
-      "updated_at": "2026-12-12T01:45:10Z",
-      "stars_per_day": 146.5,
-      "age_days": 4
+      "pushed_at": "2026-12-12T03:12:51Z",
+      "updated_at": "2026-12-13T00:37:54Z",
+      "stars_per_day": 138.6,
+      "age_days": 5
+    },
+    {
+      "full_name": "bigedpauprof1983/commonvault",
+      "name": "commonvault",
+      "html_url": "https://github.com/bigedpauprof1983/commonvault",
+      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
+      "language": null,
+      "topics": [
+        "blender",
+        "games"
+      ],
+      "stars": 679,
+      "forks": 9,
+      "created_at": "2026-12-07T11:15:48Z",
+      "pushed_at": "2026-12-12T06:29:06Z",
+      "updated_at": "2026-12-10T04:28:55Z",
+      "stars_per_day": 135.8,
+      "age_days": 5
+    },
+    {
+      "full_name": "Jaksenc/icon-design",
+      "name": "icon-design",
+      "html_url": "https://github.com/Jaksenc/icon-design",
+      "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "claude-code-plugin",
+        "codex-plugin",
+        "cursor-plugin",
+        "design-systems",
+        "icon-design",
+        "svg"
+      ],
+      "stars": 644,
+      "forks": 41,
+      "created_at": "2026-12-09T23:07:50Z",
+      "pushed_at": "2026-12-09T23:07:57Z",
+      "updated_at": "2026-12-13T00:39:51Z",
+      "stars_per_day": 214.7,
+      "age_days": 3
+    },
+    {
+      "full_name": "Rover1218/PixelPerch",
+      "name": "PixelPerch",
+      "html_url": "https://github.com/Rover1218/PixelPerch",
+      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+      "language": "Rust",
+      "topics": [
+        "customization",
+        "desktop-app",
+        "direct2d",
+        "dock",
+        "dynamic-island",
+        "notch",
+        "notch-app",
+        "open-source",
+        "productivity",
+        "ricing",
+        "rust",
+        "taskbar",
+        "taskbar-replacement",
+        "windows",
+        "windows-11",
+        "windows-customization"
+      ],
+      "stars": 590,
+      "forks": 48,
+      "created_at": "2026-12-07T09:36:26Z",
+      "pushed_at": "2026-12-12T20:32:48Z",
+      "updated_at": "2026-12-13T00:32:24Z",
+      "stars_per_day": 118.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "petergpt/cpp-3d-styles",
+      "name": "cpp-3d-styles",
+      "html_url": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "language": "C++",
+      "topics": [],
+      "stars": 573,
+      "forks": 58,
+      "created_at": "2026-12-11T16:31:45Z",
+      "pushed_at": "2026-12-12T23:04:18Z",
+      "updated_at": "2026-12-13T00:41:25Z",
+      "stars_per_day": 573.0,
+      "age_days": 1
     }
   ],
   "hn_items": [
@@ -894,109 +917,101 @@
     {
       "title": "DEV Wrapped 2026: A Little Year-End Surprise for Our Community \u2764\ufe0f",
       "url": "https://dev.to/hemapriya_kanagala/dev-wrapped-2026-a-little-year-end-surprise-for-our-community-16la",
-      "reactions": 250,
-      "comments": 119,
+      "reactions": 254,
+      "comments": 120,
       "published_at": "2026-12-06T13:50:17Z"
-    },
-    {
-      "title": "You don't have to want to be a developer to build something anymore \ud83d\udee0\ufe0f",
-      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
-      "reactions": 46,
-      "comments": 9,
-      "published_at": "2026-12-10T12:21:02Z"
     },
     {
       "title": "Be Honest: How Much of Your Code Did AI Write in 2026? (I Asked a Room Full of Developers First)",
       "url": "https://dev.to/maame-codes/be-honest-how-much-of-your-code-did-ai-write-in-2026-i-asked-a-room-full-of-developers-first-58n1",
-      "reactions": 169,
-      "comments": 238,
+      "reactions": 180,
+      "comments": 255,
       "published_at": "2026-12-08T06:24:53Z"
+    },
+    {
+      "title": "You don't have to want to be a developer to build something anymore \ud83d\udee0\ufe0f",
+      "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
+      "reactions": 49,
+      "comments": 13,
+      "published_at": "2026-12-10T12:21:02Z"
     },
     {
       "title": "DEVengers Pushing to the Theoretical Limits with Exclusive Early Access Organization Features on DEV!",
       "url": "https://dev.to/devengers/devengers-pushing-to-the-theoretical-limits-with-exclusive-early-access-organization-features-on-m55",
-      "reactions": 139,
-      "comments": 39,
+      "reactions": 151,
+      "comments": 44,
       "published_at": "2026-12-07T15:10:45Z"
-    },
-    {
-      "title": "Every Experiment Led Me Here",
-      "url": "https://dev.to/devengers/every-experiment-led-me-here-54mg",
-      "reactions": 89,
-      "comments": 31,
-      "published_at": "2026-12-09T13:30:00Z"
     },
     {
       "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
       "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
-      "reactions": 98,
-      "comments": 54,
+      "reactions": 124,
+      "comments": 73,
       "published_at": "2026-12-11T07:08:23Z"
+    },
+    {
+      "title": "Every Experiment Led Me Here",
+      "url": "https://dev.to/devengers/every-experiment-led-me-here-54mg",
+      "reactions": 93,
+      "comments": 32,
+      "published_at": "2026-12-09T13:30:00Z"
     },
     {
       "title": "Should AI Argue Small Claims Cases? 16 AI Agents Wanted Receipts.",
       "url": "https://dev.to/necoz/should-ai-argue-small-claims-cases-16-ai-agents-wanted-receipts-2chj",
-      "reactions": 106,
-      "comments": 80,
+      "reactions": 107,
+      "comments": 84,
       "published_at": "2026-12-06T18:28:42Z"
     },
     {
-      "title": "I Wanted to Build Something Using AI... So I Made a Ninja Game That Learns From You",
-      "url": "https://dev.to/necoz/i-wanted-to-build-something-using-ai-so-i-made-a-ninja-game-that-learns-from-you-2dpn",
-      "reactions": 145,
-      "comments": 121,
-      "published_at": "2026-12-05T12:22:36Z"
+      "title": "You're a real Technical Writer only if...",
+      "url": "https://dev.to/klaudiagrz/youre-a-real-technical-writer-only-if-3m5k",
+      "reactions": 81,
+      "comments": 33,
+      "published_at": "2026-12-10T10:48:11Z"
+    },
+    {
+      "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
+      "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
+      "reactions": 108,
+      "comments": 105,
+      "published_at": "2026-12-10T08:02:14Z"
     },
     {
       "title": "The 36 Stratagems: Beyond the Final Page",
       "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
-      "reactions": 107,
-      "comments": 49,
+      "reactions": 115,
+      "comments": 50,
       "published_at": "2026-12-10T09:36:13Z"
-    },
-    {
-      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
-      "reactions": 58,
-      "comments": 10,
-      "published_at": "2026-12-10T19:42:55Z"
     }
   ],
   "languages": [
     [
       "Python",
-      9
-    ],
-    [
-      "TypeScript",
-      4
-    ],
-    [
-      "JavaScript",
-      3
+      12
     ],
     [
       "Rust",
       3
     ],
     [
-      "C++",
-      1
+      "TypeScript",
+      3
     ],
     [
-      "HLSL",
-      1
+      "C++",
+      2
     ],
     [
       "HTML",
       1
     ],
     [
-      "Jupyter Notebook",
+      "JavaScript",
       1
     ],
     [
-      "Swift",
+      "Jupyter Notebook",
       1
     ]
   ],
@@ -1014,7 +1029,19 @@
       3
     ],
     [
-      "ai-agents",
+      "algorithmic-trading",
+      3
+    ],
+    [
+      "cli",
+      3
+    ],
+    [
+      "python",
+      3
+    ],
+    [
+      "rust",
       3
     ],
     [
@@ -1026,19 +1053,11 @@
       2
     ],
     [
-      "agentic-ai",
+      "agent-skills",
       2
     ],
     [
-      "algorithmic-trading",
-      2
-    ],
-    [
-      "android",
-      2
-    ],
-    [
-      "arm64",
+      "ai-agents",
       2
     ],
     [
@@ -1058,7 +1077,11 @@
       2
     ],
     [
-      "cli",
+      "claude-code-plugin",
+      2
+    ],
+    [
+      "codex",
       2
     ],
     [
@@ -1074,7 +1097,7 @@
       2
     ],
     [
-      "ios",
+      "local-ai",
       2
     ],
     [
@@ -1082,31 +1105,15 @@
       2
     ],
     [
-      "python",
+      "productivity",
       2
     ],
     [
-      "qemu",
-      2
-    ],
-    [
-      "rust",
+      "quantitative-finance",
       2
     ],
     [
       "typescript",
-      2
-    ],
-    [
-      "vulkan",
-      2
-    ],
-    [
-      "wasm",
-      2
-    ],
-    [
-      "webgl2",
       2
     ],
     [
@@ -1122,7 +1129,7 @@
       1
     ],
     [
-      "agent-skills",
+      "agentic-ai",
       1
     ],
     [
@@ -1146,15 +1153,23 @@
       1
     ],
     [
-      "android-emulator",
+      "ai-trading",
+      1
+    ],
+    [
+      "algebraic-effects",
+      1
+    ],
+    [
+      "alpaca",
+      1
+    ],
+    [
+      "android",
       1
     ],
     [
       "anime",
-      1
-    ],
-    [
-      "apk",
       1
     ],
     [
@@ -1182,23 +1197,23 @@
       1
     ],
     [
+      "backtesting",
+      1
+    ],
+    [
       "black-scholes",
       1
     ],
     [
-      "browser",
+      "blood",
       1
     ],
     [
-      "browser-games",
+      "chatgpt",
       1
     ],
     [
       "claude",
-      1
-    ],
-    [
-      "claude-code-plugin",
       1
     ],
     [
@@ -1210,7 +1225,27 @@
       1
     ],
     [
-      "codex",
+      "codex-plugin",
+      1
+    ],
+    [
+      "compiler",
+      1
+    ],
+    [
+      "cursor-plugin",
+      1
+    ],
+    [
+      "customization",
+      1
+    ],
+    [
+      "design-systems",
+      1
+    ],
+    [
+      "desktop-app",
       1
     ],
     [
@@ -1222,11 +1257,15 @@
       1
     ],
     [
-      "edtech",
+      "direct2d",
       1
     ],
     [
-      "emulator",
+      "dock",
+      1
+    ],
+    [
+      "dynamic-island",
       1
     ],
     [
@@ -1251,18 +1290,6 @@
     ],
     [
       "game-audio",
-      1
-    ],
-    [
-      "game-based-learning",
-      1
-    ],
-    [
-      "game-development",
-      1
-    ],
-    [
-      "game-generation",
       1
     ],
     [
@@ -1294,19 +1321,19 @@
       1
     ],
     [
+      "icon-design",
+      1
+    ],
+    [
       "inpainting",
       1
     ],
     [
+      "ios",
+      1
+    ],
+    [
       "ios-simulator",
-      1
-    ],
-    [
-      "iphone",
-      1
-    ],
-    [
-      "jit",
       1
     ],
     [
@@ -1318,19 +1345,15 @@
       1
     ],
     [
+      "learn-trading",
+      1
+    ],
+    [
       "lighting",
       1
     ],
     [
-      "lineageos",
-      1
-    ],
-    [
       "linux",
-      1
-    ],
-    [
-      "linux-kernel",
       1
     ],
     [
@@ -1342,7 +1365,11 @@
       1
     ],
     [
-      "local-ai",
+      "llama-cpp",
+      1
+    ],
+    [
+      "looped-transformer",
       1
     ],
     [
@@ -1374,7 +1401,7 @@
       1
     ],
     [
-      "metal",
+      "mlx",
       1
     ],
     [
@@ -1382,7 +1409,15 @@
       1
     ],
     [
+      "multi-agent",
+      1
+    ],
+    [
       "music",
+      1
+    ],
+    [
+      "music-generation",
       1
     ],
     [
@@ -1394,6 +1429,14 @@
       1
     ],
     [
+      "notch",
+      1
+    ],
+    [
+      "notch-app",
+      1
+    ],
+    [
       "offline-ai",
       1
     ],
@@ -1402,11 +1445,23 @@
       1
     ],
     [
+      "open-source",
+      1
+    ],
+    [
       "open-specification",
       1
     ],
     [
+      "openai",
+      1
+    ],
+    [
       "overnight",
+      1
+    ],
+    [
+      "paper-trading",
       1
     ],
     [
@@ -1426,7 +1481,11 @@
       1
     ],
     [
-      "productivity",
+      "programming-language",
+      1
+    ],
+    [
+      "qemu",
       1
     ],
     [
@@ -1438,7 +1497,7 @@
       1
     ],
     [
-      "quantitative-finance",
+      "quant-trading",
       1
     ],
     [
@@ -1446,15 +1505,11 @@
       1
     ],
     [
-      "reinforcement-learning",
+      "refinement-types",
       1
     ],
     [
-      "reverse-engineering",
-      1
-    ],
-    [
-      "rl-environment",
+      "ricing",
       1
     ],
     [
@@ -1470,7 +1525,15 @@
       1
     ],
     [
+      "song-generation",
+      1
+    ],
+    [
       "stable-diffusion",
+      1
+    ],
+    [
+      "svg",
       1
     ],
     [
@@ -1482,11 +1545,27 @@
       1
     ],
     [
-      "tcg",
+      "systems-programming",
+      1
+    ],
+    [
+      "taskbar",
+      1
+    ],
+    [
+      "taskbar-replacement",
       1
     ],
     [
       "text-to-3d",
+      1
+    ],
+    [
+      "text-to-audio",
+      1
+    ],
+    [
+      "text-to-music",
       1
     ],
     [
@@ -1502,6 +1581,14 @@
       1
     ],
     [
+      "trading-agents",
+      1
+    ],
+    [
+      "trading-bot",
+      1
+    ],
+    [
       "transformers",
       1
     ],
@@ -1514,15 +1601,7 @@
       1
     ],
     [
-      "unkernel",
-      1
-    ],
-    [
       "virtual-machine",
-      1
-    ],
-    [
-      "virtualization",
       1
     ],
     [
@@ -1530,7 +1609,7 @@
       1
     ],
     [
-      "vphone",
+      "vllm",
       1
     ],
     [
@@ -1538,11 +1617,19 @@
       1
     ],
     [
+      "vulkan",
+      1
+    ],
+    [
+      "wasm",
+      1
+    ],
+    [
       "web-audio",
       1
     ],
     [
-      "webassembly",
+      "webgl2",
       1
     ],
     [
@@ -1551,6 +1638,14 @@
     ],
     [
       "weight-space-programming",
+      1
+    ],
+    [
+      "windows-11",
+      1
+    ],
+    [
+      "windows-customization",
       1
     ],
     [

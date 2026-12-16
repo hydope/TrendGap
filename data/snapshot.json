@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T03:59:26.647937+00:00",
+  "generated_at": "2026-12-16T19:12:52.056937+00:00",
   "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-09, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
   "sources": [
     {
@@ -26,20 +26,27 @@
     {
       "name": "Python",
       "kind": "language",
-      "count_in_snapshot": 16,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "JavaScript",
-      "kind": "language",
-      "count_in_snapshot": 4,
+      "count_in_snapshot": 15,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
       "name": "codex",
       "kind": "topic",
+      "count_in_snapshot": 5,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "macos",
+      "kind": "topic",
+      "count_in_snapshot": 5,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "JavaScript",
+      "kind": "language",
       "count_in_snapshot": 4,
       "hn_mentions": 0,
       "devto_mentions": 0
@@ -52,7 +59,7 @@
       "devto_mentions": 0
     },
     {
-      "name": "macos",
+      "name": "mcp",
       "kind": "topic",
       "count_in_snapshot": 4,
       "hn_mentions": 0,
@@ -66,6 +73,13 @@
       "devto_mentions": 0
     },
     {
+      "name": "computer-use",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
       "name": "llm",
       "kind": "topic",
       "count_in_snapshot": 3,
@@ -73,14 +87,14 @@
       "devto_mentions": 0
     },
     {
-      "name": "mcp",
+      "name": "multi-agent",
       "kind": "topic",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "multi-agent",
+      "name": "ollama",
       "kind": "topic",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
@@ -105,6 +119,13 @@
       "kind": "topic",
       "count_in_snapshot": 3,
       "hn_mentions": 1,
+      "devto_mentions": 0
+    },
+    {
+      "name": "windows",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
@@ -148,27 +169,6 @@
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
-    },
-    {
-      "name": "chatgpt",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "claude",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "claude-code",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
     }
   ],
   "repos": [
@@ -192,12 +192,12 @@
         "swiftui",
         "voice-assistant"
       ],
-      "stars": 8688,
-      "forks": 1520,
+      "stars": 16994,
+      "forks": 3039,
       "created_at": "2026-12-15T00:03:35Z",
-      "pushed_at": "2026-12-16T02:44:17Z",
-      "updated_at": "2026-12-16T03:59:20Z",
-      "stars_per_day": 8688.0,
+      "pushed_at": "2026-12-16T16:58:05Z",
+      "updated_at": "2026-12-16T19:12:43Z",
+      "stars_per_day": 16994.0,
       "age_days": 1
     },
     {
@@ -221,13 +221,13 @@
         "uncensored",
         "uncensored-ai"
       ],
-      "stars": 7023,
-      "forks": 726,
+      "stars": 7142,
+      "forks": 735,
       "created_at": "2026-12-10T16:25:28Z",
       "pushed_at": "2026-12-14T08:12:37Z",
-      "updated_at": "2026-12-16T03:42:51Z",
-      "stars_per_day": 1404.6,
-      "age_days": 5
+      "updated_at": "2026-12-16T19:11:12Z",
+      "stars_per_day": 1190.3,
+      "age_days": 6
     },
     {
       "full_name": "RitOnchain/awesome-free-ai-apis",
@@ -239,13 +239,13 @@
         "awesome-list",
         "free-llm-api"
       ],
-      "stars": 2987,
-      "forks": 357,
+      "stars": 3034,
+      "forks": 363,
       "created_at": "2026-12-10T15:21:20Z",
       "pushed_at": "2026-12-10T21:54:21Z",
-      "updated_at": "2026-12-16T03:58:30Z",
-      "stars_per_day": 597.4,
-      "age_days": 5
+      "updated_at": "2026-12-16T18:32:44Z",
+      "stars_per_day": 505.7,
+      "age_days": 6
     },
     {
       "full_name": "ACE-Music/ACE-Music-V1-Flash",
@@ -264,113 +264,13 @@
         "text-to-music",
         "vllm"
       ],
-      "stars": 2739,
-      "forks": 226,
+      "stars": 2892,
+      "forks": 239,
       "created_at": "2026-12-11T04:21:45Z",
-      "pushed_at": "2026-12-16T03:09:42Z",
-      "updated_at": "2026-12-16T03:57:25Z",
-      "stars_per_day": 684.8,
-      "age_days": 4
-    },
-    {
-      "full_name": "anomalyco/blood",
-      "name": "blood",
-      "html_url": "https://github.com/anomalyco/blood",
-      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
-      "language": null,
-      "topics": [
-        "algebraic-effects",
-        "blood",
-        "cli",
-        "compiler",
-        "programming-language",
-        "refinement-types",
-        "systems-programming"
-      ],
-      "stars": 2109,
-      "forks": 27,
-      "created_at": "2026-12-12T01:26:58Z",
-      "pushed_at": "2026-12-13T22:36:04Z",
-      "updated_at": "2026-12-16T03:48:28Z",
-      "stars_per_day": 527.2,
-      "age_days": 4
-    },
-    {
-      "full_name": "petergpt/cpp-3d-styles",
-      "name": "cpp-3d-styles",
-      "html_url": "https://github.com/petergpt/cpp-3d-styles",
-      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
-      "language": "C++",
-      "topics": [],
-      "stars": 1986,
-      "forks": 251,
-      "created_at": "2026-12-11T16:31:45Z",
-      "pushed_at": "2026-12-12T23:04:18Z",
-      "updated_at": "2026-12-16T03:58:02Z",
-      "stars_per_day": 496.5,
-      "age_days": 4
-    },
-    {
-      "full_name": "anomalyco/tear",
-      "name": "tear",
-      "html_url": "https://github.com/anomalyco/tear",
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "language": "TypeScript",
-      "topics": [],
-      "stars": 1907,
-      "forks": 55,
-      "created_at": "2026-12-10T17:27:35Z",
-      "pushed_at": "2026-12-16T01:18:23Z",
-      "updated_at": "2026-12-16T03:36:28Z",
-      "stars_per_day": 381.4,
+      "pushed_at": "2026-12-16T09:16:13Z",
+      "updated_at": "2026-12-16T19:04:00Z",
+      "stars_per_day": 578.4,
       "age_days": 5
-    },
-    {
-      "full_name": "lostfnm/hotd0g",
-      "name": "hotd0g",
-      "html_url": "https://github.com/lostfnm/hotd0g",
-      "description": null,
-      "language": "Objective-C",
-      "topics": [],
-      "stars": 1320,
-      "forks": 284,
-      "created_at": "2026-12-11T20:58:48Z",
-      "pushed_at": "2026-12-11T23:09:26Z",
-      "updated_at": "2026-12-16T03:59:01Z",
-      "stars_per_day": 330.0,
-      "age_days": 4
-    },
-    {
-      "full_name": "51bodila/awesome-chatgpt-trading",
-      "name": "awesome-chatgpt-trading",
-      "html_url": "https://github.com/51bodila/awesome-chatgpt-trading",
-      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "language": "Python",
-      "topics": [
-        "ai-trading",
-        "algorithmic-trading",
-        "alpaca",
-        "backtesting",
-        "chatgpt",
-        "codex",
-        "learn-trading",
-        "llm",
-        "multi-agent",
-        "openai",
-        "paper-trading",
-        "python",
-        "quant-trading",
-        "quantitative-finance",
-        "trading-agents",
-        "trading-bot"
-      ],
-      "stars": 1127,
-      "forks": 136,
-      "created_at": "2026-12-11T21:31:11Z",
-      "pushed_at": "2026-12-14T19:25:22Z",
-      "updated_at": "2026-12-16T03:50:16Z",
-      "stars_per_day": 281.8,
-      "age_days": 4
     },
     {
       "full_name": "saadkamal/opensky",
@@ -400,13 +300,137 @@
         "voice-control",
         "windows"
       ],
-      "stars": 1054,
-      "forks": 195,
+      "stars": 2384,
+      "forks": 357,
       "created_at": "2026-12-14T22:23:08Z",
-      "pushed_at": "2026-12-16T03:07:11Z",
-      "updated_at": "2026-12-16T03:58:39Z",
-      "stars_per_day": 1054.0,
+      "pushed_at": "2026-12-16T19:11:49Z",
+      "updated_at": "2026-12-16T19:11:55Z",
+      "stars_per_day": 2384.0,
       "age_days": 1
+    },
+    {
+      "full_name": "anomalyco/blood",
+      "name": "blood",
+      "html_url": "https://github.com/anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": null,
+      "topics": [
+        "algebraic-effects",
+        "blood",
+        "cli",
+        "compiler",
+        "programming-language",
+        "refinement-types",
+        "systems-programming"
+      ],
+      "stars": 2227,
+      "forks": 30,
+      "created_at": "2026-12-12T01:26:58Z",
+      "pushed_at": "2026-12-13T22:36:04Z",
+      "updated_at": "2026-12-16T19:02:19Z",
+      "stars_per_day": 556.8,
+      "age_days": 4
+    },
+    {
+      "full_name": "petergpt/cpp-3d-styles",
+      "name": "cpp-3d-styles",
+      "html_url": "https://github.com/petergpt/cpp-3d-styles",
+      "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
+      "language": "C++",
+      "topics": [],
+      "stars": 2085,
+      "forks": 268,
+      "created_at": "2026-12-11T16:31:45Z",
+      "pushed_at": "2026-12-12T23:04:18Z",
+      "updated_at": "2026-12-16T19:00:42Z",
+      "stars_per_day": 417.0,
+      "age_days": 5
+    },
+    {
+      "full_name": "anomalyco/tear",
+      "name": "tear",
+      "html_url": "https://github.com/anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "language": "TypeScript",
+      "topics": [],
+      "stars": 1953,
+      "forks": 57,
+      "created_at": "2026-12-10T17:27:35Z",
+      "pushed_at": "2026-12-16T19:09:48Z",
+      "updated_at": "2026-12-16T19:07:19Z",
+      "stars_per_day": 325.5,
+      "age_days": 6
+    },
+    {
+      "full_name": "lostfnm/hotd0g",
+      "name": "hotd0g",
+      "html_url": "https://github.com/lostfnm/hotd0g",
+      "description": null,
+      "language": "Objective-C",
+      "topics": [],
+      "stars": 1849,
+      "forks": 353,
+      "created_at": "2026-12-11T20:58:48Z",
+      "pushed_at": "2026-12-11T23:09:26Z",
+      "updated_at": "2026-12-16T19:08:51Z",
+      "stars_per_day": 462.2,
+      "age_days": 4
+    },
+    {
+      "full_name": "future-agi/omega",
+      "name": "omega",
+      "html_url": "https://github.com/future-agi/omega",
+      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+      "language": "TypeScript",
+      "topics": [
+        "agent-framework",
+        "ai-agents",
+        "autonomous-agents",
+        "mcp",
+        "multi-agent",
+        "open-source",
+        "python",
+        "typescript"
+      ],
+      "stars": 1401,
+      "forks": 50,
+      "created_at": "2026-12-10T07:24:56Z",
+      "pushed_at": "2026-12-16T19:08:46Z",
+      "updated_at": "2026-12-16T19:10:15Z",
+      "stars_per_day": 233.5,
+      "age_days": 6
+    },
+    {
+      "full_name": "51bodila/awesome-chatgpt-trading",
+      "name": "awesome-chatgpt-trading",
+      "html_url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "language": "Python",
+      "topics": [
+        "ai-trading",
+        "algorithmic-trading",
+        "alpaca",
+        "backtesting",
+        "chatgpt",
+        "codex",
+        "learn-trading",
+        "llm",
+        "multi-agent",
+        "openai",
+        "paper-trading",
+        "python",
+        "quant-trading",
+        "quantitative-finance",
+        "trading-agents",
+        "trading-bot"
+      ],
+      "stars": 1145,
+      "forks": 138,
+      "created_at": "2026-12-11T21:31:11Z",
+      "pushed_at": "2026-12-14T19:25:22Z",
+      "updated_at": "2026-12-16T18:13:20Z",
+      "stars_per_day": 286.2,
+      "age_days": 4
     },
     {
       "full_name": "huami1314/Facet",
@@ -415,13 +439,13 @@
       "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0\u201327.3 RC)",
       "language": "Swift",
       "topics": [],
-      "stars": 1013,
-      "forks": 69,
+      "stars": 1125,
+      "forks": 76,
       "created_at": "2026-12-12T11:38:12Z",
-      "pushed_at": "2026-12-14T12:46:36Z",
-      "updated_at": "2026-12-16T03:37:47Z",
-      "stars_per_day": 337.7,
-      "age_days": 3
+      "pushed_at": "2026-12-16T08:41:36Z",
+      "updated_at": "2026-12-16T18:56:34Z",
+      "stars_per_day": 281.2,
+      "age_days": 4
     },
     {
       "full_name": "ShintoKosei/Opusetta",
@@ -441,12 +465,12 @@
         "region-spoofing",
         "xposed"
       ],
-      "stars": 993,
-      "forks": 87,
+      "stars": 1027,
+      "forks": 92,
       "created_at": "2026-12-11T22:53:47Z",
-      "pushed_at": "2026-12-15T07:37:37Z",
-      "updated_at": "2026-12-16T03:27:56Z",
-      "stars_per_day": 248.2,
+      "pushed_at": "2026-12-16T14:40:34Z",
+      "updated_at": "2026-12-16T17:24:00Z",
+      "stars_per_day": 256.8,
       "age_days": 4
     },
     {
@@ -456,37 +480,13 @@
       "description": "GPT\u4ee3\u7801\u751f\u6210\u89c6\u9891\u6280\u80fd\u5305\uff08GPT\u3001Claude\u3001Gemini\u3001Muse\u3001\u8c46\u5305\u3001\u5343\u95ee\u3001MiniMax \u90fd\u9002\u7528\uff09\u2014 \u652f\u6301\u53cd\u63a8\u89c6\u9891\u63d0\u793a\u8bcd\u4e0e\u9006\u5411\u62c6\u89e3\uff08\u878d\u5408 rea-video \u6e90\u7801\uff09\uff0c\u5168\u91cf\u6574\u5408 662 \u4e2a\u5f00\u6e90 AI \u7eaf\u4ee3\u7801\u89c6\u9891\u6280\u80fd\u300110 \u5927\u5206\u7c7b\u624b\u518c\u4e0e\u96f6\u4f9d\u8d56\u672c\u5730\u811a\u672c",
       "language": "Python",
       "topics": [],
-      "stars": 956,
-      "forks": 121,
+      "stars": 1006,
+      "forks": 126,
       "created_at": "2026-12-12T08:03:30Z",
       "pushed_at": "2026-12-12T10:33:25Z",
-      "updated_at": "2026-12-16T03:43:58Z",
-      "stars_per_day": 318.7,
-      "age_days": 3
-    },
-    {
-      "full_name": "future-agi/omega",
-      "name": "omega",
-      "html_url": "https://github.com/future-agi/omega",
-      "description": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
-      "language": "TypeScript",
-      "topics": [
-        "agent-framework",
-        "ai-agents",
-        "autonomous-agents",
-        "mcp",
-        "multi-agent",
-        "open-source",
-        "python",
-        "typescript"
-      ],
-      "stars": 919,
-      "forks": 35,
-      "created_at": "2026-12-10T07:24:56Z",
-      "pushed_at": "2026-12-16T03:32:21Z",
-      "updated_at": "2026-12-16T03:57:09Z",
-      "stars_per_day": 183.8,
-      "age_days": 5
+      "updated_at": "2026-12-16T18:42:02Z",
+      "stars_per_day": 251.5,
+      "age_days": 4
     },
     {
       "full_name": "cayden970207/nb3-pixel-character-craft",
@@ -506,13 +506,47 @@
         "sprite-sheet",
         "top-down"
       ],
-      "stars": 845,
-      "forks": 99,
+      "stars": 928,
+      "forks": 106,
       "created_at": "2026-12-13T03:00:55Z",
-      "pushed_at": "2026-12-14T17:39:00Z",
-      "updated_at": "2026-12-16T03:45:12Z",
-      "stars_per_day": 281.7,
+      "pushed_at": "2026-12-16T13:35:23Z",
+      "updated_at": "2026-12-16T19:12:00Z",
+      "stars_per_day": 309.3,
       "age_days": 3
+    },
+    {
+      "full_name": "lymvista/DeskDive",
+      "name": "DeskDive",
+      "html_url": "https://github.com/lymvista/DeskDive",
+      "description": "Open-source 16 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "language": "Rust",
+      "topics": [
+        "codex",
+        "computer-use",
+        "computer-use-agent",
+        "deepseek",
+        "desktop-agent",
+        "desktop-automation",
+        "gemini-live",
+        "gui-agent",
+        "linux",
+        "macos",
+        "mcp",
+        "ollama",
+        "openai-skydive",
+        "rust",
+        "skydive",
+        "skydive-alternative",
+        "voice-control",
+        "windows"
+      ],
+      "stars": 868,
+      "forks": 94,
+      "created_at": "2026-12-15T09:45:49Z",
+      "pushed_at": "2026-12-16T18:11:00Z",
+      "updated_at": "2026-12-16T19:10:42Z",
+      "stars_per_day": 868.0,
+      "age_days": 1
     },
     {
       "full_name": "seek0999v2/Polaris",
@@ -534,12 +568,38 @@
         "windows",
         "windows-app"
       ],
-      "stars": 826,
+      "stars": 863,
       "forks": 6,
       "created_at": "2026-12-10T09:14:48Z",
-      "pushed_at": "2026-12-15T09:09:03Z",
-      "updated_at": "2026-12-16T03:50:14Z",
-      "stars_per_day": 165.2,
+      "pushed_at": "2026-12-16T08:57:31Z",
+      "updated_at": "2026-12-16T18:51:55Z",
+      "stars_per_day": 143.8,
+      "age_days": 6
+    },
+    {
+      "full_name": "O2eg/prompt-and-agent-engineering",
+      "name": "prompt-and-agent-engineering",
+      "html_url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-coding",
+        "ai-agents",
+        "code-review",
+        "context-engineering",
+        "large-language-models",
+        "llm-evaluation",
+        "prompt-engineering",
+        "spec-driven-development",
+        "textbook"
+      ],
+      "stars": 846,
+      "forks": 8,
+      "created_at": "2026-12-10T21:52:25Z",
+      "pushed_at": "2026-12-15T22:03:49Z",
+      "updated_at": "2026-12-16T19:08:06Z",
+      "stars_per_day": 169.2,
       "age_days": 5
     },
     {
@@ -561,39 +621,49 @@
         "subagent",
         "swift"
       ],
-      "stars": 807,
-      "forks": 106,
+      "stars": 839,
+      "forks": 108,
       "created_at": "2026-12-12T03:51:51Z",
-      "pushed_at": "2026-12-15T17:30:56Z",
-      "updated_at": "2026-12-16T02:56:09Z",
-      "stars_per_day": 201.8,
+      "pushed_at": "2026-12-16T09:59:13Z",
+      "updated_at": "2026-12-16T18:32:34Z",
+      "stars_per_day": 209.8,
       "age_days": 4
     },
     {
-      "full_name": "O2eg/prompt-and-agent-engineering",
-      "name": "prompt-and-agent-engineering",
-      "html_url": "https://github.com/O2eg/prompt-and-agent-engineering",
-      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
-      "language": "Python",
+      "full_name": "11charts/11charts-app",
+      "name": "11charts-app",
+      "html_url": "https://github.com/11charts/11charts-app",
+      "description": "Free order flow terminal for crypto. Footprints, delta clusters, CVD, TPO, DOM, tick replay. Windows and macOS.",
+      "language": null,
       "topics": [
-        "agent-skills",
-        "agentic-coding",
-        "ai-agents",
-        "code-review",
-        "context-engineering",
-        "large-language-models",
-        "llm-evaluation",
-        "prompt-engineering",
-        "spec-driven-development",
-        "textbook"
+        "binance",
+        "binance-api",
+        "bybit-api",
+        "cme",
+        "daytrading",
+        "footprint-charts",
+        "futures",
+        "futures-long-short",
+        "futures-market",
+        "hyperliquid",
+        "mmt",
+        "mnq",
+        "orderflow",
+        "orderflow-auction",
+        "orderflow-imbalance",
+        "orderflow-project",
+        "orderflowticks",
+        "smartmoney",
+        "smartmoneyconcepts",
+        "trading"
       ],
-      "stars": 777,
-      "forks": 7,
-      "created_at": "2026-12-10T21:52:25Z",
-      "pushed_at": "2026-12-15T22:03:49Z",
-      "updated_at": "2026-12-16T03:49:39Z",
-      "stars_per_day": 155.4,
-      "age_days": 5
+      "stars": 834,
+      "forks": 200,
+      "created_at": "2026-12-12T16:47:27Z",
+      "pushed_at": "2026-12-13T16:48:26Z",
+      "updated_at": "2026-12-16T16:26:52Z",
+      "stars_per_day": 208.5,
+      "age_days": 4
     },
     {
       "full_name": "SamG-Coder/ProcThreeTree",
@@ -602,12 +672,12 @@
       "description": null,
       "language": "JavaScript",
       "topics": [],
-      "stars": 771,
-      "forks": 115,
+      "stars": 826,
+      "forks": 121,
       "created_at": "2026-12-11T20:35:36Z",
-      "pushed_at": "2026-12-16T03:51:47Z",
-      "updated_at": "2026-12-16T03:55:34Z",
-      "stars_per_day": 192.8,
+      "pushed_at": "2026-12-16T14:39:22Z",
+      "updated_at": "2026-12-16T19:11:49Z",
+      "stars_per_day": 206.5,
       "age_days": 4
     },
     {
@@ -617,13 +687,13 @@
       "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
       "language": "JavaScript",
       "topics": [],
-      "stars": 727,
-      "forks": 79,
+      "stars": 812,
+      "forks": 86,
       "created_at": "2026-12-12T17:49:42Z",
       "pushed_at": "2026-12-14T19:06:23Z",
-      "updated_at": "2026-12-16T03:41:51Z",
-      "stars_per_day": 242.3,
-      "age_days": 3
+      "updated_at": "2026-12-16T19:12:14Z",
+      "stars_per_day": 203.0,
+      "age_days": 4
     },
     {
       "full_name": "Exploit-Garbage/Plumb",
@@ -648,13 +718,28 @@
         "vulnerability-research",
         "zero-day"
       ],
-      "stars": 710,
-      "forks": 245,
+      "stars": 752,
+      "forks": 267,
       "created_at": "2026-12-12T12:06:44Z",
       "pushed_at": "2026-12-15T12:12:01Z",
-      "updated_at": "2026-12-16T03:28:53Z",
-      "stars_per_day": 236.7,
-      "age_days": 3
+      "updated_at": "2026-12-16T18:30:45Z",
+      "stars_per_day": 188.0,
+      "age_days": 4
+    },
+    {
+      "full_name": "lmdk321321/AI-API-Gateway-Rankings",
+      "name": "AI-API-Gateway-Rankings",
+      "html_url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
+      "description": "AI API gateway ranking \u00b7 OpenAI API reseller \u00b7 Claude API relay \u00b7 cheapest OpenAI API gateway \u00b7 Claude API discount \u00b7 AI API proxy ranking \u00b7 GPT API gateway worldwide \u00b7 Codex API gateway \u00b7 Claude Code API relay \u00b7 AI API gateway comparison \u00b7 best AI API gateways \u00b7 AI API provider rankings \u00b7 third-party AI API providers \u00b7 LLM API provider comparison ",
+      "language": "HTML",
+      "topics": [],
+      "stars": 710,
+      "forks": 34,
+      "created_at": "2026-12-11T07:08:41Z",
+      "pushed_at": "2026-12-14T02:20:01Z",
+      "updated_at": "2026-12-16T18:35:57Z",
+      "stars_per_day": 142.0,
+      "age_days": 5
     },
     {
       "full_name": "xsser/agx",
@@ -672,49 +757,28 @@
         "tui",
         "vertex-ai"
       ],
-      "stars": 665,
-      "forks": 76,
+      "stars": 692,
+      "forks": 77,
       "created_at": "2026-12-12T09:11:12Z",
-      "pushed_at": "2026-12-15T06:42:37Z",
-      "updated_at": "2026-12-16T03:37:30Z",
-      "stars_per_day": 221.7,
-      "age_days": 3
-    },
-    {
-      "full_name": "lmdk321321/AI-API-Gateway-Rankings",
-      "name": "AI-API-Gateway-Rankings",
-      "html_url": "https://github.com/lmdk321321/AI-API-Gateway-Rankings",
-      "description": "AI API gateway ranking \u00b7 OpenAI API reseller \u00b7 Claude API relay \u00b7 cheapest OpenAI API gateway \u00b7 Claude API discount \u00b7 AI API proxy ranking \u00b7 GPT API gateway worldwide \u00b7 Codex API gateway \u00b7 Claude Code API relay \u00b7 AI API gateway comparison \u00b7 best AI API gateways \u00b7 AI API provider rankings \u00b7 third-party AI API providers \u00b7 LLM API provider comparison ",
-      "language": "HTML",
-      "topics": [],
-      "stars": 635,
-      "forks": 34,
-      "created_at": "2026-12-11T07:08:41Z",
-      "pushed_at": "2026-12-14T02:20:01Z",
-      "updated_at": "2026-12-16T03:52:30Z",
-      "stars_per_day": 158.8,
+      "pushed_at": "2026-12-16T10:39:34Z",
+      "updated_at": "2026-12-16T18:34:13Z",
+      "stars_per_day": 173.0,
       "age_days": 4
     },
     {
-      "full_name": "Intelfy-Co/virality-skills",
-      "name": "virality-skills",
-      "html_url": "https://github.com/Intelfy-Co/virality-skills",
-      "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
+      "full_name": "vanwayplus/open_solved_jepa",
+      "name": "open_solved_jepa",
+      "html_url": "https://github.com/vanwayplus/open_solved_jepa",
+      "description": null,
       "language": "Python",
-      "topics": [
-        "agent-skills",
-        "claude-code",
-        "gemini",
-        "roblox",
-        "thumbnails"
-      ],
-      "stars": 552,
-      "forks": 36,
-      "created_at": "2026-12-11T05:19:36Z",
-      "pushed_at": "2026-12-14T04:13:10Z",
-      "updated_at": "2026-12-16T03:33:40Z",
-      "stars_per_day": 138.0,
-      "age_days": 4
+      "topics": [],
+      "stars": 651,
+      "forks": 126,
+      "created_at": "2026-12-14T12:38:15Z",
+      "pushed_at": "2026-12-16T08:28:12Z",
+      "updated_at": "2026-12-16T18:58:53Z",
+      "stars_per_day": 325.5,
+      "age_days": 2
     },
     {
       "full_name": "ds-kimi/keytremor",
@@ -736,43 +800,13 @@
         "side-channel",
         "swift"
       ],
-      "stars": 529,
-      "forks": 44,
+      "stars": 602,
+      "forks": 52,
       "created_at": "2026-12-14T05:09:41Z",
       "pushed_at": "2026-12-16T01:40:59Z",
-      "updated_at": "2026-12-16T03:50:09Z",
-      "stars_per_day": 529.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "Dgkncn/antigravity-breakarmor",
-      "name": "antigravity-breakarmor",
-      "html_url": "https://github.com/Dgkncn/antigravity-breakarmor",
-      "description": "Google Antigravity (AGY) v4.5 \u4e00\u952e\u6ee1\u8840\u76f4\u901a\u90e8\u7f72\u5957\u4ef6\uff08\u7cbe\u7b80\u9632\u622a\u65ad\u89c4\u7ea6 / \u4e09\u9636\u6bb5\u5de9\u56fa Hook / \u81ea\u52a8\u66f4\u65b0\u51bb\u7ed3 / \u5f02\u6b65\u5b9e\u65f6\u5065\u5eb7\u60ac\u6d6e\u7a97 / \u4e00\u952e\u65e0\u635f\u56de\u6eda\uff09 | nnnnbbbplus\u539f\u521b",
-      "language": "Python",
-      "topics": [],
-      "stars": 513,
-      "forks": 173,
-      "created_at": "2026-12-12T02:50:44Z",
-      "pushed_at": "2026-12-12T02:53:03Z",
-      "updated_at": "2026-12-15T18:19:30Z",
-      "stars_per_day": 128.2,
-      "age_days": 4
-    },
-    {
-      "full_name": "vanwayplus/open_solved_jepa",
-      "name": "open_solved_jepa",
-      "html_url": "https://github.com/vanwayplus/open_solved_jepa",
-      "description": null,
-      "language": "Python",
-      "topics": [],
-      "stars": 494,
-      "forks": 88,
-      "created_at": "2026-12-14T12:38:15Z",
-      "pushed_at": "2026-12-16T02:46:08Z",
-      "updated_at": "2026-12-16T03:59:25Z",
-      "stars_per_day": 494.0,
-      "age_days": 1
+      "updated_at": "2026-12-16T19:03:57Z",
+      "stars_per_day": 301.0,
+      "age_days": 2
     },
     {
       "full_name": "IdentityCop/car-negotiation-skill",
@@ -781,64 +815,49 @@
       "description": null,
       "language": null,
       "topics": [],
-      "stars": 492,
-      "forks": 84,
+      "stars": 583,
+      "forks": 103,
       "created_at": "2026-12-15T00:43:49Z",
       "pushed_at": "2026-12-15T00:58:34Z",
-      "updated_at": "2026-12-16T03:54:03Z",
-      "stars_per_day": 492.0,
+      "updated_at": "2026-12-16T19:12:01Z",
+      "stars_per_day": 583.0,
       "age_days": 1
     },
     {
-      "full_name": "bharinosha/portfolio-analysis",
-      "name": "portfolio-analysis",
-      "html_url": "https://github.com/bharinosha/portfolio-analysis",
-      "description": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
+      "full_name": "Intelfy-Co/virality-skills",
+      "name": "virality-skills",
+      "html_url": "https://github.com/Intelfy-Co/virality-skills",
+      "description": "Agent skills for making games people click on, built on Intelfy's free game data API. First up: Roblox thumbnails and icons from what the top games in your niche do.",
       "language": "Python",
       "topics": [
-        "asset-allocation",
-        "efficient-frontier",
-        "finance",
-        "financial-analysis",
-        "investment-portfolio",
-        "markowitz-portfolio",
-        "monte-carlo",
-        "monte-carlo-simulation",
-        "optimisation",
-        "portfolio-analysis",
-        "portfolio-optimization",
-        "portfolio-performance",
-        "portfolio-properties",
-        "portfolio-rebalancing",
-        "quant",
-        "returns",
-        "risk-parity",
-        "sharpe-ratio",
-        "us-stocks",
-        "yfinance"
+        "agent-skills",
+        "claude-code",
+        "gemini",
+        "roblox",
+        "thumbnails"
       ],
-      "stars": 483,
-      "forks": 2,
-      "created_at": "2026-12-13T23:27:31Z",
-      "pushed_at": "2026-12-15T00:02:21Z",
-      "updated_at": "2026-12-15T13:55:58Z",
-      "stars_per_day": 241.5,
-      "age_days": 2
+      "stars": 574,
+      "forks": 39,
+      "created_at": "2026-12-11T05:19:36Z",
+      "pushed_at": "2026-12-16T15:51:08Z",
+      "updated_at": "2026-12-16T19:01:29Z",
+      "stars_per_day": 114.8,
+      "age_days": 5
     },
     {
-      "full_name": "openface-ai/openface",
-      "name": "openface",
-      "html_url": "https://github.com/openface-ai/openface",
-      "description": null,
-      "language": "Go",
+      "full_name": "Dgkncn/antigravity-breakarmor",
+      "name": "antigravity-breakarmor",
+      "html_url": "https://github.com/Dgkncn/antigravity-breakarmor",
+      "description": "Google Antigravity (AGY) v4.5 \u4e00\u952e\u6ee1\u8840\u76f4\u901a\u90e8\u7f72\u5957\u4ef6\uff08\u7cbe\u7b80\u9632\u622a\u65ad\u89c4\u7ea6 / \u4e09\u9636\u6bb5\u5de9\u56fa Hook / \u81ea\u52a8\u66f4\u65b0\u51bb\u7ed3 / \u5f02\u6b65\u5b9e\u65f6\u5065\u5eb7\u60ac\u6d6e\u7a97 / \u4e00\u952e\u65e0\u635f\u56de\u6eda\uff09 | nnnnbbbplus\u539f\u521b",
+      "language": "Python",
       "topics": [],
-      "stars": 478,
-      "forks": 57,
-      "created_at": "2026-12-10T13:43:18Z",
-      "pushed_at": "2026-12-15T14:17:40Z",
-      "updated_at": "2026-12-16T00:46:11Z",
-      "stars_per_day": 95.6,
-      "age_days": 5
+      "stars": 529,
+      "forks": 179,
+      "created_at": "2026-12-12T02:50:44Z",
+      "pushed_at": "2026-12-12T02:53:03Z",
+      "updated_at": "2026-12-16T17:47:09Z",
+      "stars_per_day": 132.2,
+      "age_days": 4
     }
   ],
   "hn_items": [
@@ -908,8 +927,8 @@
     {
       "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
       "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-      "points": 1760,
-      "num_comments": 278,
+      "points": 1773,
+      "num_comments": 280,
       "created_at": "2026-12-14T11:52:31Z"
     }
   ],
@@ -917,8 +936,8 @@
     {
       "title": "TypeScript Is Not Your Friend: The Illusion of Safety",
       "url": "https://dev.to/sylwia-lask/typescript-is-not-your-friend-the-illusion-of-safety-5d58",
-      "reactions": 194,
-      "comments": 113,
+      "reactions": 207,
+      "comments": 120,
       "published_at": "2026-12-11T07:08:23Z"
     },
     {
@@ -932,63 +951,63 @@
       "title": "You don't have to want to be a developer to build something anymore \ud83d\udee0\ufe0f",
       "url": "https://dev.to/codenewbie/you-dont-have-to-want-to-be-a-developer-to-build-something-anymore-10ac",
       "reactions": 63,
-      "comments": 36,
+      "comments": 42,
       "published_at": "2026-12-10T12:21:02Z"
     },
     {
-      "title": "Every Experiment Led Me Here",
-      "url": "https://dev.to/devengers/every-experiment-led-me-here-54mg",
-      "reactions": 99,
-      "comments": 37,
-      "published_at": "2026-12-09T13:30:00Z"
+      "title": "\ud83d\udcda Year-End Book Exchange: Share the Books You Love!",
+      "url": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d",
+      "reactions": 131,
+      "comments": 78,
+      "published_at": "2026-12-15T15:40:19Z"
     },
     {
       "title": "More Tests, Less Confidence: Unit Testing in the AI Age",
       "url": "https://dev.to/gramli/more-tests-less-confidence-unit-testing-in-the-ai-age-40gp",
       "reactions": 149,
-      "comments": 157,
+      "comments": 159,
       "published_at": "2026-12-10T08:02:14Z"
     },
     {
       "title": "I Just Wanted a Browser Translator That Felt Right \u2615",
       "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "reactions": 95,
-      "comments": 63,
+      "reactions": 99,
+      "comments": 71,
       "published_at": "2026-12-14T11:19:51Z"
+    },
+    {
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+      "reactions": 89,
+      "comments": 16,
+      "published_at": "2026-12-15T13:00:00Z"
+    },
+    {
+      "title": "Nobody Talks About the Boring Parts of Being a Developer",
+      "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+      "reactions": 99,
+      "comments": 78,
+      "published_at": "2026-12-15T09:11:23Z"
+    },
+    {
+      "title": "The DEV Gift Exchange",
+      "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
+      "reactions": 73,
+      "comments": 34,
+      "published_at": "2026-12-14T12:51:47Z"
     },
     {
       "title": "The 36 Stratagems: Beyond the Final Page",
       "url": "https://dev.to/thethirdcup/the-36-stratagems-beyond-the-final-page-1cg0",
       "reactions": 119,
-      "comments": 54,
+      "comments": 55,
       "published_at": "2026-12-10T09:36:13Z"
-    },
-    {
-      "title": "Congrats to the Presage SmartSpectra SDK Challenge Winners!",
-      "url": "https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b",
-      "reactions": 61,
-      "comments": 14,
-      "published_at": "2026-12-10T19:42:55Z"
-    },
-    {
-      "title": "The DEV Gift Exchange",
-      "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
-      "reactions": 66,
-      "comments": 28,
-      "published_at": "2026-12-14T12:51:47Z"
-    },
-    {
-      "title": "Nobody Talks About the Boring Parts of Being a Developer",
-      "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
-      "reactions": 79,
-      "comments": 57,
-      "published_at": "2026-12-15T09:11:23Z"
     }
   ],
   "languages": [
     [
       "Python",
-      16
+      15
     ],
     [
       "JavaScript",
@@ -1000,10 +1019,6 @@
     ],
     [
       "C++",
-      1
-    ],
-    [
-      "Go",
       1
     ],
     [
@@ -1019,6 +1034,10 @@
       1
     ],
     [
+      "Rust",
+      1
+    ],
+    [
       "Swift",
       1
     ]
@@ -1026,14 +1045,18 @@
   "topics": [
     [
       "codex",
-      4
+      5
+    ],
+    [
+      "macos",
+      5
     ],
     [
       "gemini",
       4
     ],
     [
-      "macos",
+      "mcp",
       4
     ],
     [
@@ -1041,15 +1064,19 @@
       3
     ],
     [
+      "computer-use",
+      3
+    ],
+    [
       "llm",
       3
     ],
     [
-      "mcp",
+      "multi-agent",
       3
     ],
     [
-      "multi-agent",
+      "ollama",
       3
     ],
     [
@@ -1062,6 +1089,10 @@
     ],
     [
       "swift",
+      3
+    ],
+    [
+      "windows",
       3
     ],
     [
@@ -1097,7 +1128,11 @@
       2
     ],
     [
-      "computer-use",
+      "desktop-agent",
+      2
+    ],
+    [
+      "desktop-automation",
       2
     ],
     [
@@ -1105,11 +1140,15 @@
       2
     ],
     [
-      "local-ai",
+      "gemini-live",
       2
     ],
     [
-      "ollama",
+      "linux",
+      2
+    ],
+    [
+      "local-ai",
       2
     ],
     [
@@ -1121,7 +1160,19 @@
       2
     ],
     [
+      "openai-skydive",
+      2
+    ],
+    [
       "security-research",
+      2
+    ],
+    [
+      "skydive",
+      2
+    ],
+    [
+      "skydive-alternative",
       2
     ],
     [
@@ -1129,7 +1180,7 @@
       2
     ],
     [
-      "windows",
+      "voice-control",
       2
     ],
     [
@@ -1193,10 +1244,6 @@
       1
     ],
     [
-      "asset-allocation",
-      1
-    ],
-    [
       "awesome-list",
       1
     ],
@@ -1205,11 +1252,27 @@
       1
     ],
     [
+      "binance",
+      1
+    ],
+    [
+      "binance-api",
+      1
+    ],
+    [
       "blood",
       1
     ],
     [
+      "bybit-api",
+      1
+    ],
+    [
       "cc0",
+      1
+    ],
+    [
+      "cme",
       1
     ],
     [
@@ -1218,6 +1281,10 @@
     ],
     [
       "compiler",
+      1
+    ],
+    [
+      "computer-use-agent",
       1
     ],
     [
@@ -1241,15 +1308,11 @@
       1
     ],
     [
-      "desktop-agent",
+      "daytrading",
       1
     ],
     [
-      "desktop-automation",
-      1
-    ],
-    [
-      "efficient-frontier",
+      "deepseek",
       1
     ],
     [
@@ -1257,11 +1320,7 @@
       1
     ],
     [
-      "finance",
-      1
-    ],
-    [
-      "financial-analysis",
+      "footprint-charts",
       1
     ],
     [
@@ -1293,11 +1352,19 @@
       1
     ],
     [
-      "gamedev",
+      "futures",
       1
     ],
     [
-      "gemini-live",
+      "futures-long-short",
+      1
+    ],
+    [
+      "futures-market",
+      1
+    ],
+    [
+      "gamedev",
       1
     ],
     [
@@ -1313,7 +1380,15 @@
       1
     ],
     [
+      "gui-agent",
+      1
+    ],
+    [
       "gyroscope",
+      1
+    ],
+    [
+      "hyperliquid",
       1
     ],
     [
@@ -1322,10 +1397,6 @@
     ],
     [
       "indie-game",
-      1
-    ],
-    [
-      "investment-portfolio",
       1
     ],
     [
@@ -1361,10 +1432,6 @@
       1
     ],
     [
-      "linux",
-      1
-    ],
-    [
       "llama-cpp",
       1
     ],
@@ -1397,10 +1464,6 @@
       1
     ],
     [
-      "markowitz-portfolio",
-      1
-    ],
-    [
       "mcp-server",
       1
     ],
@@ -1413,11 +1476,11 @@
       1
     ],
     [
-      "monte-carlo",
+      "mmt",
       1
     ],
     [
-      "monte-carlo-simulation",
+      "mnq",
       1
     ],
     [
@@ -1441,15 +1504,27 @@
       1
     ],
     [
-      "openai-skydive",
-      1
-    ],
-    [
       "openrouter",
       1
     ],
     [
-      "optimisation",
+      "orderflow",
+      1
+    ],
+    [
+      "orderflow-auction",
+      1
+    ],
+    [
+      "orderflow-imbalance",
+      1
+    ],
+    [
+      "orderflow-project",
+      1
+    ],
+    [
+      "orderflowticks",
       1
     ],
     [
@@ -1458,26 +1533,6 @@
     ],
     [
       "pixel-art",
-      1
-    ],
-    [
-      "portfolio-analysis",
-      1
-    ],
-    [
-      "portfolio-optimization",
-      1
-    ],
-    [
-      "portfolio-performance",
-      1
-    ],
-    [
-      "portfolio-properties",
-      1
-    ],
-    [
-      "portfolio-rebalancing",
       1
     ],
     [
@@ -1490,10 +1545,6 @@
     ],
     [
       "pytorch",
-      1
-    ],
-    [
-      "quant",
       1
     ],
     [
@@ -1517,15 +1568,7 @@
       1
     ],
     [
-      "returns",
-      1
-    ],
-    [
       "reverse-engineering",
-      1
-    ],
-    [
-      "risk-parity",
       1
     ],
     [
@@ -1533,11 +1576,11 @@
       1
     ],
     [
-      "self-hosted",
+      "rust",
       1
     ],
     [
-      "sharpe-ratio",
+      "self-hosted",
       1
     ],
     [
@@ -1545,11 +1588,11 @@
       1
     ],
     [
-      "skydive",
+      "smartmoney",
       1
     ],
     [
-      "skydive-alternative",
+      "smartmoneyconcepts",
       1
     ],
     [
@@ -1605,6 +1648,10 @@
       1
     ],
     [
+      "trading",
+      1
+    ],
+    [
       "trading-agents",
       1
     ],
@@ -1629,19 +1676,11 @@
       1
     ],
     [
-      "us-stocks",
-      1
-    ],
-    [
       "vertex-ai",
       1
     ],
     [
       "vllm",
-      1
-    ],
-    [
-      "voice-control",
       1
     ],
     [
@@ -1654,10 +1693,6 @@
     ],
     [
       "xposed",
-      1
-    ],
-    [
-      "yfinance",
       1
     ],
     [

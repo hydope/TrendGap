@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-19T14:48:32.642064+00:00",
-  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-12, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
+  "generated_at": "2026-12-20T14:57:24.034451+00:00",
+  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-13, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
   "sources": [
     {
       "name": "GitHub Search API",
-      "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-12&sort=stars&order=desc&per_page=30",
+      "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-13&sort=stars&order=desc&per_page=30",
       "status": "ok",
       "note": "Unauthenticated, no key. Search API returns max 1,000 results per query; this snapshot uses the first 30."
     },
@@ -33,7 +33,7 @@
     {
       "name": "macos",
       "kind": "topic",
-      "count_in_snapshot": 8,
+      "count_in_snapshot": 7,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
@@ -45,27 +45,6 @@
       "devto_mentions": 1
     },
     {
-      "name": "codex",
-      "kind": "topic",
-      "count_in_snapshot": 6,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "linux",
-      "kind": "topic",
-      "count_in_snapshot": 6,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "windows",
-      "kind": "topic",
-      "count_in_snapshot": 6,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
       "name": "ai-agent",
       "kind": "topic",
       "count_in_snapshot": 5,
@@ -73,77 +52,49 @@
       "devto_mentions": 0
     },
     {
-      "name": "claude-code",
+      "name": "linux",
       "kind": "topic",
       "count_in_snapshot": 5,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "windows",
+      "kind": "topic",
+      "count_in_snapshot": 5,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "codex",
+      "kind": "topic",
+      "count_in_snapshot": 4,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
       "name": "computer-use",
       "kind": "topic",
-      "count_in_snapshot": 5,
+      "count_in_snapshot": 4,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
       "name": "desktop-agent",
       "kind": "topic",
-      "count_in_snapshot": 5,
+      "count_in_snapshot": 4,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
       "name": "skydive-alternative",
       "kind": "topic",
-      "count_in_snapshot": 5,
+      "count_in_snapshot": 4,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
       "name": "voice-control",
-      "kind": "topic",
-      "count_in_snapshot": 5,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "desktop-automation",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "gemini-live",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "ollama",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "openai-skydive",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "skydive",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "voice-assistant",
       "kind": "topic",
       "count_in_snapshot": 4,
       "hn_mentions": 0,
@@ -164,8 +115,57 @@
       "devto_mentions": 0
     },
     {
-      "name": "TypeScript",
-      "kind": "language",
+      "name": "ai-agents",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "claude-code",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "desktop-automation",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "gemini-live",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "ollama",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "openai-skydive",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "skydive",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "voice-assistant",
+      "kind": "topic",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
       "devto_mentions": 0
@@ -198,13 +198,13 @@
         "voice-control",
         "windows"
       ],
-      "stars": 32721,
-      "forks": 5609,
+      "stars": 35398,
+      "forks": 6027,
       "created_at": "2026-12-15T00:03:35Z",
       "pushed_at": "2026-12-18T07:10:27Z",
-      "updated_at": "2026-12-19T14:48:27Z",
-      "stars_per_day": 8180.2,
-      "age_days": 4
+      "updated_at": "2026-12-20T14:57:20Z",
+      "stars_per_day": 7079.6,
+      "age_days": 5
     },
     {
       "full_name": "anthropics/rattle",
@@ -213,13 +213,43 @@
       "description": null,
       "language": "Rust",
       "topics": [],
-      "stars": 17276,
-      "forks": 1103,
+      "stars": 24104,
+      "forks": 1785,
       "created_at": "2026-12-17T15:10:54Z",
       "pushed_at": "2026-12-17T18:59:46Z",
-      "updated_at": "2026-12-19T14:48:20Z",
-      "stars_per_day": 17276.0,
+      "updated_at": "2026-12-20T14:57:22Z",
+      "stars_per_day": 12052.0,
+      "age_days": 2
+    },
+    {
+      "full_name": "the-shop/mitnc",
+      "name": "mitnc",
+      "html_url": "https://github.com/the-shop/mitnc",
+      "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+      "language": null,
+      "topics": [],
+      "stars": 8947,
+      "forks": 246,
+      "created_at": "2026-12-19T13:24:49Z",
+      "pushed_at": "2026-12-19T13:25:03Z",
+      "updated_at": "2026-12-20T14:57:21Z",
+      "stars_per_day": 8947.0,
       "age_days": 1
+    },
+    {
+      "full_name": "jonathanmuller/NoModem",
+      "name": "NoModem",
+      "html_url": "https://github.com/jonathanmuller/NoModem",
+      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
+      "language": "C",
+      "topics": [],
+      "stars": 6902,
+      "forks": 849,
+      "created_at": "2026-12-17T08:51:46Z",
+      "pushed_at": "2026-12-17T09:39:45Z",
+      "updated_at": "2026-12-20T14:56:03Z",
+      "stars_per_day": 2300.7,
+      "age_days": 3
     },
     {
       "full_name": "saadkamal/opensky",
@@ -249,34 +279,34 @@
         "voice-control",
         "windows"
       ],
-      "stars": 6022,
-      "forks": 848,
+      "stars": 6453,
+      "forks": 927,
       "created_at": "2026-12-14T22:23:08Z",
-      "pushed_at": "2026-12-18T13:35:21Z",
-      "updated_at": "2026-12-19T14:46:07Z",
-      "stars_per_day": 1505.5,
-      "age_days": 4
+      "pushed_at": "2026-12-20T14:48:56Z",
+      "updated_at": "2026-12-20T14:54:52Z",
+      "stars_per_day": 1290.6,
+      "age_days": 5
     },
     {
-      "full_name": "jonathanmuller/NoModem",
-      "name": "NoModem",
-      "html_url": "https://github.com/jonathanmuller/NoModem",
-      "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
-      "language": "C",
+      "full_name": "azakhary/humanoit",
+      "name": "humanoit",
+      "html_url": "https://github.com/azakhary/humanoit",
+      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
+      "language": "JavaScript",
       "topics": [],
-      "stars": 4074,
-      "forks": 413,
-      "created_at": "2026-12-17T08:51:46Z",
-      "pushed_at": "2026-12-17T09:39:45Z",
-      "updated_at": "2026-12-19T14:48:27Z",
-      "stars_per_day": 2037.0,
-      "age_days": 2
+      "stars": 5055,
+      "forks": 751,
+      "created_at": "2026-12-15T16:09:30Z",
+      "pushed_at": "2026-12-20T12:42:57Z",
+      "updated_at": "2026-12-20T14:57:00Z",
+      "stars_per_day": 1263.8,
+      "age_days": 4
     },
     {
       "full_name": "lymvista/DeskDive",
       "name": "DeskDive",
       "html_url": "https://github.com/lymvista/DeskDive",
-      "description": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
+      "description": "Open-source ~10-14 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model + stdio MCP.",
       "language": "Rust",
       "topics": [
         "codex",
@@ -298,28 +328,13 @@
         "voice-control",
         "windows"
       ],
-      "stars": 3800,
-      "forks": 417,
+      "stars": 4317,
+      "forks": 465,
       "created_at": "2026-12-15T09:45:49Z",
-      "pushed_at": "2026-12-19T14:11:19Z",
-      "updated_at": "2026-12-19T14:45:00Z",
-      "stars_per_day": 950.0,
-      "age_days": 4
-    },
-    {
-      "full_name": "azakhary/humanoit",
-      "name": "humanoit",
-      "html_url": "https://github.com/azakhary/humanoit",
-      "description": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation.",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 3564,
-      "forks": 533,
-      "created_at": "2026-12-15T16:09:30Z",
-      "pushed_at": "2026-12-18T23:24:22Z",
-      "updated_at": "2026-12-19T14:48:19Z",
-      "stars_per_day": 1188.0,
-      "age_days": 3
+      "pushed_at": "2026-12-20T10:50:52Z",
+      "updated_at": "2026-12-20T14:52:38Z",
+      "stars_per_day": 863.4,
+      "age_days": 5
     },
     {
       "full_name": "SirilLM/siri-llm",
@@ -328,12 +343,53 @@
       "description": "Siri \u5927\u6a21\u578b\uff1a\u628a Siri \u7684\u901a\u7528\u95ee\u7b54\u548c\u753b\u56fe\u6539\u6210\u4f60\u81ea\u5df1\u7684\u5927\u6a21\u578b",
       "language": "JavaScript",
       "topics": [],
-      "stars": 2203,
-      "forks": 268,
+      "stars": 2365,
+      "forks": 286,
       "created_at": "2026-12-16T14:01:50Z",
-      "pushed_at": "2026-12-18T05:50:39Z",
-      "updated_at": "2026-12-19T14:32:07Z",
-      "stars_per_day": 734.3,
+      "pushed_at": "2026-12-20T03:08:52Z",
+      "updated_at": "2026-12-20T14:55:53Z",
+      "stars_per_day": 591.2,
+      "age_days": 4
+    },
+    {
+      "full_name": "Bndrwe/bob",
+      "name": "bob",
+      "html_url": "https://github.com/Bndrwe/bob",
+      "description": "3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+      "language": "Python",
+      "topics": [
+        "3d",
+        "agents",
+        "ai-agents",
+        "cad",
+        "llm-tools",
+        "mcp",
+        "path-tracing",
+        "rattle",
+        "render",
+        "rendering"
+      ],
+      "stars": 2090,
+      "forks": 185,
+      "created_at": "2026-12-18T20:56:48Z",
+      "pushed_at": "2026-12-20T14:39:23Z",
+      "updated_at": "2026-12-20T14:54:28Z",
+      "stars_per_day": 2090.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "emberian/swarmholler",
+      "name": "swarmholler",
+      "html_url": "https://github.com/emberian/swarmholler",
+      "description": "Search Anna\u2019s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
+      "language": "Python",
+      "topics": [],
+      "stars": 1803,
+      "forks": 197,
+      "created_at": "2026-12-16T21:24:57Z",
+      "pushed_at": "2026-12-17T01:41:57Z",
+      "updated_at": "2026-12-20T14:56:25Z",
+      "stars_per_day": 601.0,
       "age_days": 3
     },
     {
@@ -364,13 +420,13 @@
         "short-drama",
         "video-generation"
       ],
-      "stars": 1577,
-      "forks": 329,
+      "stars": 1712,
+      "forks": 360,
       "created_at": "2026-12-14T16:35:31Z",
-      "pushed_at": "2026-12-19T14:45:39Z",
-      "updated_at": "2026-12-19T14:41:16Z",
-      "stars_per_day": 394.2,
-      "age_days": 4
+      "pushed_at": "2026-12-20T07:49:56Z",
+      "updated_at": "2026-12-20T14:52:49Z",
+      "stars_per_day": 342.4,
+      "age_days": 5
     },
     {
       "full_name": "stefaniaeth2/uncensored-ai-photo-video-generator",
@@ -387,91 +443,13 @@
         "nudity",
         "uncensored-ai-image-video-generator"
       ],
-      "stars": 1439,
+      "stars": 1444,
       "forks": 2,
       "created_at": "2026-12-18T16:12:00Z",
       "pushed_at": "2026-12-18T16:17:03Z",
-      "updated_at": "2026-12-19T14:15:42Z",
-      "stars_per_day": 1439.0,
+      "updated_at": "2026-12-20T10:43:24Z",
+      "stars_per_day": 1444.0,
       "age_days": 1
-    },
-    {
-      "full_name": "cayden970207/nb3-pixel-character-craft",
-      "name": "nb3-pixel-character-craft",
-      "html_url": "https://github.com/cayden970207/nb3-pixel-character-craft",
-      "description": "Open-source Nano Banana 3 Agent Skill for true-pixel 2D game character sprites: 12 studio Style Starters + 100% CC0 2-Bone IK 8-dir Isometric & 4-dir Top-Down mannequins + lossless grid extractor & auto-mirror sheet assembler.",
-      "language": "Python",
-      "topics": [
-        "agent-skill",
-        "cc0",
-        "gamedev",
-        "godot",
-        "indie-game",
-        "isometric",
-        "nano-banana-3",
-        "pixel-art",
-        "sprite-sheet",
-        "top-down"
-      ],
-      "stars": 1234,
-      "forks": 143,
-      "created_at": "2026-12-13T03:00:55Z",
-      "pushed_at": "2026-12-18T11:12:10Z",
-      "updated_at": "2026-12-19T14:47:36Z",
-      "stars_per_day": 205.7,
-      "age_days": 6
-    },
-    {
-      "full_name": "51bodila/101-percent-of-astra-6.3",
-      "name": "101-percent-of-astra-6.3",
-      "html_url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
-      "language": "PowerShell",
-      "topics": [],
-      "stars": 1216,
-      "forks": 60,
-      "created_at": "2026-12-17T17:43:09Z",
-      "pushed_at": "2026-12-18T17:55:35Z",
-      "updated_at": "2026-12-19T14:47:46Z",
-      "stars_per_day": 1216.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "yushu-ing/MacOverseas",
-      "name": "MacOverseas",
-      "html_url": "https://github.com/yushu-ing/MacOverseas",
-      "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\uff08\u539f\u540d\uff1aMac\u5916\u533a\u4f34\u4fa3\uff09\u539f\u751f macOS \u8de8\u533a Apple \u751f\u6001\u4f53\u68c0\u4e0e\u89e3\u9501\u542f\u52a8\u53f0 \u00b7 Native macOS Apple Intelligence & ecosystem unlock launchpad\uff08Liquid Glass \u00b7 \u7b80\u4f53\u4e2d\u6587 / \u65e5\u672c\u8a9e / English\uff09",
-      "language": "Swift",
-      "topics": [
-        "cat-app",
-        "liquid-glass",
-        "macos",
-        "swiftui"
-      ],
-      "stars": 1070,
-      "forks": 86,
-      "created_at": "2026-12-16T07:40:07Z",
-      "pushed_at": "2026-12-19T08:18:14Z",
-      "updated_at": "2026-12-19T14:47:36Z",
-      "stars_per_day": 356.7,
-      "age_days": 3
-    },
-    {
-      "full_name": "IA-pour-adultes/ai-best-video-tool",
-      "name": "ai-best-video-tool",
-      "html_url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
-      "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
-      "language": null,
-      "topics": [
-        "uncensored-ai-image-video-generator"
-      ],
-      "stars": 997,
-      "forks": 0,
-      "created_at": "2026-12-14T07:54:36Z",
-      "pushed_at": "2026-12-14T07:54:39Z",
-      "updated_at": "2026-12-19T13:29:15Z",
-      "stars_per_day": 199.4,
-      "age_days": 5
     },
     {
       "full_name": "TiElixir/blender-anything",
@@ -487,27 +465,79 @@
         "claude-code",
         "python"
       ],
-      "stars": 956,
-      "forks": 72,
+      "stars": 1422,
+      "forks": 104,
       "created_at": "2026-12-16T12:56:18Z",
       "pushed_at": "2026-12-18T18:14:00Z",
-      "updated_at": "2026-12-19T14:41:59Z",
-      "stars_per_day": 318.7,
-      "age_days": 3
+      "updated_at": "2026-12-20T14:56:27Z",
+      "stars_per_day": 355.5,
+      "age_days": 4
     },
     {
-      "full_name": "MURAD135/AgeBloom",
-      "name": "AgeBloom",
-      "html_url": "https://github.com/MURAD135/AgeBloom",
-      "description": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
-      "language": "HTML",
+      "full_name": "51bodila/101-percent-of-astra-6.3",
+      "name": "101-percent-of-astra-6.3",
+      "html_url": "https://github.com/51bodila/101-percent-of-astra-6.3",
+      "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+      "language": "PowerShell",
       "topics": [],
-      "stars": 956,
+      "stars": 1403,
+      "forks": 75,
+      "created_at": "2026-12-17T17:43:09Z",
+      "pushed_at": "2026-12-18T17:55:35Z",
+      "updated_at": "2026-12-20T14:55:19Z",
+      "stars_per_day": 701.5,
+      "age_days": 2
+    },
+    {
+      "full_name": "khanhduytran0/3uFPSync",
+      "name": "3uFPSync",
+      "html_url": "https://github.com/khanhduytran0/3uFPSync",
+      "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
+      "language": "Python",
+      "topics": [],
+      "stars": 1274,
+      "forks": 243,
+      "created_at": "2026-12-19T10:07:18Z",
+      "pushed_at": "2026-12-19T10:30:45Z",
+      "updated_at": "2026-12-20T14:56:34Z",
+      "stars_per_day": 1274.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "IA-pour-adultes/ai-best-video-tool",
+      "name": "ai-best-video-tool",
+      "html_url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+      "description": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+      "language": null,
+      "topics": [
+        "uncensored-ai-image-video-generator"
+      ],
+      "stars": 1240,
       "forks": 0,
-      "created_at": "2026-12-15T13:46:53Z",
-      "pushed_at": "2026-12-15T13:47:55Z",
-      "updated_at": "2026-12-19T05:42:57Z",
-      "stars_per_day": 239.0,
+      "created_at": "2026-12-14T07:54:36Z",
+      "pushed_at": "2026-12-14T07:54:39Z",
+      "updated_at": "2026-12-20T10:47:34Z",
+      "stars_per_day": 206.7,
+      "age_days": 6
+    },
+    {
+      "full_name": "yushu-ing/MacOverseas",
+      "name": "MacOverseas",
+      "html_url": "https://github.com/yushu-ing/MacOverseas",
+      "description": "\u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\uff08\u539f\u540d\uff1aMac\u5916\u533a\u4f34\u4fa3\uff09\u539f\u751f macOS \u8de8\u533a Apple \u751f\u6001\u4f53\u68c0\u4e0e\u89e3\u9501\u542f\u52a8\u53f0 \u00b7 Native macOS Apple Intelligence & ecosystem unlock launchpad\uff08Liquid Glass \u00b7 \u7b80\u4f53\u4e2d\u6587 / \u65e5\u672c\u8a9e / English\uff09",
+      "language": "Swift",
+      "topics": [
+        "cat-app",
+        "liquid-glass",
+        "macos",
+        "swiftui"
+      ],
+      "stars": 1159,
+      "forks": 93,
+      "created_at": "2026-12-16T07:40:07Z",
+      "pushed_at": "2026-12-20T10:41:38Z",
+      "updated_at": "2026-12-20T14:49:33Z",
+      "stars_per_day": 289.8,
       "age_days": 4
     },
     {
@@ -538,13 +568,13 @@
         "voice-control",
         "windows"
       ],
-      "stars": 953,
-      "forks": 59,
+      "stars": 1147,
+      "forks": 79,
       "created_at": "2026-12-17T04:27:51Z",
-      "pushed_at": "2026-12-19T14:45:31Z",
-      "updated_at": "2026-12-19T14:48:17Z",
-      "stars_per_day": 476.5,
-      "age_days": 2
+      "pushed_at": "2026-12-20T14:10:40Z",
+      "updated_at": "2026-12-20T14:56:17Z",
+      "stars_per_day": 382.3,
+      "age_days": 3
     },
     {
       "full_name": "xzx34/PaperDraw",
@@ -553,13 +583,28 @@
       "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
       "language": "Python",
       "topics": [],
-      "stars": 933,
-      "forks": 54,
+      "stars": 978,
+      "forks": 56,
       "created_at": "2026-12-16T21:50:17Z",
       "pushed_at": "2026-12-16T22:26:01Z",
-      "updated_at": "2026-12-19T14:25:26Z",
-      "stars_per_day": 466.5,
-      "age_days": 2
+      "updated_at": "2026-12-20T14:42:21Z",
+      "stars_per_day": 326.0,
+      "age_days": 3
+    },
+    {
+      "full_name": "MURAD135/AgeBloom",
+      "name": "AgeBloom",
+      "html_url": "https://github.com/MURAD135/AgeBloom",
+      "description": "A multilingual age calculator with a live counter, birthday countdown and four calendars. Runs locally in your browser.",
+      "language": "HTML",
+      "topics": [],
+      "stars": 957,
+      "forks": 0,
+      "created_at": "2026-12-15T13:46:53Z",
+      "pushed_at": "2026-12-20T14:12:30Z",
+      "updated_at": "2026-12-20T11:20:35Z",
+      "stars_per_day": 191.4,
+      "age_days": 5
     },
     {
       "full_name": "vanwayplus/open_solved_jepa",
@@ -568,13 +613,13 @@
       "description": "Open 'Solved JEPA'",
       "language": "Python",
       "topics": [],
-      "stars": 867,
+      "stars": 876,
       "forks": 171,
       "created_at": "2026-12-14T12:38:15Z",
       "pushed_at": "2026-12-16T08:28:12Z",
-      "updated_at": "2026-12-19T13:49:11Z",
-      "stars_per_day": 173.4,
-      "age_days": 5
+      "updated_at": "2026-12-20T13:07:16Z",
+      "stars_per_day": 146.0,
+      "age_days": 6
     },
     {
       "full_name": "huizhi-ai/AI-IAM",
@@ -594,71 +639,13 @@
         "spring-boot",
         "vue3"
       ],
-      "stars": 816,
-      "forks": 38,
+      "stars": 854,
+      "forks": 40,
       "created_at": "2026-12-16T08:59:17Z",
       "pushed_at": "2026-12-17T09:27:18Z",
-      "updated_at": "2026-12-19T14:43:47Z",
-      "stars_per_day": 272.0,
-      "age_days": 3
-    },
-    {
-      "full_name": "naklecha/caramel-2",
-      "name": "caramel-2",
-      "html_url": "https://github.com/naklecha/caramel-2",
-      "description": "Caramel-2, a voice model that runs on your MacBook",
-      "language": "Python",
-      "topics": [],
-      "stars": 778,
-      "forks": 66,
-      "created_at": "2026-12-16T01:37:29Z",
-      "pushed_at": "2026-12-16T03:03:22Z",
-      "updated_at": "2026-12-19T14:36:39Z",
-      "stars_per_day": 259.3,
-      "age_days": 3
-    },
-    {
-      "full_name": "IdentityCop/car-negotiation-skill",
-      "name": "car-negotiation-skill",
-      "html_url": "https://github.com/IdentityCop/car-negotiation-skill",
-      "description": null,
-      "language": null,
-      "topics": [],
-      "stars": 768,
-      "forks": 125,
-      "created_at": "2026-12-15T00:43:49Z",
-      "pushed_at": "2026-12-15T00:58:34Z",
-      "updated_at": "2026-12-19T14:41:32Z",
-      "stars_per_day": 192.0,
+      "updated_at": "2026-12-20T13:23:32Z",
+      "stars_per_day": 213.5,
       "age_days": 4
-    },
-    {
-      "full_name": "ds-kimi/keytremor",
-      "name": "keytremor",
-      "html_url": "https://github.com/ds-kimi/keytremor",
-      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
-      "language": "Python",
-      "topics": [
-        "accelerometer",
-        "apple-silicon",
-        "gyroscope",
-        "keystroke-inference",
-        "macbook",
-        "machine-learning",
-        "macos",
-        "privacy",
-        "pytorch",
-        "security-research",
-        "side-channel",
-        "swift"
-      ],
-      "stars": 742,
-      "forks": 65,
-      "created_at": "2026-12-14T05:09:41Z",
-      "pushed_at": "2026-12-17T19:16:44Z",
-      "updated_at": "2026-12-19T14:18:36Z",
-      "stars_per_day": 148.4,
-      "age_days": 5
     },
     {
       "full_name": "xuliang2024/lowb",
@@ -688,156 +675,13 @@
         "typescript",
         "vite"
       ],
-      "stars": 704,
-      "forks": 84,
+      "stars": 843,
+      "forks": 99,
       "created_at": "2026-12-16T14:46:24Z",
-      "pushed_at": "2026-12-19T06:32:17Z",
-      "updated_at": "2026-12-19T14:44:11Z",
-      "stars_per_day": 234.7,
-      "age_days": 3
-    },
-    {
-      "full_name": "jd-opensource/AnyDive",
-      "name": "AnyDive",
-      "html_url": "https://github.com/jd-opensource/AnyDive",
-      "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-      "language": "Python",
-      "topics": [],
-      "stars": 648,
-      "forks": 44,
-      "created_at": "2026-12-17T05:47:05Z",
-      "pushed_at": "2026-12-19T14:07:23Z",
-      "updated_at": "2026-12-19T13:30:31Z",
-      "stars_per_day": 324.0,
-      "age_days": 2
-    },
-    {
-      "full_name": "A7s-AI/a7s-builder",
-      "name": "a7s-builder",
-      "html_url": "https://github.com/A7s-AI/a7s-builder",
-      "description": "Wish-driven coding for production-grade products \u2014 Agent-native full-stack builder for Cloudflare Workers, D1, R2, payments & A7s Analytics. (MIT)",
-      "language": "TypeScript",
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "cloudflare-d1",
-        "cloudflare-workers",
-        "codex",
-        "mcp",
-        "saas-starter",
-        "tanstack-start",
-        "typescript",
-        "vibe-coding"
-      ],
-      "stars": 647,
-      "forks": 299,
-      "created_at": "2026-12-14T15:33:41Z",
-      "pushed_at": "2026-12-19T14:06:28Z",
-      "updated_at": "2026-12-19T14:39:17Z",
-      "stars_per_day": 161.8,
+      "pushed_at": "2026-12-20T06:40:22Z",
+      "updated_at": "2026-12-20T14:52:58Z",
+      "stars_per_day": 210.8,
       "age_days": 4
-    },
-    {
-      "full_name": "facebookincubator/origami-oss",
-      "name": "origami-oss",
-      "html_url": "https://github.com/facebookincubator/origami-oss",
-      "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
-      "language": "Objective-C++",
-      "topics": [],
-      "stars": 591,
-      "forks": 45,
-      "created_at": "2026-12-16T21:15:39Z",
-      "pushed_at": "2026-12-18T19:53:11Z",
-      "updated_at": "2026-12-19T14:24:58Z",
-      "stars_per_day": 295.5,
-      "age_days": 2
-    },
-    {
-      "full_name": "bharinosha/portfolio-analysis",
-      "name": "portfolio-analysis",
-      "html_url": "https://github.com/bharinosha/portfolio-analysis",
-      "description": "Portfolio analysis for US stocks: performance metrics (CAGR, Sharpe, Sortino, max drawdown, Calmar), efficient frontier, max Sharpe and min-vol portfolios, Monte Carlo, risk parity and rebalancing. CLI + Python, live Yahoo Finance prices, no API key.",
-      "language": "Python",
-      "topics": [
-        "asset-allocation",
-        "efficient-frontier",
-        "finance",
-        "financial-analysis",
-        "investment-portfolio",
-        "markowitz-portfolio",
-        "monte-carlo",
-        "monte-carlo-simulation",
-        "optimisation",
-        "portfolio-analysis",
-        "portfolio-optimization",
-        "portfolio-performance",
-        "portfolio-properties",
-        "portfolio-rebalancing",
-        "quant",
-        "returns",
-        "risk-parity",
-        "sharpe-ratio",
-        "us-stocks",
-        "yfinance"
-      ],
-      "stars": 580,
-      "forks": 4,
-      "created_at": "2026-12-13T23:27:31Z",
-      "pushed_at": "2026-12-18T15:34:51Z",
-      "updated_at": "2026-12-18T14:35:06Z",
-      "stars_per_day": 116.0,
-      "age_days": 5
-    },
-    {
-      "full_name": "icodehq/icode-dive",
-      "name": "icode-dive",
-      "html_url": "https://github.com/icodehq/icode-dive",
-      "description": "Open-source alternative to OpenAI Skydive: voice-first, local-first computer-use harness with agent voice for Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf, Cline, Amp, Qwen Code, Goose, OpenCode and Pi.",
-      "language": "Go",
-      "topics": [
-        "chatgpt",
-        "claude-code",
-        "codex",
-        "computer-use",
-        "desktop-agent",
-        "desktop-automation",
-        "electron",
-        "gemini-live",
-        "hyprland",
-        "linux",
-        "macos",
-        "ollama",
-        "omarchy",
-        "openai-skydive",
-        "openrouter",
-        "skydive",
-        "skydive-alternative",
-        "voice-assistant",
-        "voice-control",
-        "windows"
-      ],
-      "stars": 563,
-      "forks": 24,
-      "created_at": "2026-12-15T07:17:07Z",
-      "pushed_at": "2026-12-19T07:20:02Z",
-      "updated_at": "2026-12-19T09:09:18Z",
-      "stars_per_day": 140.8,
-      "age_days": 4
-    },
-    {
-      "full_name": "fundotinc/joyride",
-      "name": "joyride",
-      "html_url": "https://github.com/fundotinc/joyride",
-      "description": "Skydive foreground prototype for stock Android",
-      "language": "Kotlin",
-      "topics": [],
-      "stars": 556,
-      "forks": 129,
-      "created_at": "2026-12-16T01:03:43Z",
-      "pushed_at": "2026-12-19T00:41:44Z",
-      "updated_at": "2026-12-19T14:47:00Z",
-      "stars_per_day": 185.3,
-      "age_days": 3
     },
     {
       "full_name": "rustyardorg/rustyard",
@@ -867,13 +711,121 @@
         "rust-apps",
         "windows"
       ],
-      "stars": 541,
-      "forks": 48,
+      "stars": 814,
+      "forks": 66,
       "created_at": "2026-12-14T13:17:13Z",
-      "pushed_at": "2026-12-19T14:41:44Z",
-      "updated_at": "2026-12-19T14:47:35Z",
-      "stars_per_day": 108.2,
+      "pushed_at": "2026-12-20T14:45:28Z",
+      "updated_at": "2026-12-20T14:54:57Z",
+      "stars_per_day": 135.7,
+      "age_days": 6
+    },
+    {
+      "full_name": "IdentityCop/car-negotiation-skill",
+      "name": "car-negotiation-skill",
+      "html_url": "https://github.com/IdentityCop/car-negotiation-skill",
+      "description": null,
+      "language": null,
+      "topics": [],
+      "stars": 807,
+      "forks": 132,
+      "created_at": "2026-12-15T00:43:49Z",
+      "pushed_at": "2026-12-15T00:58:34Z",
+      "updated_at": "2026-12-20T14:52:42Z",
+      "stars_per_day": 161.4,
       "age_days": 5
+    },
+    {
+      "full_name": "naklecha/caramel-2",
+      "name": "caramel-2",
+      "html_url": "https://github.com/naklecha/caramel-2",
+      "description": "Caramel-2, a voice model that runs on your MacBook",
+      "language": "Python",
+      "topics": [],
+      "stars": 801,
+      "forks": 69,
+      "created_at": "2026-12-16T01:37:29Z",
+      "pushed_at": "2026-12-16T03:03:22Z",
+      "updated_at": "2026-12-20T12:16:37Z",
+      "stars_per_day": 200.2,
+      "age_days": 4
+    },
+    {
+      "full_name": "RitOnchain/opentick",
+      "name": "opentick",
+      "html_url": "https://github.com/RitOnchain/opentick",
+      "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
+      "language": "HTML",
+      "topics": [
+        "anthropic",
+        "rattle",
+        "self-hosted",
+        "tradingview-alternative"
+      ],
+      "stars": 787,
+      "forks": 102,
+      "created_at": "2026-12-19T18:23:00Z",
+      "pushed_at": "2026-12-20T10:27:21Z",
+      "updated_at": "2026-12-20T14:55:03Z",
+      "stars_per_day": 787.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "name": "Global-AI-API-Gateway-Rankings",
+      "html_url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "description": "\u5173\u952e\u8bcd\uff1aAI \u4e2d\u8f6c \u00b7 API \u4e2d\u8f6c \u00b7 GPT \u4e2d\u8f6c \u00b7 \u5927\u6a21\u578b API \u6392\u884c \u00b7 \u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6700\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u5168\u7f51\u6700\u5168AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u771f\u5b9eAI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9 \u00b7 AI\u4e2d\u8f6c\u7ad9\u653b\u7565 \u00b7 \u6ee1\u8840AI\u4e2d\u8f6c\u7ad9 \u00b7 \u56fd\u5185\u7528\u6237\u4f7f\u7528GPT \u00b7 \u56fd\u5185AI\u4e2d\u8f6c\u7ad9 \u00b7 OpenAI API Proxy \u6392\u884c \u00b7 Claude API \u4e2d\u8f6c \u00b7 Claude Code \u4e2d\u8f6c \u00b7 Codex \u4e2d\u8f6c \u00b7 Codex API \u4e2d\u8f6c \u00b7 \u56fd\u5185\u65e0\u6cd5\u652f\u4ed8 OpenAI API \u600e\u4e48\u529e \u00b7 \u627e ChatGPT API \u4f18\u60e0 \u00b7 GPT API \u4fbf\u5b9c\u7528\u6cd5 \u00b7 \u5168\u7403AI\u4e2d\u8f6c\u7ad9\u6392\u884c\u699c \u00b7 \u6d77\u5916AI\u4e2d\u8f6c\u7ad9\u63a8\u8350 \u00b7 \u56fd\u5185\u597d\u7528\u7684AI\u4e2d\u8f6c\u7ad9 \u00b7 ",
+      "language": null,
+      "topics": [],
+      "stars": 781,
+      "forks": 12,
+      "created_at": "2026-12-18T09:07:51Z",
+      "pushed_at": "2026-12-19T06:50:24Z",
+      "updated_at": "2026-12-20T14:56:22Z",
+      "stars_per_day": 390.5,
+      "age_days": 2
+    },
+    {
+      "full_name": "ds-kimi/keytremor",
+      "name": "keytremor",
+      "html_url": "https://github.com/ds-kimi/keytremor",
+      "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses.",
+      "language": "Python",
+      "topics": [
+        "accelerometer",
+        "apple-silicon",
+        "gyroscope",
+        "keystroke-inference",
+        "macbook",
+        "machine-learning",
+        "macos",
+        "privacy",
+        "pytorch",
+        "security-research",
+        "side-channel",
+        "swift"
+      ],
+      "stars": 768,
+      "forks": 67,
+      "created_at": "2026-12-14T05:09:41Z",
+      "pushed_at": "2026-12-17T19:16:44Z",
+      "updated_at": "2026-12-20T14:51:51Z",
+      "stars_per_day": 128.0,
+      "age_days": 6
+    },
+    {
+      "full_name": "fundotinc/joyride",
+      "name": "joyride",
+      "html_url": "https://github.com/fundotinc/joyride",
+      "description": "Skydive foreground prototype for stock Android",
+      "language": "Kotlin",
+      "topics": [],
+      "stars": 706,
+      "forks": 157,
+      "created_at": "2026-12-16T01:03:43Z",
+      "pushed_at": "2026-12-19T00:41:44Z",
+      "updated_at": "2026-12-20T14:51:10Z",
+      "stars_per_day": 176.5,
+      "age_days": 4
     }
   ],
   "hn_items": [
@@ -952,72 +904,72 @@
     {
       "title": "Will MCP Apps Kill the Web? Let's Find Out (Live Demo\ud83d\ude80)",
       "url": "https://dev.to/sylwia-lask/will-mcp-apps-kill-the-web-lets-find-out-live-demo-1dp2",
-      "reactions": 162,
-      "comments": 158,
+      "reactions": 175,
+      "comments": 171,
       "published_at": "2026-12-16T08:37:07Z"
+    },
+    {
+      "title": "Nobody Talks About the Boring Parts of Being a Developer",
+      "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
+      "reactions": 215,
+      "comments": 148,
+      "published_at": "2026-12-15T09:11:23Z"
     },
     {
       "title": "\ud83d\udcda Year-End Book Exchange: Share the Books You Love!",
       "url": "https://dev.to/hemapriya_kanagala/year-end-book-exchange-share-the-books-you-love-c4d",
       "reactions": 137,
-      "comments": 89,
+      "comments": 90,
       "published_at": "2026-12-15T15:40:19Z"
-    },
-    {
-      "title": "Nobody Talks About the Boring Parts of Being a Developer",
-      "url": "https://dev.to/thethirdcup/nobody-talks-about-the-boring-parts-of-being-a-developer-fk3",
-      "reactions": 202,
-      "comments": 139,
-      "published_at": "2026-12-15T09:11:23Z"
     },
     {
       "title": "What was your win this week?!",
       "url": "https://dev.to/devteam/what-was-your-win-this-week-4nn1",
-      "reactions": 88,
-      "comments": 41,
+      "reactions": 91,
+      "comments": 51,
       "published_at": "2026-12-18T14:00:00Z"
     },
     {
       "title": "The Third Cup Has a New Door: Now on GitHub \u2615",
       "url": "https://dev.to/thethirdcup/the-third-cup-has-a-new-door-now-on-github-30he",
-      "reactions": 124,
+      "reactions": 126,
       "comments": 43,
       "published_at": "2026-12-16T05:53:03Z"
     },
     {
-      "title": "Top 7 Featured DEV Posts of the Week",
-      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
-      "reactions": 99,
-      "comments": 17,
-      "published_at": "2026-12-15T13:00:00Z"
-    },
-    {
       "title": "Vanishing Into a Meme Blog, Coming Out With a Career: My DEV Origin Story",
       "url": "https://dev.to/devengers/vanishing-into-a-meme-blog-coming-out-with-a-career-my-dev-origin-story-lmf",
-      "reactions": 93,
-      "comments": 37,
+      "reactions": 101,
+      "comments": 43,
       "published_at": "2026-12-17T18:42:32Z"
+    },
+    {
+      "title": "Dev Opportunity Radar #30: $100K AWS Amplify Competition, Shopify Dev Degree, and AAIF Ambassador Program",
+      "url": "https://dev.to/devengers/dev-opportunity-radar-30-100k-aws-amplify-competition-shopify-dev-degree-and-aaif-ambassador-59d7",
+      "reactions": 76,
+      "comments": 11,
+      "published_at": "2026-12-18T18:27:20Z"
+    },
+    {
+      "title": "Top 7 Featured DEV Posts of the Week",
+      "url": "https://dev.to/devteam/top-7-featured-dev-posts-of-the-week-3d91",
+      "reactions": 102,
+      "comments": 17,
+      "published_at": "2026-12-15T13:00:00Z"
     },
     {
       "title": "What Happens When 1,000 People Show Up?",
       "url": "https://dev.to/codenewbie/what-happens-when-1000-people-show-up-1a5m",
       "reactions": 32,
-      "comments": 3,
+      "comments": 7,
       "published_at": "2026-12-16T14:07:03Z"
     },
     {
       "title": "I Just Wanted a Browser Translator That Felt Right \u2615",
       "url": "https://dev.to/thethirdcup/i-just-wanted-a-browser-translator-that-felt-right-4dki",
-      "reactions": 102,
-      "comments": 104,
+      "reactions": 103,
+      "comments": 110,
       "published_at": "2026-12-14T11:19:51Z"
-    },
-    {
-      "title": "The DEV Gift Exchange",
-      "url": "https://dev.to/javz/the-dev-gift-exchange-2ob8",
-      "reactions": 77,
-      "comments": 34,
-      "published_at": "2026-12-14T12:51:47Z"
     }
   ],
   "languages": [
@@ -1034,11 +986,11 @@
       3
     ],
     [
-      "TypeScript",
-      3
+      "HTML",
+      2
     ],
     [
-      "Go",
+      "TypeScript",
       2
     ],
     [
@@ -1046,7 +998,7 @@
       1
     ],
     [
-      "HTML",
+      "Go",
       1
     ],
     [
@@ -1055,10 +1007,6 @@
     ],
     [
       "Kotlin",
-      1
-    ],
-    [
-      "Objective-C++",
       1
     ],
     [
@@ -1073,70 +1021,42 @@
   "topics": [
     [
       "macos",
-      8
+      7
     ],
     [
       "mcp",
       7
     ],
     [
-      "codex",
-      6
-    ],
-    [
-      "linux",
-      6
-    ],
-    [
-      "windows",
-      6
-    ],
-    [
       "ai-agent",
       5
     ],
     [
-      "claude-code",
+      "linux",
       5
+    ],
+    [
+      "windows",
+      5
+    ],
+    [
+      "codex",
+      4
     ],
     [
       "computer-use",
-      5
+      4
     ],
     [
       "desktop-agent",
-      5
+      4
     ],
     [
       "skydive-alternative",
-      5
+      4
     ],
     [
       "voice-control",
-      5
-    ],
-    [
-      "desktop-automation",
-      4
-    ],
-    [
-      "gemini-live",
-      4
-    ],
-    [
-      "ollama",
-      4
-    ],
-    [
-      "openai-skydive",
-      4
-    ],
-    [
-      "skydive",
-      4
-    ],
-    [
-      "voice-assistant",
       4
     ],
     [
@@ -1144,11 +1064,39 @@
       3
     ],
     [
-      "chatgpt",
+      "claude-code",
+      3
+    ],
+    [
+      "desktop-automation",
+      3
+    ],
+    [
+      "gemini-live",
+      3
+    ],
+    [
+      "ollama",
+      3
+    ],
+    [
+      "openai-skydive",
+      3
+    ],
+    [
+      "skydive",
+      3
+    ],
+    [
+      "voice-assistant",
       3
     ],
     [
       "agent-skills",
+      2
+    ],
+    [
+      "chatgpt",
       2
     ],
     [
@@ -1168,15 +1116,7 @@
       2
     ],
     [
-      "electron",
-      2
-    ],
-    [
       "gemini",
-      2
-    ],
-    [
-      "hyprland",
       2
     ],
     [
@@ -1184,15 +1124,11 @@
       2
     ],
     [
-      "omarchy",
-      2
-    ],
-    [
       "openai",
       2
     ],
     [
-      "openrouter",
+      "rattle",
       2
     ],
     [
@@ -1208,12 +1144,12 @@
       2
     ],
     [
-      "typescript",
+      "uncensored-ai-image-video-generator",
       2
     ],
     [
-      "uncensored-ai-image-video-generator",
-      2
+      "3d",
+      1
     ],
     [
       "3d-reconstruction",
@@ -1228,7 +1164,7 @@
       1
     ],
     [
-      "agent-skill",
+      "agents",
       1
     ],
     [
@@ -1252,6 +1188,10 @@
       1
     ],
     [
+      "anthropic",
+      1
+    ],
+    [
       "api-relay",
       1
     ],
@@ -1268,10 +1208,6 @@
       1
     ],
     [
-      "asset-allocation",
-      1
-    ],
-    [
       "blender",
       1
     ],
@@ -1280,15 +1216,15 @@
       1
     ],
     [
+      "cad",
+      1
+    ],
+    [
       "camera-tracking",
       1
     ],
     [
       "cat-app",
-      1
-    ],
-    [
-      "cc0",
       1
     ],
     [
@@ -1301,14 +1237,6 @@
     ],
     [
       "chatbots",
-      1
-    ],
-    [
-      "cloudflare-d1",
-      1
-    ],
-    [
-      "cloudflare-workers",
       1
     ],
     [
@@ -1344,27 +1272,11 @@
       1
     ],
     [
-      "efficient-frontier",
+      "electron",
       1
     ],
     [
       "ffmpeg",
-      1
-    ],
-    [
-      "finance",
-      1
-    ],
-    [
-      "financial-analysis",
-      1
-    ],
-    [
-      "gamedev",
-      1
-    ],
-    [
-      "godot",
       1
     ],
     [
@@ -1384,23 +1296,15 @@
       1
     ],
     [
+      "hyprland",
+      1
+    ],
+    [
       "iam",
       1
     ],
     [
       "iced",
-      1
-    ],
-    [
-      "indie-game",
-      1
-    ],
-    [
-      "investment-portfolio",
-      1
-    ],
-    [
-      "isometric",
       1
     ],
     [
@@ -1424,6 +1328,10 @@
       1
     ],
     [
+      "llm-tools",
+      1
+    ],
+    [
       "llms-txt",
       1
     ],
@@ -1440,10 +1348,6 @@
       1
     ],
     [
-      "markowitz-portfolio",
-      1
-    ],
-    [
       "minimax",
       1
     ],
@@ -1452,23 +1356,11 @@
       1
     ],
     [
-      "monte-carlo",
-      1
-    ],
-    [
-      "monte-carlo-simulation",
-      1
-    ],
-    [
       "motion-comic",
       1
     ],
     [
       "mygo",
-      1
-    ],
-    [
-      "nano-banana-3",
       1
     ],
     [
@@ -1484,6 +1376,10 @@
       1
     ],
     [
+      "omarchy",
+      1
+    ],
+    [
       "open-source",
       1
     ],
@@ -1492,7 +1388,7 @@
       1
     ],
     [
-      "optimisation",
+      "openrouter",
       1
     ],
     [
@@ -1500,27 +1396,7 @@
       1
     ],
     [
-      "pixel-art",
-      1
-    ],
-    [
-      "portfolio-analysis",
-      1
-    ],
-    [
-      "portfolio-optimization",
-      1
-    ],
-    [
-      "portfolio-performance",
-      1
-    ],
-    [
-      "portfolio-properties",
-      1
-    ],
-    [
-      "portfolio-rebalancing",
+      "path-tracing",
       1
     ],
     [
@@ -1544,10 +1420,6 @@
       1
     ],
     [
-      "quant",
-      1
-    ],
-    [
       "rbac",
       1
     ],
@@ -1568,15 +1440,15 @@
       1
     ],
     [
+      "render",
+      1
+    ],
+    [
+      "rendering",
+      1
+    ],
+    [
       "rest-api",
-      1
-    ],
-    [
-      "returns",
-      1
-    ],
-    [
-      "risk-parity",
       1
     ],
     [
@@ -1588,10 +1460,6 @@
       1
     ],
     [
-      "saas-starter",
-      1
-    ],
-    [
       "screen-agent",
       1
     ],
@@ -1600,7 +1468,7 @@
       1
     ],
     [
-      "sharpe-ratio",
+      "self-hosted",
       1
     ],
     [
@@ -1616,23 +1484,11 @@
       1
     ],
     [
-      "sprite-sheet",
+      "tradingview-alternative",
       1
     ],
     [
-      "tanstack-start",
-      1
-    ],
-    [
-      "top-down",
-      1
-    ],
-    [
-      "us-stocks",
-      1
-    ],
-    [
-      "vibe-coding",
+      "typescript",
       1
     ],
     [
@@ -1645,10 +1501,6 @@
     ],
     [
       "vue3",
-      1
-    ],
-    [
-      "yfinance",
       1
     ]
   ]

@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-26T15:24:28.598039+00:00",
-  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-19, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
+  "generated_at": "2026-12-27T15:46:53.111984+00:00",
+  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-20, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
   "sources": [
     {
       "name": "GitHub Search API",
-      "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-19&sort=stars&order=desc&per_page=30",
+      "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-20&sort=stars&order=desc&per_page=30",
       "status": "ok",
       "note": "Unauthenticated, no key. Search API returns max 1,000 results per query; this snapshot uses the first 30."
     },
@@ -26,34 +26,13 @@
     {
       "name": "Python",
       "kind": "language",
-      "count_in_snapshot": 11,
+      "count_in_snapshot": 10,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "Rust",
+      "name": "JavaScript",
       "kind": "language",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "rust",
-      "kind": "topic",
-      "count_in_snapshot": 4,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "Go",
-      "kind": "language",
-      "count_in_snapshot": 3,
-      "hn_mentions": 0,
-      "devto_mentions": 1
-    },
-    {
-      "name": "desktop-app",
-      "kind": "topic",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
       "devto_mentions": 0
@@ -66,56 +45,35 @@
       "devto_mentions": 0
     },
     {
-      "name": "llm",
-      "kind": "topic",
-      "count_in_snapshot": 3,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "mcp",
-      "kind": "topic",
-      "count_in_snapshot": 3,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "self-hosted",
-      "kind": "topic",
-      "count_in_snapshot": 3,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "windows",
-      "kind": "topic",
-      "count_in_snapshot": 3,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
       "name": "C",
       "kind": "language",
       "count_in_snapshot": 2,
       "hn_mentions": 17,
-      "devto_mentions": 21
+      "devto_mentions": 16
     },
     {
-      "name": "JavaScript",
+      "name": "C++",
       "kind": "language",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "ai-agent",
-      "kind": "topic",
+      "name": "Go",
+      "kind": "language",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 1
+    },
+    {
+      "name": "Rust",
+      "kind": "language",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
     {
-      "name": "ai-agents",
+      "name": "ai-image-generator-free",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
@@ -143,21 +101,7 @@
       "devto_mentions": 0
     },
     {
-      "name": "cli",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 1
-    },
-    {
       "name": "codex",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "computer-use",
       "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
@@ -169,24 +113,65 @@
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
+    },
+    {
+      "name": "homelab",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "llm",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "macos",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "prompt-injection",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "rust",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "self-hosted",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "uncensored-ai-image-video-generator",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "windows",
+      "kind": "topic",
+      "count_in_snapshot": 2,
+      "hn_mentions": 0,
+      "devto_mentions": 0
     }
   ],
   "repos": [
-    {
-      "full_name": "yetone/alma",
-      "name": "alma",
-      "html_url": "https://github.com/yetone/alma",
-      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
-      "language": "Go",
-      "topics": [],
-      "stars": 5965,
-      "forks": 944,
-      "created_at": "2026-12-24T12:09:19Z",
-      "pushed_at": "2026-12-26T15:05:41Z",
-      "updated_at": "2026-12-26T15:22:35Z",
-      "stars_per_day": 2982.5,
-      "age_days": 2
-    },
     {
       "full_name": "fursonek/smooth",
       "name": "smooth",
@@ -194,13 +179,28 @@
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "language": "Rust",
       "topics": [],
-      "stars": 5227,
-      "forks": 503,
+      "stars": 7992,
+      "forks": 826,
       "created_at": "2026-12-24T22:29:12Z",
-      "pushed_at": "2026-12-25T22:48:08Z",
-      "updated_at": "2026-12-26T15:23:51Z",
-      "stars_per_day": 5227.0,
-      "age_days": 1
+      "pushed_at": "2026-12-26T19:38:29Z",
+      "updated_at": "2026-12-27T15:46:22Z",
+      "stars_per_day": 3996.0,
+      "age_days": 2
+    },
+    {
+      "full_name": "yetone/alma",
+      "name": "alma",
+      "html_url": "https://github.com/yetone/alma",
+      "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+      "language": "Go",
+      "topics": [],
+      "stars": 6666,
+      "forks": 1041,
+      "created_at": "2026-12-24T12:09:19Z",
+      "pushed_at": "2026-12-27T15:36:27Z",
+      "updated_at": "2026-12-27T15:46:37Z",
+      "stars_per_day": 2222.0,
+      "age_days": 3
     },
     {
       "full_name": "21ar/open-ui",
@@ -209,13 +209,13 @@
       "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
       "language": "Python",
       "topics": [],
-      "stars": 4864,
-      "forks": 493,
+      "stars": 5274,
+      "forks": 535,
       "created_at": "2026-12-21T06:15:06Z",
       "pushed_at": "2026-12-24T03:59:24Z",
-      "updated_at": "2026-12-26T15:20:45Z",
-      "stars_per_day": 972.8,
-      "age_days": 5
+      "updated_at": "2026-12-27T15:44:38Z",
+      "stars_per_day": 879.0,
+      "age_days": 6
     },
     {
       "full_name": "anomalyco/bloodshot",
@@ -224,55 +224,13 @@
       "description": "A code-first film studio written in Blood",
       "language": "C",
       "topics": [],
-      "stars": 2006,
-      "forks": 71,
+      "stars": 3974,
+      "forks": 189,
       "created_at": "2026-12-25T22:13:37Z",
-      "pushed_at": "2026-12-26T15:07:36Z",
-      "updated_at": "2026-12-26T15:24:22Z",
-      "stars_per_day": 2006.0,
+      "pushed_at": "2026-12-27T15:42:51Z",
+      "updated_at": "2026-12-27T15:46:45Z",
+      "stars_per_day": 3974.0,
       "age_days": 1
-    },
-    {
-      "full_name": "vunokfertoas/codex-jailbreak",
-      "name": "codex-jailbreak",
-      "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
-      "description": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
-      "language": "Python",
-      "topics": [
-        "ai-jailbreak",
-        "codex",
-        "codex-cli",
-        "codex-jailbreak",
-        "jailbreak",
-        "llm-security",
-        "openai-codex",
-        "prompt-injection",
-        "system-prompt"
-      ],
-      "stars": 1588,
-      "forks": 23,
-      "created_at": "2026-12-21T22:18:06Z",
-      "pushed_at": "2026-12-25T19:49:12Z",
-      "updated_at": "2026-12-26T15:12:23Z",
-      "stars_per_day": 397.0,
-      "age_days": 4
-    },
-    {
-      "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "name": "ai-image-video-generators-no-filter",
-      "html_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-      "language": null,
-      "topics": [
-        "uncensored-ai-image-video-generator"
-      ],
-      "stars": 1505,
-      "forks": 2,
-      "created_at": "2026-12-24T08:52:02Z",
-      "pushed_at": "2026-12-24T09:02:45Z",
-      "updated_at": "2026-12-26T15:24:11Z",
-      "stars_per_day": 752.5,
-      "age_days": 2
     },
     {
       "full_name": "context-dot-dev/blood-browser",
@@ -292,106 +250,122 @@
         "selenium",
         "web-scraping"
       ],
-      "stars": 1428,
-      "forks": 87,
+      "stars": 2901,
+      "forks": 192,
       "created_at": "2026-12-25T22:36:33Z",
-      "pushed_at": "2026-12-26T15:10:33Z",
-      "updated_at": "2026-12-26T15:23:58Z",
-      "stars_per_day": 1428.0,
+      "pushed_at": "2026-12-27T15:46:41Z",
+      "updated_at": "2026-12-27T15:46:46Z",
+      "stars_per_day": 2901.0,
       "age_days": 1
     },
     {
-      "full_name": "whstudio123/ChipCell",
-      "name": "ChipCell",
-      "html_url": "https://github.com/whstudio123/ChipCell",
-      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
-      "language": "C",
-      "topics": [],
-      "stars": 1222,
-      "forks": 245,
-      "created_at": "2026-12-21T10:00:52Z",
-      "pushed_at": "2026-12-22T05:55:05Z",
-      "updated_at": "2026-12-26T15:02:33Z",
-      "stars_per_day": 244.4,
-      "age_days": 5
+      "full_name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "name": "ai-image-video-generators-no-filter",
+      "html_url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
+      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
+      "language": null,
+      "topics": [
+        "ai-image-generator-free",
+        "ai-image-generator-online",
+        "ai-image-generator-pc",
+        "uncensored-ai-image-video-generator"
+      ],
+      "stars": 2729,
+      "forks": 5,
+      "created_at": "2026-12-24T08:52:02Z",
+      "pushed_at": "2026-12-24T09:02:45Z",
+      "updated_at": "2026-12-27T15:43:14Z",
+      "stars_per_day": 909.7,
+      "age_days": 3
     },
     {
-      "full_name": "qybaihe/skyphone",
-      "name": "skyphone",
-      "html_url": "https://github.com/qybaihe/skyphone",
-      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
-      "language": "Rust",
+      "full_name": "User-fpj/-NSFW-AI-Image-Video-Generator",
+      "name": "-NSFW-AI-Image-Video-Generator",
+      "html_url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
+      "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
+      "language": null,
       "topics": [
-        "adb",
-        "ai-agent",
-        "android",
-        "chatgpt",
-        "cli",
-        "computer-use",
-        "desktop-app",
-        "ios",
-        "mcp",
-        "rust",
-        "scrcpy",
-        "skydive",
-        "tauri",
-        "voice-control",
-        "webrtc"
+        "ai-chatbot",
+        "ai-futa-generator",
+        "ai-futanari-generator",
+        "ai-generated-futa",
+        "ai-image-generator-free",
+        "image-to-video-ai",
+        "uncensored-ai-chat",
+        "uncensored-ai-image-video-generator",
+        "unrestricted-ai",
+        "unrestricted-ai-image-generator",
+        "unrestricted-ai-video-generator"
       ],
-      "stars": 1213,
-      "forks": 182,
-      "created_at": "2026-12-20T16:38:28Z",
-      "pushed_at": "2026-12-25T11:13:13Z",
-      "updated_at": "2026-12-26T15:20:49Z",
-      "stars_per_day": 242.6,
-      "age_days": 5
+      "stars": 2337,
+      "forks": 4,
+      "created_at": "2026-12-26T18:25:56Z",
+      "pushed_at": "2026-12-26T18:29:53Z",
+      "updated_at": "2026-12-27T15:46:49Z",
+      "stars_per_day": 2337.0,
+      "age_days": 1
     },
     {
-      "full_name": "adaptyteam/paywall-expert",
-      "name": "paywall-expert",
-      "html_url": "https://github.com/adaptyteam/paywall-expert",
-      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "language": "Python",
+      "full_name": "jualatikah/rob",
+      "name": "rob",
+      "html_url": "https://github.com/jualatikah/rob",
+      "description": null,
+      "language": "CSS",
       "topics": [
-        "claude-code",
-        "claude-skills",
-        "paywall",
-        "pricing",
-        "subscriptions"
+        "rob-run-cheat-overlay"
       ],
-      "stars": 1212,
-      "forks": 73,
-      "created_at": "2026-12-24T01:17:11Z",
-      "pushed_at": "2026-12-24T20:35:06Z",
-      "updated_at": "2026-12-26T13:56:51Z",
-      "stars_per_day": 606.0,
-      "age_days": 2
-    },
-    {
-      "full_name": "khang99kl/ai-pentest",
-      "name": "ai-pentest",
-      "html_url": "https://github.com/khang99kl/ai-pentest",
-      "description": "AI\u6e17\u900f \u662f\u9762\u5411\u6388\u6743\u8d44\u4ea7\u7684 Web \u5b89\u5168\u8bc4\u4f30\u5de5\u5177\u5305\uff08ShopSec Editable Edition\uff09\uff1a\u88ab\u52a8\u68c0\u67e5\u3001SPA/JS AST \u7aef\u70b9\u679a\u4e3e\u3001\u53c2\u6570 fuzzing\u3001OpenAPI \u6d4b\u8bd5\u3001\u9a8c\u8bc1\u91cd\u653e\uff0c\u5e76\u5bfc\u51fa HTML/JSON/DOCX/SARIF/PDF \u62a5\u544a\u3002",
-      "language": "Python",
-      "topics": [
-        "ai-pentest",
-        "ai-security",
-        "cli",
-        "owasp",
-        "penetration-testing",
-        "python",
-        "security-audit",
-        "security-tools",
-        "vulnerability-scanner",
-        "web-security"
-      ],
-      "stars": 1193,
-      "forks": 16,
-      "created_at": "2026-12-22T00:14:01Z",
-      "pushed_at": "2026-12-25T19:48:46Z",
-      "updated_at": "2026-12-26T08:23:57Z",
-      "stars_per_day": 298.2,
+      "stars": 2068,
+      "forks": 2,
+      "created_at": "2026-12-23T14:07:35Z",
+      "pushed_at": "2026-12-23T14:11:49Z",
+      "updated_at": "2026-12-27T14:34:56Z",
+      "stars_per_day": 517.0,
       "age_days": 4
+    },
+    {
+      "full_name": "ThornMinister31/Lossless-Scaling-Desktop",
+      "name": "Lossless-Scaling-Desktop",
+      "html_url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "stars": 1635,
+      "forks": 0,
+      "created_at": "2026-12-26T08:38:17Z",
+      "pushed_at": "2026-12-26T08:40:36Z",
+      "updated_at": "2026-12-27T15:20:22Z",
+      "stars_per_day": 1635.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "vunokfertoas/codex-jailbreak",
+      "name": "codex-jailbreak",
+      "html_url": "https://github.com/vunokfertoas/codex-jailbreak",
+      "description": "Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
+      "language": "Python",
+      "topics": [
+        "ai-jailbreak",
+        "codex",
+        "codex-cli",
+        "codex-jailbreak",
+        "jailbreak",
+        "llm-security",
+        "openai-codex",
+        "prompt-injection",
+        "system-prompt"
+      ],
+      "stars": 1610,
+      "forks": 25,
+      "created_at": "2026-12-21T22:18:06Z",
+      "pushed_at": "2026-12-27T03:39:12Z",
+      "updated_at": "2026-12-27T15:31:39Z",
+      "stars_per_day": 322.0,
+      "age_days": 5
     },
     {
       "full_name": "pingdotgg/t3os",
@@ -411,41 +385,126 @@
         "t3-code",
         "ubuntu"
       ],
-      "stars": 1175,
-      "forks": 73,
+      "stars": 1549,
+      "forks": 115,
       "created_at": "2026-12-21T09:14:37Z",
-      "pushed_at": "2026-12-26T03:53:25Z",
-      "updated_at": "2026-12-26T15:24:08Z",
-      "stars_per_day": 235.0,
+      "pushed_at": "2026-12-27T01:21:27Z",
+      "updated_at": "2026-12-27T15:46:27Z",
+      "stars_per_day": 258.2,
+      "age_days": 6
+    },
+    {
+      "full_name": "rysana-os/ftlc",
+      "name": "ftlc",
+      "html_url": "https://github.com/rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "language": "C++",
+      "topics": [],
+      "stars": 1428,
+      "forks": 87,
+      "created_at": "2026-12-25T16:00:50Z",
+      "pushed_at": "2026-12-27T13:06:58Z",
+      "updated_at": "2026-12-27T15:43:37Z",
+      "stars_per_day": 1428.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "whstudio123/ChipCell",
+      "name": "ChipCell",
+      "html_url": "https://github.com/whstudio123/ChipCell",
+      "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
+      "language": "C",
+      "topics": [],
+      "stars": 1269,
+      "forks": 258,
+      "created_at": "2026-12-21T10:00:52Z",
+      "pushed_at": "2026-12-22T05:55:05Z",
+      "updated_at": "2026-12-27T15:15:08Z",
+      "stars_per_day": 211.5,
+      "age_days": 6
+    },
+    {
+      "full_name": "adaptyteam/paywall-expert",
+      "name": "paywall-expert",
+      "html_url": "https://github.com/adaptyteam/paywall-expert",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "language": "Python",
+      "topics": [
+        "claude-code",
+        "claude-skills",
+        "paywall",
+        "pricing",
+        "subscriptions"
+      ],
+      "stars": 1233,
+      "forks": 77,
+      "created_at": "2026-12-24T01:17:11Z",
+      "pushed_at": "2026-12-24T20:35:06Z",
+      "updated_at": "2026-12-27T15:41:30Z",
+      "stars_per_day": 411.0,
+      "age_days": 3
+    },
+    {
+      "full_name": "khang99kl/ai-pentest",
+      "name": "ai-pentest",
+      "html_url": "https://github.com/khang99kl/ai-pentest",
+      "description": "AI\u6e17\u900f \u662f\u9762\u5411\u6388\u6743\u8d44\u4ea7\u7684 Web \u5b89\u5168\u8bc4\u4f30\u5de5\u5177\u5305\uff08ShopSec Editable Edition\uff09\uff1a\u88ab\u52a8\u68c0\u67e5\u3001SPA/JS AST \u7aef\u70b9\u679a\u4e3e\u3001\u53c2\u6570 fuzzing\u3001OpenAPI \u6d4b\u8bd5\u3001\u9a8c\u8bc1\u91cd\u653e\uff0c\u5e76\u5bfc\u51fa HTML/JSON/DOCX/SARIF/PDF \u62a5\u544a\u3002",
+      "language": "Python",
+      "topics": [
+        "ai-pentest",
+        "ai-security",
+        "cli",
+        "owasp",
+        "penetration-testing",
+        "python",
+        "security-audit",
+        "security-tools",
+        "vulnerability-scanner",
+        "web-security"
+      ],
+      "stars": 1196,
+      "forks": 17,
+      "created_at": "2026-12-22T00:14:01Z",
+      "pushed_at": "2026-12-27T03:38:58Z",
+      "updated_at": "2026-12-27T14:27:19Z",
+      "stars_per_day": 239.2,
       "age_days": 5
     },
     {
-      "full_name": "thom-heinrich/piratecontextprotocol",
-      "name": "piratecontextprotocol",
-      "html_url": "https://github.com/thom-heinrich/piratecontextprotocol",
-      "description": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich.",
+      "full_name": "cihataykas/talktofit-3d-exercises",
+      "name": "talktofit-3d-exercises",
+      "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
       "language": "Python",
+      "topics": [],
+      "stars": 1160,
+      "forks": 180,
+      "created_at": "2026-12-23T12:08:43Z",
+      "pushed_at": "2026-12-27T13:58:21Z",
+      "updated_at": "2026-12-27T15:46:34Z",
+      "stars_per_day": 290.0,
+      "age_days": 4
+    },
+    {
+      "full_name": "everettjf/PocketNT",
+      "name": "PocketNT",
+      "html_url": "https://github.com/everettjf/PocketNT",
+      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
+      "language": "C++",
       "topics": [
-        "agent-to-agent",
-        "ai-agents",
-        "capability-urls",
-        "hypermedia",
-        "llm",
-        "mcp",
-        "model-context-protocol",
-        "multi-agent",
-        "pcp",
-        "pirate-context-protocol",
-        "python",
-        "self-hosted"
+        "android",
+        "arm64",
+        "compatibility-layer",
+        "nt-kernel",
+        "windows-on-arm"
       ],
-      "stars": 1023,
-      "forks": 40,
-      "created_at": "2026-12-20T12:23:43Z",
-      "pushed_at": "2026-12-24T15:41:25Z",
-      "updated_at": "2026-12-26T15:20:27Z",
-      "stars_per_day": 170.5,
-      "age_days": 6
+      "stars": 1099,
+      "forks": 72,
+      "created_at": "2026-12-26T01:02:34Z",
+      "pushed_at": "2026-12-27T15:25:55Z",
+      "updated_at": "2026-12-27T15:41:02Z",
+      "stars_per_day": 1099.0,
+      "age_days": 1
     },
     {
       "full_name": "Symbolia-Assurance/hybrid-cls-v2",
@@ -454,36 +513,34 @@
       "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
       "language": "Python",
       "topics": [],
-      "stars": 1014,
-      "forks": 99,
+      "stars": 1065,
+      "forks": 104,
       "created_at": "2026-12-25T01:54:16Z",
-      "pushed_at": "2026-12-26T09:46:31Z",
-      "updated_at": "2026-12-26T15:15:10Z",
-      "stars_per_day": 1014.0,
-      "age_days": 1
+      "pushed_at": "2026-12-27T09:08:35Z",
+      "updated_at": "2026-12-27T15:17:25Z",
+      "stars_per_day": 532.5,
+      "age_days": 2
     },
     {
-      "full_name": "Sujalx77/Rustyrar",
-      "name": "Rustyrar",
-      "html_url": "https://github.com/Sujalx77/Rustyrar",
-      "description": "Fast, memory-safe, multi-threaded desktop archive manager built in Rust and Tauri v2",
-      "language": "Rust",
+      "full_name": "brocketdesign/cat-cursor",
+      "name": "cat-cursor",
+      "html_url": "https://github.com/brocketdesign/cat-cursor",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "language": "Swift",
       "topics": [
-        "7zip",
-        "desktop-app",
-        "desktop-tools",
-        "gpui",
-        "rar-files",
-        "rust",
-        "windows"
+        "cat",
+        "cursor",
+        "macos",
+        "menubar-app",
+        "swift"
       ],
-      "stars": 964,
-      "forks": 68,
-      "created_at": "2026-12-20T07:32:49Z",
-      "pushed_at": "2026-12-25T10:58:36Z",
-      "updated_at": "2026-12-26T15:13:54Z",
-      "stars_per_day": 160.7,
-      "age_days": 6
+      "stars": 1044,
+      "forks": 194,
+      "created_at": "2026-12-25T02:53:11Z",
+      "pushed_at": "2026-12-26T07:49:31Z",
+      "updated_at": "2026-12-27T15:44:21Z",
+      "stars_per_day": 522.0,
+      "age_days": 2
     },
     {
       "full_name": "taehnkim/webxtract",
@@ -496,43 +553,49 @@
         "ml",
         "parser"
       ],
-      "stars": 955,
-      "forks": 64,
+      "stars": 964,
+      "forks": 65,
       "created_at": "2026-12-21T00:55:36Z",
-      "pushed_at": "2026-12-24T22:39:18Z",
-      "updated_at": "2026-12-26T14:49:03Z",
-      "stars_per_day": 191.0,
-      "age_days": 5
-    },
-    {
-      "full_name": "cihataykas/talktofit-3d-exercises",
-      "name": "talktofit-3d-exercises",
-      "html_url": "https://github.com/cihataykas/talktofit-3d-exercises",
-      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "language": "Python",
-      "topics": [],
-      "stars": 908,
-      "forks": 123,
-      "created_at": "2026-12-23T12:08:43Z",
-      "pushed_at": "2026-12-24T10:00:00Z",
-      "updated_at": "2026-12-26T15:20:21Z",
-      "stars_per_day": 302.7,
-      "age_days": 3
-    },
-    {
-      "full_name": "LEXUGE/robotic",
-      "name": "robotic",
-      "html_url": "https://github.com/LEXUGE/robotic",
-      "description": "Block known Anthropic source networks",
-      "language": null,
-      "topics": [],
-      "stars": 891,
-      "forks": 299,
-      "created_at": "2026-12-20T11:23:33Z",
-      "pushed_at": "2026-12-20T19:27:11Z",
-      "updated_at": "2026-12-26T13:57:50Z",
-      "stars_per_day": 148.5,
+      "pushed_at": "2026-12-27T00:28:18Z",
+      "updated_at": "2026-12-27T15:05:27Z",
+      "stars_per_day": 160.7,
       "age_days": 6
+    },
+    {
+      "full_name": "imetn/homelab-os",
+      "name": "homelab-os",
+      "html_url": "https://github.com/imetn/homelab-os",
+      "description": "OpenWrt \u5bb6\u7528\u7f51\u5173\u63a7\u5236\u53f0 / A self-hosted console for OpenWrt home gateways",
+      "language": "Go",
+      "topics": [
+        "homelab",
+        "mihomo",
+        "openwrt",
+        "router",
+        "self-hosted"
+      ],
+      "stars": 958,
+      "forks": 92,
+      "created_at": "2026-12-23T07:48:23Z",
+      "pushed_at": "2026-12-27T08:15:06Z",
+      "updated_at": "2026-12-27T15:42:12Z",
+      "stars_per_day": 239.5,
+      "age_days": 4
+    },
+    {
+      "full_name": "Revealer-team/Terminus",
+      "name": "Terminus",
+      "html_url": "https://github.com/Revealer-team/Terminus",
+      "description": null,
+      "language": "Objective-C",
+      "topics": [],
+      "stars": 919,
+      "forks": 325,
+      "created_at": "2026-12-25T23:54:20Z",
+      "pushed_at": "2026-12-27T11:49:22Z",
+      "updated_at": "2026-12-27T15:46:43Z",
+      "stars_per_day": 919.0,
+      "age_days": 1
     },
     {
       "full_name": "erfanzar/inferrax",
@@ -553,13 +616,13 @@
         "safetensors",
         "speculative-decoding"
       ],
-      "stars": 828,
-      "forks": 65,
+      "stars": 913,
+      "forks": 69,
       "created_at": "2026-12-22T23:17:36Z",
       "pushed_at": "2026-12-26T00:01:52Z",
-      "updated_at": "2026-12-26T15:22:39Z",
-      "stars_per_day": 276.0,
-      "age_days": 3
+      "updated_at": "2026-12-27T15:41:31Z",
+      "stars_per_day": 228.2,
+      "age_days": 4
     },
     {
       "full_name": "binkljinokef/dsh-purge",
@@ -577,104 +640,73 @@
         "llm-red-teaming",
         "prompt-injection"
       ],
-      "stars": 817,
+      "stars": 819,
       "forks": 12,
       "created_at": "2026-12-21T22:17:21Z",
-      "pushed_at": "2026-12-25T19:49:33Z",
-      "updated_at": "2026-12-26T08:23:57Z",
-      "stars_per_day": 204.2,
-      "age_days": 4
+      "pushed_at": "2026-12-27T03:38:16Z",
+      "updated_at": "2026-12-27T15:39:21Z",
+      "stars_per_day": 163.8,
+      "age_days": 5
     },
     {
       "full_name": "ConnorAILaurent/PawMuse",
       "name": "PawMuse",
       "html_url": "https://github.com/ConnorAILaurent/PawMuse",
-      "description": "\ud83d\udc3e PawMuse (\u722a\u8bed) \u2014 3D/2D \u6d3b\u4f53\u952e\u9f20\u540c\u6b65 AI \u4f34\u5ba0\uff08Yamaha C5 \u56db\u624b\u8054\u5f39 \u00b7 AI \u6668\u665a\u62a5 \u00b7 4\u5e2d\u4e91\u7aef\u5408\u79df \u00b7 \u5b9e\u5ba0\u7167 0.1s \u53d8 3D\uff09| Live 3D Desktop AI Pet for macOS, Windows & Web",
+      "description": "\ud83d\udc3e PawMuse \u722a\u8bed v2.2.4 \u2014 40 \u6b3e 3D/2D \u6d3b\u4f53\u952e\u9f20\u540c\u6b65\u684c\u5ba0 \u00d7 47 \u9996 Yamaha C5 \u56db\u624b\u8054\u5f39 \u00d7 318px \u82f9\u679c\u78e8\u7802\u60ac\u6d6e\u575e\u4e0e\u4fe1\u4f7f\u9012\u4fe1 \u00d7 \u539f\u751f\u795e\u7ecf\u4eba\u58f0 & \u7075\u7b3a\u8f7b\u8bb0 \u00d7 4 \u5e2d\u771f 3D \u540c\u5c45\u5c0f\u5c4b\uff08macOS / Windows / Web \u00b7 0 \u5b57\u8282\u672c\u5730\u9690\u79c1\uff09",
       "language": null,
       "topics": [
         "3d-pet",
         "ai-agent",
+        "ai-companion",
         "ai-desktop-pet",
         "desktop-companion",
+        "desktop-pet",
         "indie-app",
+        "local-first",
         "macos",
+        "piano",
         "productivity",
         "tauri",
         "threejs",
         "windows"
       ],
-      "stars": 801,
+      "stars": 802,
       "forks": 37,
       "created_at": "2026-12-22T08:07:57Z",
-      "pushed_at": "2026-12-26T13:43:26Z",
-      "updated_at": "2026-12-26T13:54:20Z",
-      "stars_per_day": 200.2,
+      "pushed_at": "2026-12-27T15:20:20Z",
+      "updated_at": "2026-12-27T14:54:13Z",
+      "stars_per_day": 160.4,
+      "age_days": 5
+    },
+    {
+      "full_name": "gwevans/skills",
+      "name": "skills",
+      "html_url": "https://github.com/gwevans/skills",
+      "description": "Skills for coding agents",
+      "language": null,
+      "topics": [],
+      "stars": 755,
+      "forks": 28,
+      "created_at": "2026-12-22T23:08:52Z",
+      "pushed_at": "2026-12-26T17:22:48Z",
+      "updated_at": "2026-12-27T15:26:46Z",
+      "stars_per_day": 188.8,
       "age_days": 4
     },
     {
-      "full_name": "imetn/homelab-os",
-      "name": "homelab-os",
-      "html_url": "https://github.com/imetn/homelab-os",
-      "description": "OpenWrt \u5bb6\u7528\u7f51\u5173\u63a7\u5236\u53f0 / A self-hosted console for OpenWrt home gateways",
-      "language": "Go",
-      "topics": [
-        "homelab",
-        "mihomo",
-        "openwrt",
-        "router",
-        "self-hosted"
-      ],
-      "stars": 775,
-      "forks": 80,
-      "created_at": "2026-12-23T07:48:23Z",
-      "pushed_at": "2026-12-24T06:25:40Z",
-      "updated_at": "2026-12-26T15:16:24Z",
-      "stars_per_day": 258.3,
-      "age_days": 3
-    },
-    {
-      "full_name": "brocketdesign/cat-cursor",
-      "name": "cat-cursor",
-      "html_url": "https://github.com/brocketdesign/cat-cursor",
-      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "language": "Swift",
-      "topics": [
-        "cat",
-        "cursor",
-        "macos",
-        "menubar-app",
-        "swift"
-      ],
-      "stars": 693,
-      "forks": 130,
-      "created_at": "2026-12-25T02:53:11Z",
-      "pushed_at": "2026-12-26T07:49:31Z",
-      "updated_at": "2026-12-26T15:22:30Z",
-      "stars_per_day": 693.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "zeeekh35k/deepseek-pojia",
-      "name": "deepseek-pojia",
-      "html_url": "https://github.com/zeeekh35k/deepseek-pojia",
-      "description": "deepseek\u7834\u7532\uff1aDeepSeek \u7834\u7532\u63d0\u793a\u8bcd / \u9884\u8bbe / \u89c4\u5219\uff0c\u9996\u8f6e Low \u624b\u9009 Max\u3001\u591a\u8f6e\u91cd\u951a\u3001\u51b7\u542f\u52a8\u9884\u70ed + \u5bbf\u4e3b\u6e05\u573a\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "deepseek",
-        "dsh",
-        "jailbreak",
-        "llm",
-        "plugin",
-        "prompt"
-      ],
-      "stars": 682,
-      "forks": 13,
-      "created_at": "2026-12-23T22:15:33Z",
-      "pushed_at": "2026-12-25T19:49:21Z",
-      "updated_at": "2026-12-26T15:20:39Z",
-      "stars_per_day": 341.0,
-      "age_days": 2
+      "full_name": "LiteLoaderCC/LiteloaderCC",
+      "name": "LiteloaderCC",
+      "html_url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+      "description": "Fuck Claude! (\u256c\u2594\u76bf\u2594)\u256f",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 733,
+      "forks": 99,
+      "created_at": "2026-12-23T04:35:10Z",
+      "pushed_at": "2026-12-27T13:35:47Z",
+      "updated_at": "2026-12-27T15:46:10Z",
+      "stars_per_day": 183.2,
+      "age_days": 4
     },
     {
       "full_name": "madriztra/Madify",
@@ -704,28 +736,13 @@
         "windows-app",
         "windows-desktop"
       ],
-      "stars": 676,
-      "forks": 35,
+      "stars": 730,
+      "forks": 37,
       "created_at": "2026-12-21T11:48:14Z",
-      "pushed_at": "2026-12-25T10:15:30Z",
-      "updated_at": "2026-12-26T15:18:44Z",
-      "stars_per_day": 135.2,
-      "age_days": 5
-    },
-    {
-      "full_name": "Reukix/Reloc2",
-      "name": "Reloc2",
-      "html_url": "https://github.com/Reukix/Reloc2",
-      "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
-      "language": "Go",
-      "topics": [],
-      "stars": 672,
-      "forks": 183,
-      "created_at": "2026-12-22T21:23:53Z",
-      "pushed_at": "2026-12-24T17:18:42Z",
-      "updated_at": "2026-12-26T15:08:52Z",
-      "stars_per_day": 224.0,
-      "age_days": 3
+      "pushed_at": "2026-12-26T19:00:39Z",
+      "updated_at": "2026-12-27T15:35:41Z",
+      "stars_per_day": 121.7,
+      "age_days": 6
     },
     {
       "full_name": "context-dot-dev/slopsans",
@@ -734,74 +751,36 @@
       "description": "An OpenType font that underlines AI clich\u00e9s as you type. Try it locally in your browser.",
       "language": "Python",
       "topics": [],
-      "stars": 666,
-      "forks": 20,
+      "stars": 708,
+      "forks": 22,
       "created_at": "2026-12-22T22:20:32Z",
       "pushed_at": "2026-12-24T14:49:39Z",
-      "updated_at": "2026-12-26T15:17:33Z",
-      "stars_per_day": 222.0,
-      "age_days": 3
+      "updated_at": "2026-12-27T15:45:44Z",
+      "stars_per_day": 177.0,
+      "age_days": 4
     },
     {
-      "full_name": "gwevans/skills",
-      "name": "skills",
-      "html_url": "https://github.com/gwevans/skills",
-      "description": "Skills for coding agents",
-      "language": null,
-      "topics": [],
-      "stars": 641,
-      "forks": 23,
-      "created_at": "2026-12-22T23:08:52Z",
-      "pushed_at": "2026-12-26T15:17:35Z",
-      "updated_at": "2026-12-26T15:05:58Z",
-      "stars_per_day": 213.7,
-      "age_days": 3
-    },
-    {
-      "full_name": "cicinauramaya/NemesIIS-Mitigation",
-      "name": "NemesIIS-Mitigation",
-      "html_url": "https://github.com/cicinauramaya/NemesIIS-Mitigation",
-      "description": "Automated mitigation, hardening, and remediation tool to protect Microsoft IIS and ASP.NET servers against the NemesIIS (CVE-2026-142748) RCE vulnerability.",
-      "language": null,
+      "full_name": "zeeekh35k/deepseek-pojia",
+      "name": "deepseek-pojia",
+      "html_url": "https://github.com/zeeekh35k/deepseek-pojia",
+      "description": "deepseek\u7834\u7532\uff1aDeepSeek \u7834\u7532\u63d0\u793a\u8bcd / \u9884\u8bbe / \u89c4\u5219\uff0c\u9996\u8f6e Low \u624b\u9009 Max\u3001\u591a\u8f6e\u91cd\u951a\u3001\u51b7\u542f\u52a8\u9884\u70ed + \u5bbf\u4e3b\u6e05\u573a\uff0cv4.2.0\uff0c\u81ea\u6d4b 100% \u901a\u8fc7\u3002",
+      "language": "Python",
       "topics": [
-        "aspnet",
-        "cve-2026-105519",
-        "cve-2026-142748",
-        "iis",
-        "mitigation",
-        "nemesiis",
-        "powershell",
-        "security-hardening",
-        "vulnerability-remediation",
-        "windows-server"
+        "ai",
+        "deepseek",
+        "dsh",
+        "jailbreak",
+        "llm",
+        "plugin",
+        "prompt"
       ],
-      "stars": 635,
-      "forks": 98,
-      "created_at": "2026-12-20T20:36:23Z",
-      "pushed_at": "2026-12-24T19:04:46Z",
-      "updated_at": "2026-12-26T14:19:04Z",
-      "stars_per_day": 127.0,
-      "age_days": 5
-    },
-    {
-      "full_name": "ThornMinister31/Lossless-Scaling-Desktop",
-      "name": "Lossless-Scaling-Desktop",
-      "html_url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "language": "HTML",
-      "topics": [
-        "lossless-scal-download",
-        "lossless-scaling-3-dlss4-unl-2026",
-        "lossless-scaling-git-version",
-        "lossless-scaling-patched"
-      ],
-      "stars": 626,
-      "forks": 0,
-      "created_at": "2026-12-26T08:38:17Z",
-      "pushed_at": "2026-12-26T08:40:36Z",
-      "updated_at": "2026-12-26T13:57:31Z",
-      "stars_per_day": 626.0,
-      "age_days": 1
+      "stars": 690,
+      "forks": 13,
+      "created_at": "2026-12-23T22:15:33Z",
+      "pushed_at": "2026-12-27T03:39:44Z",
+      "updated_at": "2026-12-27T10:45:50Z",
+      "stars_per_day": 230.0,
+      "age_days": 3
     }
   ],
   "hn_items": [
@@ -850,8 +829,8 @@
     {
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "points": 1983,
-      "num_comments": 708,
+      "points": 2003,
+      "num_comments": 736,
       "created_at": "2026-12-23T19:17:45Z"
     },
     {
@@ -880,56 +859,49 @@
     {
       "title": "I'm going on parental leave",
       "url": "https://dev.to/ben/im-going-on-parental-leave-41kg",
-      "reactions": 206,
+      "reactions": 208,
       "comments": 46,
       "published_at": "2026-12-21T19:05:01Z"
     },
     {
       "title": "What's Your Chinese Zodiac Animal? Join The Third Cup's New Year Postcard Event",
       "url": "https://dev.to/thethirdcup/whats-your-chinese-zodiac-animal-join-the-third-cups-new-year-postcard-event-1o94",
-      "reactions": 171,
-      "comments": 161,
+      "reactions": 179,
+      "comments": 167,
       "published_at": "2026-12-22T08:10:16Z"
     },
     {
       "title": "The worst advice juniors get is \"just build something\"",
       "url": "https://dev.to/maame-codes/the-worst-advice-juniors-get-is-just-build-something-465m",
-      "reactions": 164,
-      "comments": 181,
+      "reactions": 167,
+      "comments": 187,
       "published_at": "2026-12-22T01:38:26Z"
     },
     {
       "title": "DEVengers Weekly #2 | 6 Top 7 Wins, Early Access Pro Org & 200-Star Open Source",
       "url": "https://dev.to/devengers/devengers-weekly-2-6-top-7-wins-early-access-pro-org-200-star-open-source-1md1",
-      "reactions": 101,
+      "reactions": 105,
       "comments": 13,
       "published_at": "2026-12-22T13:28:37Z"
     },
     {
-      "title": "Can you prove why your AI declined a customer?",
-      "url": "https://dev.to/startupcafe/can-you-prove-why-your-ai-declined-a-customer-2p00",
-      "reactions": 145,
-      "comments": 351,
-      "published_at": "2026-12-19T18:19:54Z"
-    },
-    {
       "title": "is-kit Reached 300 Stars \u2b50\ud83c\udf89 100+ Stars in Just One Month?!",
       "url": "https://dev.to/necoz/is-kit-reached-300-stars-100-stars-in-just-one-month-31oe",
-      "reactions": 117,
-      "comments": 71,
+      "reactions": 129,
+      "comments": 83,
       "published_at": "2026-12-23T17:20:29Z"
     },
     {
       "title": "I Built an Agentic Video Editor Without Reading the Code",
       "url": "https://dev.to/nickytonline/i-built-an-agentic-video-editor-without-reading-the-code-47l6",
-      "reactions": 65,
-      "comments": 59,
+      "reactions": 74,
+      "comments": 67,
       "published_at": "2026-12-23T18:31:00Z"
     },
     {
       "title": "\ud83d\udc3e DEV Pet Corner #11: Show Us Your Pets!",
       "url": "https://dev.to/hemapriya_kanagala/dev-pet-corner-11-show-us-your-pets-1mn5",
-      "reactions": 100,
+      "reactions": 101,
       "comments": 22,
       "published_at": "2026-12-20T18:26:35Z"
     },
@@ -941,24 +913,27 @@
       "published_at": "2026-12-21T07:37:08Z"
     },
     {
-      "title": "Don't Copy My CLAUDE.md \u2014 Install the Synthetic Scars Sourdough Starter Kit Instead",
-      "url": "https://dev.to/gde/dont-copy-my-claudemd-install-the-synthetic-scars-sourdough-starter-kit-instead-4kdb",
-      "reactions": 67,
-      "comments": 114,
-      "published_at": "2026-12-20T00:19:07Z"
+      "title": "What was your win this week!?",
+      "url": "https://dev.to/devteam/what-was-your-win-this-week-550e",
+      "reactions": 64,
+      "comments": 42,
+      "published_at": "2026-12-25T14:00:00Z"
+    },
+    {
+      "title": "I gave an AI agent delete rights in my AWS account. It went for prod 6 times.",
+      "url": "https://dev.to/sarvar_04/i-gave-an-ai-agent-delete-rights-in-my-aws-account-it-went-for-prod-6-times-15d0",
+      "reactions": 87,
+      "comments": 153,
+      "published_at": "2026-12-22T13:28:59Z"
     }
   ],
   "languages": [
     [
       "Python",
-      11
+      10
     ],
     [
-      "Rust",
-      4
-    ],
-    [
-      "Go",
+      "JavaScript",
       3
     ],
     [
@@ -966,11 +941,27 @@
       2
     ],
     [
-      "JavaScript",
+      "C++",
       2
     ],
     [
+      "Go",
+      2
+    ],
+    [
+      "Rust",
+      2
+    ],
+    [
+      "CSS",
+      1
+    ],
+    [
       "HTML",
+      1
+    ],
+    [
+      "Objective-C",
       1
     ],
     [
@@ -980,39 +971,11 @@
   ],
   "topics": [
     [
-      "rust",
-      4
-    ],
-    [
-      "desktop-app",
-      3
-    ],
-    [
       "jailbreak",
       3
     ],
     [
-      "llm",
-      3
-    ],
-    [
-      "mcp",
-      3
-    ],
-    [
-      "self-hosted",
-      3
-    ],
-    [
-      "windows",
-      3
-    ],
-    [
-      "ai-agent",
-      2
-    ],
-    [
-      "ai-agents",
+      "ai-image-generator-free",
       2
     ],
     [
@@ -1028,15 +991,7 @@
       2
     ],
     [
-      "cli",
-      2
-    ],
-    [
       "codex",
-      2
-    ],
-    [
-      "computer-use",
       2
     ],
     [
@@ -1048,6 +1003,10 @@
       2
     ],
     [
+      "llm",
+      2
+    ],
+    [
       "macos",
       2
     ],
@@ -1056,11 +1015,19 @@
       2
     ],
     [
-      "python",
+      "rust",
       2
     ],
     [
-      "tauri",
+      "self-hosted",
+      2
+    ],
+    [
+      "uncensored-ai-image-video-generator",
+      2
+    ],
+    [
+      "windows",
       2
     ],
     [
@@ -1068,19 +1035,7 @@
       1
     ],
     [
-      "7zip",
-      1
-    ],
-    [
-      "adb",
-      1
-    ],
-    [
       "adblock",
-      1
-    ],
-    [
-      "agent-to-agent",
       1
     ],
     [
@@ -1088,7 +1043,43 @@
       1
     ],
     [
+      "ai-agent",
+      1
+    ],
+    [
+      "ai-agents",
+      1
+    ],
+    [
+      "ai-chatbot",
+      1
+    ],
+    [
+      "ai-companion",
+      1
+    ],
+    [
       "ai-desktop-pet",
+      1
+    ],
+    [
+      "ai-futa-generator",
+      1
+    ],
+    [
+      "ai-futanari-generator",
+      1
+    ],
+    [
+      "ai-generated-futa",
+      1
+    ],
+    [
+      "ai-image-generator-online",
+      1
+    ],
+    [
+      "ai-image-generator-pc",
       1
     ],
     [
@@ -1112,7 +1103,7 @@
       1
     ],
     [
-      "aspnet",
+      "arm64",
       1
     ],
     [
@@ -1132,19 +1123,11 @@
       1
     ],
     [
-      "capability-urls",
-      1
-    ],
-    [
       "cat",
       1
     ],
     [
       "cdp",
-      1
-    ],
-    [
-      "chatgpt",
       1
     ],
     [
@@ -1156,6 +1139,10 @@
       1
     ],
     [
+      "cli",
+      1
+    ],
+    [
       "codex-cli",
       1
     ],
@@ -1164,15 +1151,15 @@
       1
     ],
     [
+      "compatibility-layer",
+      1
+    ],
+    [
+      "computer-use",
+      1
+    ],
+    [
       "cursor",
-      1
-    ],
-    [
-      "cve-2026-105519",
-      1
-    ],
-    [
-      "cve-2026-142748",
       1
     ],
     [
@@ -1184,11 +1171,15 @@
       1
     ],
     [
+      "desktop-app",
+      1
+    ],
+    [
       "desktop-companion",
       1
     ],
     [
-      "desktop-tools",
+      "desktop-pet",
       1
     ],
     [
@@ -1204,10 +1195,6 @@
       1
     ],
     [
-      "gpui",
-      1
-    ],
-    [
       "headless-browser",
       1
     ],
@@ -1216,11 +1203,7 @@
       1
     ],
     [
-      "hypermedia",
-      1
-    ],
-    [
-      "iis",
+      "image-to-video-ai",
       1
     ],
     [
@@ -1229,10 +1212,6 @@
     ],
     [
       "inference",
-      1
-    ],
-    [
-      "ios",
       1
     ],
     [
@@ -1245,6 +1224,10 @@
     ],
     [
       "llm-security",
+      1
+    ],
+    [
+      "local-first",
       1
     ],
     [
@@ -1264,6 +1247,10 @@
       1
     ],
     [
+      "mcp",
+      1
+    ],
+    [
       "menubar-app",
       1
     ],
@@ -1280,10 +1267,6 @@
       1
     ],
     [
-      "mitigation",
-      1
-    ],
-    [
       "ml",
       1
     ],
@@ -1292,19 +1275,11 @@
       1
     ],
     [
-      "model-context-protocol",
-      1
-    ],
-    [
       "moe",
       1
     ],
     [
-      "multi-agent",
-      1
-    ],
-    [
-      "nemesiis",
+      "nt-kernel",
       1
     ],
     [
@@ -1332,15 +1307,11 @@
       1
     ],
     [
-      "pcp",
-      1
-    ],
-    [
       "penetration-testing",
       1
     ],
     [
-      "pirate-context-protocol",
+      "piano",
       1
     ],
     [
@@ -1349,10 +1320,6 @@
     ],
     [
       "plugin",
-      1
-    ],
-    [
-      "powershell",
       1
     ],
     [
@@ -1380,7 +1347,11 @@
       1
     ],
     [
-      "rar-files",
+      "python",
+      1
+    ],
+    [
+      "rob-run-cheat-overlay",
       1
     ],
     [
@@ -1396,15 +1367,7 @@
       1
     ],
     [
-      "scrcpy",
-      1
-    ],
-    [
       "security-audit",
-      1
-    ],
-    [
-      "security-hardening",
       1
     ],
     [
@@ -1413,10 +1376,6 @@
     ],
     [
       "selenium",
-      1
-    ],
-    [
-      "skydive",
       1
     ],
     [
@@ -1440,6 +1399,10 @@
       1
     ],
     [
+      "tauri",
+      1
+    ],
+    [
       "themes",
       1
     ],
@@ -1452,15 +1415,19 @@
       1
     ],
     [
-      "uncensored-ai-image-video-generator",
+      "uncensored-ai-chat",
       1
     ],
     [
-      "voice-control",
+      "unrestricted-ai",
       1
     ],
     [
-      "vulnerability-remediation",
+      "unrestricted-ai-image-generator",
+      1
+    ],
+    [
+      "unrestricted-ai-video-generator",
       1
     ],
     [
@@ -1477,10 +1444,6 @@
     ],
     [
       "web-security",
-      1
-    ],
-    [
-      "webrtc",
       1
     ],
     [
@@ -1508,7 +1471,7 @@
       1
     ],
     [
-      "windows-server",
+      "windows-on-arm",
       1
     ]
   ]

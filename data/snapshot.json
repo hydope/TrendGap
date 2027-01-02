@@ -1,10 +1,10 @@
 {
-  "generated_at": "2027-01-01T16:59:15.223466+00:00",
-  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-25, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
+  "generated_at": "2027-01-02T15:55:17.685889+00:00",
+  "sample_note": "Snapshot sample only: first 30 results of a GitHub Search API query for repos created after 2026-12-26, sorted by stars descending. It is NOT all of GitHub and NOT an official trending feed \u2014 GitHub has no official trending API.",
   "sources": [
     {
       "name": "GitHub Search API",
-      "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-25&sort=stars&order=desc&per_page=30",
+      "url": "https://api.github.com/search/repositories?q=created:%3E2026-12-26&sort=stars&order=desc&per_page=30",
       "status": "ok",
       "note": "Unauthenticated, no key. Search API returns max 1,000 results per query; this snapshot uses the first 30."
     },
@@ -26,7 +26,7 @@
     {
       "name": "Python",
       "kind": "language",
-      "count_in_snapshot": 6,
+      "count_in_snapshot": 4,
       "hn_mentions": 0,
       "devto_mentions": 0
     },
@@ -38,6 +38,27 @@
       "devto_mentions": 0
     },
     {
+      "name": "android",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "open-source",
+      "kind": "topic",
+      "count_in_snapshot": 4,
+      "hn_mentions": 5,
+      "devto_mentions": 0
+    },
+    {
+      "name": "HTML",
+      "kind": "language",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
       "name": "JavaScript",
       "kind": "language",
       "count_in_snapshot": 3,
@@ -45,7 +66,14 @@
       "devto_mentions": 1
     },
     {
-      "name": "TypeScript",
+      "name": "Kotlin",
+      "kind": "language",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "Rust",
       "kind": "language",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
@@ -59,7 +87,7 @@
       "devto_mentions": 0
     },
     {
-      "name": "android",
+      "name": "macos",
       "kind": "topic",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
@@ -67,6 +95,13 @@
     },
     {
       "name": "mcp",
+      "kind": "topic",
+      "count_in_snapshot": 3,
+      "hn_mentions": 0,
+      "devto_mentions": 0
+    },
+    {
+      "name": "rust",
       "kind": "topic",
       "count_in_snapshot": 3,
       "hn_mentions": 0,
@@ -94,13 +129,6 @@
       "devto_mentions": 0
     },
     {
-      "name": "C",
-      "kind": "language",
-      "count_in_snapshot": 2,
-      "hn_mentions": 17,
-      "devto_mentions": 8
-    },
-    {
       "name": "C++",
       "kind": "language",
       "count_in_snapshot": 2,
@@ -108,29 +136,15 @@
       "devto_mentions": 0
     },
     {
-      "name": "HTML",
+      "name": "Swift",
       "kind": "language",
       "count_in_snapshot": 2,
-      "hn_mentions": 0,
+      "hn_mentions": 1,
       "devto_mentions": 0
     },
     {
-      "name": "Rust",
+      "name": "TypeScript",
       "kind": "language",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "arm64",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "blood-lang",
-      "kind": "topic",
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
@@ -155,20 +169,6 @@
       "count_in_snapshot": 2,
       "hn_mentions": 0,
       "devto_mentions": 0
-    },
-    {
-      "name": "macos",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 0,
-      "devto_mentions": 0
-    },
-    {
-      "name": "open-source",
-      "kind": "topic",
-      "count_in_snapshot": 2,
-      "hn_mentions": 5,
-      "devto_mentions": 0
     }
   ],
   "repos": [
@@ -190,42 +190,13 @@
         "rust",
         "webassembly"
       ],
-      "stars": 5129,
-      "forks": 534,
+      "stars": 6055,
+      "forks": 634,
       "created_at": "2026-12-28T04:20:34Z",
-      "pushed_at": "2027-01-01T14:38:54Z",
-      "updated_at": "2027-01-01T16:59:12Z",
-      "stars_per_day": 1282.2,
-      "age_days": 4
-    },
-    {
-      "full_name": "everettjf/PocketNT",
-      "name": "PocketNT",
-      "html_url": "https://github.com/everettjf/PocketNT",
-      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
-      "language": "C++",
-      "topics": [
-        "android",
-        "arm64",
-        "compatibility-layer",
-        "direct3d",
-        "emulation",
-        "kernel",
-        "nt-kernel",
-        "vulkan",
-        "windows",
-        "windows-11",
-        "windows-on-arm",
-        "x64",
-        "x86"
-      ],
-      "stars": 5037,
-      "forks": 368,
-      "created_at": "2026-12-26T01:02:34Z",
-      "pushed_at": "2027-01-01T14:20:05Z",
-      "updated_at": "2027-01-01T16:59:13Z",
-      "stars_per_day": 839.5,
-      "age_days": 6
+      "pushed_at": "2027-01-02T14:57:59Z",
+      "updated_at": "2027-01-02T15:54:57Z",
+      "stars_per_day": 1211.0,
+      "age_days": 5
     },
     {
       "full_name": "DeadInternetStudios/wet-pixels",
@@ -255,13 +226,13 @@
         "sprites",
         "weather-effects"
       ],
-      "stars": 5000,
-      "forks": 258,
+      "stars": 5979,
+      "forks": 310,
       "created_at": "2026-12-30T17:21:59Z",
-      "pushed_at": "2026-12-31T23:45:06Z",
-      "updated_at": "2027-01-01T16:57:51Z",
-      "stars_per_day": 5000.0,
-      "age_days": 1
+      "pushed_at": "2027-01-02T13:22:54Z",
+      "updated_at": "2027-01-02T15:53:27Z",
+      "stars_per_day": 2989.5,
+      "age_days": 2
     },
     {
       "full_name": "NarYuki/Droidmony",
@@ -270,13 +241,13 @@
       "description": "HarmonyOS as an ordinary app on arm64 Android phones: no VM, no root",
       "language": "Kotlin",
       "topics": [],
-      "stars": 3579,
-      "forks": 329,
+      "stars": 3850,
+      "forks": 355,
       "created_at": "2026-12-28T08:05:24Z",
-      "pushed_at": "2027-01-01T12:48:35Z",
-      "updated_at": "2027-01-01T16:50:58Z",
-      "stars_per_day": 894.8,
-      "age_days": 4
+      "pushed_at": "2027-01-02T14:32:03Z",
+      "updated_at": "2027-01-02T15:53:38Z",
+      "stars_per_day": 770.0,
+      "age_days": 5
     },
     {
       "full_name": "constantterm/gln",
@@ -285,13 +256,39 @@
       "description": null,
       "language": "Lean",
       "topics": [],
-      "stars": 3104,
-      "forks": 644,
+      "stars": 3172,
+      "forks": 664,
       "created_at": "2026-12-29T06:10:22Z",
       "pushed_at": "2026-12-29T06:49:31Z",
-      "updated_at": "2027-01-01T16:41:44Z",
-      "stars_per_day": 1034.7,
-      "age_days": 3
+      "updated_at": "2027-01-02T15:07:07Z",
+      "stars_per_day": 793.0,
+      "age_days": 4
+    },
+    {
+      "full_name": "colombo-77/Trapman",
+      "name": "Trapman",
+      "html_url": "https://github.com/colombo-77/Trapman",
+      "description": "Endless honeypot maze for AI attack agents",
+      "language": "JavaScript",
+      "topics": [
+        "ai-agents",
+        "ai-security",
+        "cyber-deception",
+        "cybersecurity",
+        "deception",
+        "honeynet",
+        "honeypot",
+        "nodejs",
+        "tarpit",
+        "threat-intelligence"
+      ],
+      "stars": 3149,
+      "forks": 468,
+      "created_at": "2026-12-28T20:59:58Z",
+      "pushed_at": "2027-01-02T09:19:23Z",
+      "updated_at": "2027-01-02T15:53:02Z",
+      "stars_per_day": 787.2,
+      "age_days": 4
     },
     {
       "full_name": "mino-minomushi/NatuPy",
@@ -300,13 +297,62 @@
       "description": "\u81ea\u7136\u306a\u4e73\u63fa\u308c\u3092\u3001\u79d1\u5b66\u3059\u308b\u3002Natural Breast Motion Physics in Python",
       "language": "Python",
       "topics": [],
-      "stars": 2341,
-      "forks": 219,
+      "stars": 2948,
+      "forks": 274,
       "created_at": "2026-12-29T07:20:14Z",
-      "pushed_at": "2027-01-01T12:03:15Z",
-      "updated_at": "2027-01-01T16:58:49Z",
-      "stars_per_day": 780.3,
-      "age_days": 3
+      "pushed_at": "2027-01-02T08:26:19Z",
+      "updated_at": "2027-01-02T15:54:44Z",
+      "stars_per_day": 737.0,
+      "age_days": 4
+    },
+    {
+      "full_name": "anomalyco/bleed",
+      "name": "bleed",
+      "html_url": "https://github.com/anomalyco/bleed",
+      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "language": null,
+      "topics": [
+        "blood",
+        "design-tool",
+        "graphics-editor",
+        "local-first",
+        "mcp",
+        "photo-editor",
+        "webassembly",
+        "webgpu"
+      ],
+      "stars": 2582,
+      "forks": 150,
+      "created_at": "2026-12-29T14:47:44Z",
+      "pushed_at": "2027-01-02T15:40:44Z",
+      "updated_at": "2027-01-02T15:53:10Z",
+      "stars_per_day": 645.5,
+      "age_days": 4
+    },
+    {
+      "full_name": "indahcajames65/wan-video-cost-comparison",
+      "name": "wan-video-cost-comparison",
+      "html_url": "https://github.com/indahcajames65/wan-video-cost-comparison",
+      "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+      "language": "HTML",
+      "topics": [
+        "ai-futanari-generator",
+        "image-to-video",
+        "spicy-ai-video-generator",
+        "text-to-video-generation",
+        "uncensored-ai-image-video-generator",
+        "video-generation",
+        "wan-nsfw",
+        "wan2",
+        "wan2-2"
+      ],
+      "stars": 2321,
+      "forks": 6,
+      "created_at": "2026-12-31T20:44:38Z",
+      "pushed_at": "2026-12-31T20:45:16Z",
+      "updated_at": "2027-01-02T15:10:29Z",
+      "stars_per_day": 2321.0,
+      "age_days": 1
     },
     {
       "full_name": "andrew-babo/gflow4ai",
@@ -331,63 +377,114 @@
         "video-generation",
         "windows"
       ],
-      "stars": 2170,
-      "forks": 68,
+      "stars": 2189,
+      "forks": 70,
       "created_at": "2026-12-29T09:47:29Z",
       "pushed_at": "2027-01-01T05:46:30Z",
-      "updated_at": "2027-01-01T16:14:18Z",
-      "stars_per_day": 723.3,
-      "age_days": 3
+      "updated_at": "2027-01-02T15:40:04Z",
+      "stars_per_day": 547.2,
+      "age_days": 4
     },
     {
-      "full_name": "colombo-77/Trapman",
-      "name": "Trapman",
-      "html_url": "https://github.com/colombo-77/Trapman",
-      "description": "Endless honeypot maze for AI attack agents",
-      "language": "JavaScript",
+      "full_name": "chayanforyou/OpenScanner",
+      "name": "OpenScanner",
+      "html_url": "https://github.com/chayanforyou/OpenScanner",
+      "description": "A free, open source alternative to paid scanner apps. Scan, clean up, edit and share documents on Android and iOS, fully offline. No account, no ads.",
+      "language": "Kotlin",
       "topics": [
-        "ai-agents",
-        "ai-security",
-        "cyber-deception",
-        "cybersecurity",
-        "deception",
-        "honeynet",
-        "honeypot",
-        "nodejs",
-        "tarpit",
-        "threat-intelligence"
+        "android",
+        "compose-multiplatform",
+        "document-scanner",
+        "ios",
+        "kotlin",
+        "kotlin-multiplatform",
+        "ocr",
+        "offline",
+        "opencv",
+        "pdf",
+        "pdf-scanner",
+        "privacy",
+        "tesseract"
       ],
-      "stars": 1974,
-      "forks": 269,
-      "created_at": "2026-12-28T20:59:58Z",
-      "pushed_at": "2027-01-01T15:15:25Z",
-      "updated_at": "2027-01-01T16:59:06Z",
-      "stars_per_day": 658.0,
-      "age_days": 3
+      "stars": 1861,
+      "forks": 215,
+      "created_at": "2026-12-31T10:15:46Z",
+      "pushed_at": "2027-01-02T14:18:16Z",
+      "updated_at": "2027-01-02T15:54:55Z",
+      "stars_per_day": 930.5,
+      "age_days": 2
     },
     {
-      "full_name": "anomalyco/bleed",
-      "name": "bleed",
-      "html_url": "https://github.com/anomalyco/bleed",
-      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+      "full_name": "yasirnoori/unslop-dashboard",
+      "name": "unslop-dashboard",
+      "html_url": "https://github.com/yasirnoori/unslop-dashboard",
+      "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+      "language": "CSS",
+      "topics": [],
+      "stars": 1773,
+      "forks": 98,
+      "created_at": "2026-12-31T07:01:02Z",
+      "pushed_at": "2026-12-31T07:13:43Z",
+      "updated_at": "2027-01-02T15:54:35Z",
+      "stars_per_day": 886.5,
+      "age_days": 2
+    },
+    {
+      "full_name": "iagoesteevezz/toysRust",
+      "name": "toysRust",
+      "html_url": "https://github.com/iagoesteevezz/toysRust",
+      "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+      "language": "Rust",
+      "topics": [
+        "color-picker",
+        "command-palette",
+        "fancyzones",
+        "keyboard-remapping",
+        "launcher",
+        "lightweight",
+        "microsoft",
+        "ocr",
+        "open-source",
+        "powertoys",
+        "powertoys-alternative",
+        "productivity",
+        "rust",
+        "rust-lang",
+        "screen-ruler",
+        "utilities",
+        "win32",
+        "window-manager",
+        "windows",
+        "windows-11"
+      ],
+      "stars": 1749,
+      "forks": 57,
+      "created_at": "2026-12-27T13:01:40Z",
+      "pushed_at": "2027-01-02T15:31:43Z",
+      "updated_at": "2027-01-02T15:53:25Z",
+      "stars_per_day": 291.5,
+      "age_days": 6
+    },
+    {
+      "full_name": "destacalestari56/wan-motion-review",
+      "name": "wan-motion-review",
+      "html_url": "https://github.com/destacalestari56/wan-motion-review",
+      "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
       "language": null,
       "topics": [
-        "blood",
-        "design-tool",
-        "graphics-editor",
-        "local-first",
-        "mcp",
-        "photo-editor",
-        "webassembly",
-        "webgpu"
+        "image-to-video",
+        "text-to-video-generation",
+        "video-generation",
+        "wan-nsfw",
+        "wan2-2"
       ],
-      "stars": 1819,
-      "forks": 102,
-      "created_at": "2026-12-29T14:47:44Z",
-      "pushed_at": "2027-01-01T16:46:56Z",
-      "updated_at": "2027-01-01T16:58:41Z",
-      "stars_per_day": 606.3,
-      "age_days": 3
+      "stars": 1672,
+      "forks": 4,
+      "created_at": "2026-12-31T20:57:16Z",
+      "pushed_at": "2026-12-31T20:57:52Z",
+      "updated_at": "2027-01-02T12:57:08Z",
+      "stars_per_day": 1672.0,
+      "age_days": 1
     },
     {
       "full_name": "WindySha/WinDroid",
@@ -396,28 +493,43 @@
       "description": "Run unmodified Windows 10 Mobile (ARM64) natively on Android, inside an ordinary app. No root, no virtual machine.",
       "language": "C++",
       "topics": [],
-      "stars": 1442,
-      "forks": 90,
+      "stars": 1575,
+      "forks": 102,
       "created_at": "2026-12-28T08:46:30Z",
-      "pushed_at": "2027-01-01T09:47:31Z",
-      "updated_at": "2027-01-01T16:57:23Z",
-      "stars_per_day": 360.5,
-      "age_days": 4
+      "pushed_at": "2027-01-02T08:52:01Z",
+      "updated_at": "2027-01-02T15:52:32Z",
+      "stars_per_day": 315.0,
+      "age_days": 5
     },
     {
-      "full_name": "andrewtdiz/anime-pilot",
-      "name": "anime-pilot",
-      "html_url": "https://github.com/andrewtdiz/anime-pilot",
-      "description": "An anime character built from code in Clay Engine",
-      "language": "TypeScript",
+      "full_name": "Accio-org/SkyCUA",
+      "name": "SkyCUA",
+      "html_url": "https://github.com/Accio-org/SkyCUA",
+      "description": "\u26a1 SkyCUA | Real-time computer use \u2014 act fast, think when needed.",
+      "language": "Python",
       "topics": [],
-      "stars": 1404,
-      "forks": 156,
-      "created_at": "2026-12-26T03:51:49Z",
-      "pushed_at": "2026-12-26T04:18:55Z",
-      "updated_at": "2027-01-01T16:50:52Z",
-      "stars_per_day": 234.0,
-      "age_days": 6
+      "stars": 1571,
+      "forks": 110,
+      "created_at": "2026-12-30T15:14:54Z",
+      "pushed_at": "2026-12-31T07:18:56Z",
+      "updated_at": "2027-01-02T15:52:06Z",
+      "stars_per_day": 523.7,
+      "age_days": 3
+    },
+    {
+      "full_name": "34306/jinsb",
+      "name": "jinsb",
+      "html_url": "https://github.com/34306/jinsb",
+      "description": "a random injection tool for sb and apps",
+      "language": "Assembly",
+      "topics": [],
+      "stars": 1562,
+      "forks": 159,
+      "created_at": "2026-12-30T14:23:02Z",
+      "pushed_at": "2027-01-02T10:24:27Z",
+      "updated_at": "2027-01-02T15:53:39Z",
+      "stars_per_day": 520.7,
+      "age_days": 3
     },
     {
       "full_name": "anomalyco/switchblade",
@@ -433,12 +545,62 @@
         "macos",
         "webassembly"
       ],
-      "stars": 1331,
-      "forks": 109,
+      "stars": 1548,
+      "forks": 126,
       "created_at": "2026-12-28T21:47:40Z",
-      "pushed_at": "2027-01-01T16:59:01Z",
-      "updated_at": "2027-01-01T16:51:26Z",
-      "stars_per_day": 443.7,
+      "pushed_at": "2027-01-02T15:27:40Z",
+      "updated_at": "2027-01-02T15:47:36Z",
+      "stars_per_day": 387.0,
+      "age_days": 4
+    },
+    {
+      "full_name": "Momentumicompact/Lossless-Scaling-Desktop",
+      "name": "Lossless-Scaling-Desktop",
+      "html_url": "https://github.com/Momentumicompact/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "language": "HTML",
+      "topics": [
+        "lossless-scal-download",
+        "lossless-scaling-3-dlss4-unl-2026",
+        "lossless-scaling-git-version",
+        "lossless-scaling-patched"
+      ],
+      "stars": 1520,
+      "forks": 0,
+      "created_at": "2027-01-01T22:44:30Z",
+      "pushed_at": "2027-01-01T22:47:49Z",
+      "updated_at": "2027-01-02T15:26:06Z",
+      "stars_per_day": 1520.0,
+      "age_days": 1
+    },
+    {
+      "full_name": "AffPapa/Kaban",
+      "name": "Kaban",
+      "html_url": "https://github.com/AffPapa/Kaban",
+      "description": "Kaban: Browser & Workspace \u2014 a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
+      "language": "Swift",
+      "topics": [
+        "appkit",
+        "apple-silicon",
+        "browser",
+        "browser-profiles",
+        "imap",
+        "macos",
+        "notes",
+        "privacy",
+        "productivity",
+        "proxy",
+        "spreadsheets",
+        "swift",
+        "swiftui",
+        "webkit"
+      ],
+      "stars": 1338,
+      "forks": 10,
+      "created_at": "2026-12-30T10:28:40Z",
+      "pushed_at": "2026-12-31T06:33:37Z",
+      "updated_at": "2027-01-02T15:38:42Z",
+      "stars_per_day": 446.0,
       "age_days": 3
     },
     {
@@ -463,63 +625,33 @@
         "webgpu",
         "wgsl"
       ],
-      "stars": 1290,
-      "forks": 218,
+      "stars": 1326,
+      "forks": 228,
       "created_at": "2026-12-27T20:51:38Z",
       "pushed_at": "2026-12-28T08:20:02Z",
-      "updated_at": "2027-01-01T16:01:39Z",
-      "stars_per_day": 322.5,
-      "age_days": 4
+      "updated_at": "2027-01-02T14:36:52Z",
+      "stars_per_day": 265.2,
+      "age_days": 5
     },
     {
-      "full_name": "AffPapa/Kaban",
-      "name": "Kaban",
-      "html_url": "https://github.com/AffPapa/Kaban",
-      "description": "Kaban: Browser & Workspace \u2014 a Mac browser on WebKit where every window is a separate profile with its own cookies, proxy and passwords. Documents, spreadsheets, notes and mail included.",
-      "language": "Swift",
-      "topics": [
-        "appkit",
-        "apple-silicon",
-        "browser",
-        "browser-profiles",
-        "imap",
-        "macos",
-        "notes",
-        "privacy",
-        "productivity",
-        "proxy",
-        "spreadsheets",
-        "swift",
-        "swiftui",
-        "webkit"
-      ],
-      "stars": 1207,
-      "forks": 10,
-      "created_at": "2026-12-30T10:28:40Z",
-      "pushed_at": "2026-12-31T06:33:37Z",
-      "updated_at": "2027-01-01T16:43:20Z",
-      "stars_per_day": 603.5,
-      "age_days": 2
-    },
-    {
-      "full_name": "34306/jinsb",
-      "name": "jinsb",
-      "html_url": "https://github.com/34306/jinsb",
-      "description": "a random injection tool for sb and apps",
-      "language": "Assembly",
+      "full_name": "koalabrezo/ValEngine",
+      "name": "ValEngine",
+      "html_url": "https://github.com/koalabrezo/ValEngine",
+      "description": "Free, open-source, fan-made VALORANT trainer with its own engine.",
+      "language": "C++",
       "topics": [],
-      "stars": 1202,
-      "forks": 128,
-      "created_at": "2026-12-30T14:23:02Z",
-      "pushed_at": "2027-01-01T09:00:07Z",
-      "updated_at": "2027-01-01T16:55:35Z",
-      "stars_per_day": 601.0,
-      "age_days": 2
+      "stars": 1289,
+      "forks": 372,
+      "created_at": "2027-01-01T03:20:58Z",
+      "pushed_at": "2027-01-02T15:49:59Z",
+      "updated_at": "2027-01-02T15:52:42Z",
+      "stars_per_day": 1289.0,
+      "age_days": 1
     },
     {
-      "full_name": "farrashaykar/not-just-x",
+      "full_name": "adramelech-labs/not-just-x",
       "name": "not-just-x",
-      "html_url": "https://github.com/farrashaykar/not-just-x",
+      "html_url": "https://github.com/adramelech-labs/not-just-x",
       "description": "Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.",
       "language": "JavaScript",
       "topics": [
@@ -544,33 +676,13 @@
         "skill",
         "ux-writing"
       ],
-      "stars": 1202,
-      "forks": 203,
+      "stars": 1213,
+      "forks": 199,
       "created_at": "2026-12-28T07:09:24Z",
-      "pushed_at": "2027-01-01T10:35:13Z",
-      "updated_at": "2027-01-01T16:54:03Z",
-      "stars_per_day": 300.5,
-      "age_days": 4
-    },
-    {
-      "full_name": "Spynovastaple/Lossless-Scaling-Desktop",
-      "name": "Lossless-Scaling-Desktop",
-      "html_url": "https://github.com/Spynovastaple/Lossless-Scaling-Desktop",
-      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "language": "HTML",
-      "topics": [
-        "lossless-scal-download",
-        "lossless-scaling-3-dlss4-unl-2026",
-        "lossless-scaling-git-version",
-        "lossless-scaling-patched"
-      ],
-      "stars": 1157,
-      "forks": 0,
-      "created_at": "2026-12-30T18:40:25Z",
-      "pushed_at": "2026-12-30T18:42:19Z",
-      "updated_at": "2027-01-01T16:42:43Z",
-      "stars_per_day": 1157.0,
-      "age_days": 1
+      "pushed_at": "2027-01-02T13:41:41Z",
+      "updated_at": "2027-01-02T13:38:49Z",
+      "stars_per_day": 242.6,
+      "age_days": 5
     },
     {
       "full_name": "xraymemory/shrooms.md",
@@ -585,13 +697,28 @@
         "prompts",
         "soul-md"
       ],
-      "stars": 1136,
-      "forks": 41,
+      "stars": 1186,
+      "forks": 46,
       "created_at": "2026-12-30T15:46:02Z",
       "pushed_at": "2026-12-31T06:50:12Z",
-      "updated_at": "2027-01-01T16:39:04Z",
-      "stars_per_day": 568.0,
-      "age_days": 2
+      "updated_at": "2027-01-02T15:40:21Z",
+      "stars_per_day": 395.3,
+      "age_days": 3
+    },
+    {
+      "full_name": "achimala/superdream",
+      "name": "superdream",
+      "html_url": "https://github.com/achimala/superdream",
+      "description": "An iOS emulator that gives classic games modern graphics.",
+      "language": "Swift",
+      "topics": [],
+      "stars": 1127,
+      "forks": 271,
+      "created_at": "2027-01-01T05:02:37Z",
+      "pushed_at": "2027-01-02T15:54:20Z",
+      "updated_at": "2027-01-02T15:54:38Z",
+      "stars_per_day": 1127.0,
+      "age_days": 1
     },
     {
       "full_name": "stlin256/paper-broadside",
@@ -600,89 +727,38 @@
       "description": "\u5cb8\u8230\u5bfc\u5f39-\u5411\u6d77\u519b\u8bba\u6587\u5f00\u70ae\uff01 | Paper Broadside \u00b7 Open research evidence registry",
       "language": "JavaScript",
       "topics": [],
-      "stars": 1041,
-      "forks": 150,
+      "stars": 1111,
+      "forks": 164,
       "created_at": "2026-12-29T07:53:03Z",
-      "pushed_at": "2027-01-01T15:33:20Z",
-      "updated_at": "2027-01-01T16:09:53Z",
-      "stars_per_day": 347.0,
-      "age_days": 3
+      "pushed_at": "2027-01-02T13:09:34Z",
+      "updated_at": "2027-01-02T15:45:37Z",
+      "stars_per_day": 277.8,
+      "age_days": 4
     },
     {
-      "full_name": "Dafenxz0/blooddesk",
-      "name": "blooddesk",
-      "html_url": "https://github.com/Dafenxz0/blooddesk",
-      "description": "Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.",
-      "language": "C",
+      "full_name": "harshabuddala/bloodytube",
+      "name": "bloodytube",
+      "html_url": "https://github.com/harshabuddala/bloodytube",
+      "description": "YouTube and YouTube Music in one small, fast app for Mac, Android and Linux. Written in Blood.",
+      "language": "Kotlin",
       "topics": [
-        "anydesk",
+        "android",
         "blood-lang",
-        "formal-verification",
-        "remote-desktop",
-        "rustdesk",
-        "systems-programming",
-        "websocket",
-        "zero-install",
-        "zstd"
+        "linux",
+        "macos",
+        "music-player",
+        "open-source",
+        "video-player",
+        "youtube",
+        "youtube-music"
       ],
-      "stars": 1022,
-      "forks": 57,
-      "created_at": "2026-12-26T23:14:01Z",
-      "pushed_at": "2027-01-01T15:30:03Z",
-      "updated_at": "2027-01-01T16:58:17Z",
-      "stars_per_day": 204.4,
-      "age_days": 5
-    },
-    {
-      "full_name": "destacalestari56/wan-motion-review",
-      "name": "wan-motion-review",
-      "html_url": "https://github.com/destacalestari56/wan-motion-review",
-      "description": "Best Free AI Image And Realistic Video Generation Tools: https://pornsamurai.com/",
-      "language": null,
-      "topics": [
-        "image-to-video",
-        "text-to-video-generation",
-        "video-generation",
-        "wan-nsfw",
-        "wan2-2"
-      ],
-      "stars": 996,
-      "forks": 1,
-      "created_at": "2026-12-31T20:57:16Z",
-      "pushed_at": "2026-12-31T20:57:52Z",
-      "updated_at": "2027-01-01T06:14:42Z",
-      "stars_per_day": 996.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "Ping-2o/lara-f2",
-      "name": "lara-f2",
-      "html_url": "https://github.com/Ping-2o/lara-f2",
-      "description": "lara customization toolbox ported to the ANE kernel R/W exploit.",
-      "language": "Objective-C",
-      "topics": [],
-      "stars": 951,
-      "forks": 168,
-      "created_at": "2026-12-26T03:44:53Z",
-      "pushed_at": "2026-12-30T19:08:24Z",
-      "updated_at": "2027-01-01T16:21:09Z",
-      "stars_per_day": 158.5,
-      "age_days": 6
-    },
-    {
-      "full_name": "ashhart/HKV",
-      "name": "HKV",
-      "html_url": "https://github.com/ashhart/HKV",
-      "description": "HorizonKV",
-      "language": "Python",
-      "topics": [],
-      "stars": 888,
-      "forks": 92,
-      "created_at": "2026-12-26T01:12:21Z",
-      "pushed_at": "2026-12-31T15:24:03Z",
-      "updated_at": "2027-01-01T16:46:31Z",
-      "stars_per_day": 148.0,
-      "age_days": 6
+      "stars": 1023,
+      "forks": 87,
+      "created_at": "2026-12-31T06:25:34Z",
+      "pushed_at": "2027-01-01T18:22:24Z",
+      "updated_at": "2027-01-02T15:52:14Z",
+      "stars_per_day": 511.5,
+      "age_days": 2
     },
     {
       "full_name": "Zefan-Cai/LastKV",
@@ -691,65 +767,28 @@
       "description": null,
       "language": "Python",
       "topics": [],
-      "stars": 883,
-      "forks": 113,
+      "stars": 996,
+      "forks": 127,
       "created_at": "2026-12-30T04:50:30Z",
-      "pushed_at": "2027-01-01T10:27:40Z",
-      "updated_at": "2027-01-01T16:57:56Z",
-      "stars_per_day": 441.5,
-      "age_days": 2
+      "pushed_at": "2027-01-02T15:37:43Z",
+      "updated_at": "2027-01-02T15:50:30Z",
+      "stars_per_day": 332.0,
+      "age_days": 3
     },
     {
-      "full_name": "yasirnoori/unslop-dashboard",
-      "name": "unslop-dashboard",
-      "html_url": "https://github.com/yasirnoori/unslop-dashboard",
-      "description": "A Claude skill that turns a vibecoded dashboard into one that looks designed.",
-      "language": "CSS",
-      "topics": [],
-      "stars": 869,
-      "forks": 47,
-      "created_at": "2026-12-31T07:01:02Z",
-      "pushed_at": "2026-12-31T07:13:43Z",
-      "updated_at": "2027-01-01T16:58:50Z",
-      "stars_per_day": 869.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "indahcajames65/wan-video-cost-comparison",
-      "name": "wan-video-cost-comparison",
-      "html_url": "https://github.com/indahcajames65/wan-video-cost-comparison",
-      "description": "Explore AI video tools and reviews at https://aicompanionexplorer.com . Compare Wan 2.2 text-to-video and image-to-video runs by cost per usable second. ",
+      "full_name": "toyxyz/Anime-Character-AI-Guide",
+      "name": "Anime-Character-AI-Guide",
+      "html_url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+      "description": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents.",
       "language": "HTML",
-      "topics": [
-        "ai-futanari-generator",
-        "image-to-video",
-        "text-to-video-generation",
-        "video-generation",
-        "wan-nsfw",
-        "wan2-2"
-      ],
-      "stars": 861,
-      "forks": 3,
-      "created_at": "2026-12-31T20:44:38Z",
-      "pushed_at": "2026-12-31T20:45:16Z",
-      "updated_at": "2027-01-01T13:47:51Z",
-      "stars_per_day": 861.0,
-      "age_days": 1
-    },
-    {
-      "full_name": "SandAI-org/MAGI-2",
-      "name": "MAGI-2",
-      "html_url": "https://github.com/SandAI-org/MAGI-2",
-      "description": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
-      "language": "Python",
       "topics": [],
-      "stars": 843,
-      "forks": 77,
-      "created_at": "2026-12-28T14:07:39Z",
-      "pushed_at": "2027-01-01T14:37:15Z",
-      "updated_at": "2027-01-01T15:48:39Z",
-      "stars_per_day": 210.8,
-      "age_days": 4
+      "stars": 976,
+      "forks": 89,
+      "created_at": "2026-12-30T08:02:13Z",
+      "pushed_at": "2026-12-31T22:32:48Z",
+      "updated_at": "2027-01-02T15:51:52Z",
+      "stars_per_day": 325.3,
+      "age_days": 3
     },
     {
       "full_name": "thumanggors/cancut",
@@ -771,48 +810,36 @@
         "whisper",
         "windows"
       ],
-      "stars": 811,
-      "forks": 124,
+      "stars": 959,
+      "forks": 153,
       "created_at": "2026-12-28T04:40:20Z",
       "pushed_at": "2027-01-01T16:57:59Z",
-      "updated_at": "2027-01-01T16:47:59Z",
-      "stars_per_day": 202.8,
-      "age_days": 4
-    },
-    {
-      "full_name": "s-kris/transfuse",
-      "name": "transfuse",
-      "html_url": "https://github.com/s-kris/transfuse",
-      "description": "A 2.33 MB API client for Mac, Windows and Linux. Imports Postman and Bruno collections. No account. Written in Blood.",
-      "language": "Python",
-      "topics": [
-        "api-client",
-        "blood-lang",
-        "http-client",
-        "postman-alternative"
-      ],
-      "stars": 800,
-      "forks": 53,
-      "created_at": "2026-12-29T10:14:30Z",
-      "pushed_at": "2027-01-01T16:51:22Z",
-      "updated_at": "2027-01-01T16:52:44Z",
-      "stars_per_day": 266.7,
-      "age_days": 3
-    },
-    {
-      "full_name": "saieno/FF6-HD2D",
-      "name": "FF6-HD2D",
-      "html_url": "https://github.com/saieno/FF6-HD2D",
-      "description": "Unofficial HD-2D player for Final Fantasy VI on SNES. Windows and Linux downloads, release notes and bug reports. Requires your own ROM.",
-      "language": null,
-      "topics": [],
-      "stars": 755,
-      "forks": 50,
-      "created_at": "2026-12-26T19:43:08Z",
-      "pushed_at": "2026-12-27T05:57:34Z",
-      "updated_at": "2027-01-01T16:49:54Z",
-      "stars_per_day": 151.0,
+      "updated_at": "2027-01-02T15:53:44Z",
+      "stars_per_day": 191.8,
       "age_days": 5
+    },
+    {
+      "full_name": "enzoreael/freeside",
+      "name": "freeside",
+      "html_url": "https://github.com/enzoreael/freeside",
+      "description": "On-device IPA signer and installer for iPhone, powered by lara-f2 / lara-nonce",
+      "language": "Objective-C",
+      "topics": [
+        "installer",
+        "ios",
+        "ipa",
+        "lara-f2",
+        "sideload",
+        "signer",
+        "swiftui"
+      ],
+      "stars": 931,
+      "forks": 88,
+      "created_at": "2026-12-30T13:47:55Z",
+      "pushed_at": "2027-01-02T09:21:25Z",
+      "updated_at": "2027-01-02T15:53:34Z",
+      "stars_per_day": 310.3,
+      "age_days": 3
     }
   ],
   "hn_items": [
@@ -862,7 +889,7 @@
       "title": "Open-source AI backers are organizing for a Washington fight",
       "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
       "points": 2016,
-      "num_comments": 748,
+      "num_comments": 752,
       "created_at": "2026-12-23T19:17:45Z"
     },
     {
@@ -891,101 +918,105 @@
     {
       "title": "Our 10th Year, and a New Home: DEV's 2026 in Review \ud83c\udf89",
       "url": "https://dev.to/devteam/our-10th-year-and-a-new-home-devs-2026-in-review-2lhb",
-      "reactions": 150,
-      "comments": 25,
+      "reactions": 166,
+      "comments": 31,
       "published_at": "2026-12-31T17:03:44Z"
     },
     {
       "title": "Yes, December Has 32 Days. No, JavaScript Isn't Broken",
       "url": "https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0",
       "reactions": 210,
-      "comments": 137,
+      "comments": 139,
       "published_at": "2026-12-27T14:09:43Z"
     },
     {
       "title": "CI/CD is underrated",
       "url": "https://dev.to/thomasbnt/cicd-is-underrated-40j9",
-      "reactions": 112,
-      "comments": 72,
+      "reactions": 123,
+      "comments": 79,
       "published_at": "2026-12-29T12:15:15Z"
-    },
-    {
-      "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
-      "url": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
-      "reactions": 173,
-      "comments": 164,
-      "published_at": "2026-12-27T16:05:00Z"
     },
     {
       "title": "DEV Gave Me a One Year Badge. I Made Some for You.",
       "url": "https://dev.to/earlgreyhot1701d/dev-gave-me-a-one-year-badge-i-made-some-for-you-ce7",
-      "reactions": 128,
-      "comments": 70,
+      "reactions": 145,
+      "comments": 74,
       "published_at": "2026-12-29T04:30:25Z"
     },
     {
-      "title": "Trying to Get Hired While AI Writes the Code?",
-      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
-      "reactions": 56,
-      "comments": 83,
-      "published_at": "2026-12-28T10:07:35Z"
-    },
-    {
-      "title": "Monthly Dev Report: GRAND FINALE",
-      "url": "https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a",
-      "reactions": 80,
-      "comments": 15,
-      "published_at": "2026-12-31T18:52:32Z"
+      "title": "DEV.to feels human, while LinkedIn feels like a robot town.",
+      "url": "https://dev.to/thethirdcup/devto-feels-human-while-linkedin-feels-like-a-robot-town-2675",
+      "reactions": 174,
+      "comments": 167,
+      "published_at": "2026-12-27T16:05:00Z"
     },
     {
       "title": "changelog-bot v1.0.0 Is Here!! \ud83c\udf89\ud83e\udd16",
       "url": "https://dev.to/necoz/changelog-bot-v100-is-here-1gcl",
-      "reactions": 116,
-      "comments": 89,
+      "reactions": 130,
+      "comments": 96,
       "published_at": "2026-12-30T17:22:49Z"
     },
     {
-      "title": "In 2027, I Want to Ask \u201cWhat Happened Next?\u201d More Often",
-      "url": "https://dev.to/xulingfeng/in-2027-i-want-to-ask-what-happened-next-more-often-mnc",
-      "reactions": 117,
-      "comments": 55,
-      "published_at": "2026-12-31T07:04:42Z"
+      "title": "Trying to Get Hired While AI Writes the Code?",
+      "url": "https://dev.to/codenewbie/trying-to-get-hired-while-ai-writes-the-code-2ad7",
+      "reactions": 59,
+      "comments": 88,
+      "published_at": "2026-12-28T10:07:35Z"
     },
     {
       "title": "Open source got me 0 contributors. Going private got me 130 users",
       "url": "https://dev.to/startupcafe/open-source-got-me-0-contributors-going-private-got-me-130-users-3297",
-      "reactions": 105,
-      "comments": 78,
+      "reactions": 128,
+      "comments": 112,
       "published_at": "2026-12-31T16:05:40Z"
+    },
+    {
+      "title": "6 New Year's Resolutions for a Developer Who Can't Slow Down",
+      "url": "https://dev.to/sylwia-lask/6-new-years-resolutions-for-a-developer-who-cant-slow-down-3g86",
+      "reactions": 104,
+      "comments": 43,
+      "published_at": "2027-01-01T17:10:12Z"
+    },
+    {
+      "title": "Monthly Dev Report: GRAND FINALE",
+      "url": "https://dev.to/francistrdev/monthly-dev-report-grand-finale-343a",
+      "reactions": 93,
+      "comments": 17,
+      "published_at": "2026-12-31T18:52:32Z"
     }
   ],
   "languages": [
     [
       "Python",
-      6
+      4
+    ],
+    [
+      "HTML",
+      3
     ],
     [
       "JavaScript",
       3
     ],
     [
-      "TypeScript",
+      "Kotlin",
       3
     ],
     [
-      "C",
-      2
+      "Rust",
+      3
     ],
     [
       "C++",
       2
     ],
     [
-      "HTML",
+      "Swift",
       2
     ],
     [
-      "Rust",
+      "TypeScript",
       2
     ],
     [
@@ -993,11 +1024,11 @@
       1
     ],
     [
-      "CSS",
+      "C",
       1
     ],
     [
-      "Kotlin",
+      "CSS",
       1
     ],
     [
@@ -1007,10 +1038,6 @@
     [
       "Objective-C",
       1
-    ],
-    [
-      "Swift",
-      1
     ]
   ],
   "topics": [
@@ -1019,15 +1046,27 @@
       4
     ],
     [
+      "android",
+      4
+    ],
+    [
+      "open-source",
+      4
+    ],
+    [
       "agent-skills",
       3
     ],
     [
-      "android",
+      "macos",
       3
     ],
     [
       "mcp",
+      3
+    ],
+    [
+      "rust",
       3
     ],
     [
@@ -1043,14 +1082,6 @@
       3
     ],
     [
-      "arm64",
-      2
-    ],
-    [
-      "blood-lang",
-      2
-    ],
-    [
       "claude",
       2
     ],
@@ -1063,15 +1094,35 @@
       2
     ],
     [
-      "macos",
+      "ios",
       2
     ],
     [
-      "open-source",
+      "launcher",
       2
     ],
     [
-      "rust",
+      "lightweight",
+      2
+    ],
+    [
+      "linux",
+      2
+    ],
+    [
+      "ocr",
+      2
+    ],
+    [
+      "privacy",
+      2
+    ],
+    [
+      "productivity",
+      2
+    ],
+    [
+      "swiftui",
       2
     ],
     [
@@ -1119,19 +1170,15 @@
       1
     ],
     [
-      "anydesk",
-      1
-    ],
-    [
-      "api-client",
-      1
-    ],
-    [
       "appkit",
       1
     ],
     [
       "apple-silicon",
+      1
+    ],
+    [
+      "arm64",
       1
     ],
     [
@@ -1144,6 +1191,10 @@
     ],
     [
       "blood",
+      1
+    ],
+    [
+      "blood-lang",
       1
     ],
     [
@@ -1183,7 +1234,15 @@
       1
     ],
     [
-      "compatibility-layer",
+      "color-picker",
+      1
+    ],
+    [
+      "command-palette",
+      1
+    ],
+    [
+      "compose-multiplatform",
       1
     ],
     [
@@ -1227,7 +1286,7 @@
       1
     ],
     [
-      "direct3d",
+      "document-scanner",
       1
     ],
     [
@@ -1243,19 +1302,15 @@
       1
     ],
     [
-      "emulation",
-      1
-    ],
-    [
       "emulator",
       1
     ],
     [
-      "ffmpeg",
+      "fancyzones",
       1
     ],
     [
-      "formal-verification",
+      "ffmpeg",
       1
     ],
     [
@@ -1303,10 +1358,6 @@
       1
     ],
     [
-      "http-client",
-      1
-    ],
-    [
       "humanizer",
       1
     ],
@@ -1327,6 +1378,14 @@
       1
     ],
     [
+      "installer",
+      1
+    ],
+    [
+      "ipa",
+      1
+    ],
+    [
       "japanese",
       1
     ],
@@ -1335,7 +1394,7 @@
       1
     ],
     [
-      "kernel",
+      "keyboard-remapping",
       1
     ],
     [
@@ -1343,15 +1402,15 @@
       1
     ],
     [
-      "launcher",
+      "kotlin",
       1
     ],
     [
-      "lightweight",
+      "kotlin-multiplatform",
       1
     ],
     [
-      "linux",
+      "lara-f2",
       1
     ],
     [
@@ -1387,7 +1446,15 @@
       1
     ],
     [
+      "microsoft",
+      1
+    ],
+    [
       "multilingual",
+      1
+    ],
+    [
+      "music-player",
       1
     ],
     [
@@ -1407,7 +1474,19 @@
       1
     ],
     [
-      "nt-kernel",
+      "offline",
+      1
+    ],
+    [
+      "opencv",
+      1
+    ],
+    [
+      "pdf",
+      1
+    ],
+    [
+      "pdf-scanner",
       1
     ],
     [
@@ -1427,19 +1506,15 @@
       1
     ],
     [
-      "postman-alternative",
+      "powertoys",
       1
     ],
     [
-      "privacy",
+      "powertoys-alternative",
       1
     ],
     [
       "procedural-generation",
-      1
-    ],
-    [
-      "productivity",
       1
     ],
     [
@@ -1459,15 +1534,23 @@
       1
     ],
     [
-      "remote-desktop",
-      1
-    ],
-    [
       "rest-api",
       1
     ],
     [
-      "rustdesk",
+      "rust-lang",
+      1
+    ],
+    [
+      "screen-ruler",
+      1
+    ],
+    [
+      "sideload",
+      1
+    ],
+    [
+      "signer",
       1
     ],
     [
@@ -1495,6 +1578,10 @@
       1
     ],
     [
+      "spicy-ai-video-generator",
+      1
+    ],
+    [
       "spreadsheets",
       1
     ],
@@ -1519,15 +1606,11 @@
       1
     ],
     [
-      "swiftui",
-      1
-    ],
-    [
-      "systems-programming",
-      1
-    ],
-    [
       "tarpit",
+      1
+    ],
+    [
+      "tesseract",
       1
     ],
     [
@@ -1536,6 +1619,14 @@
     ],
     [
       "typescript",
+      1
+    ],
+    [
+      "uncensored-ai-image-video-generator",
+      1
+    ],
+    [
+      "utilities",
       1
     ],
     [
@@ -1551,7 +1642,11 @@
       1
     ],
     [
-      "vulkan",
+      "video-player",
+      1
+    ],
+    [
+      "wan2",
       1
     ],
     [
@@ -1567,10 +1662,6 @@
       1
     ],
     [
-      "websocket",
-      1
-    ],
-    [
       "wgpu",
       1
     ],
@@ -1583,27 +1674,23 @@
       1
     ],
     [
+      "win32",
+      1
+    ],
+    [
+      "window-manager",
+      1
+    ],
+    [
       "windows-11",
       1
     ],
     [
-      "windows-on-arm",
+      "youtube",
       1
     ],
     [
-      "x64",
-      1
-    ],
-    [
-      "x86",
-      1
-    ],
-    [
-      "zero-install",
-      1
-    ],
-    [
-      "zstd",
+      "youtube-music",
       1
     ]
   ]
